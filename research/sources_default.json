@@ -1,0 +1,165 @@
+[
+ {
+  "name": "OpenAI",
+  "page": "https://openai.com/news",
+  "feeds": [
+   "https://openai.com/news/rss.xml"
+  ]
+ },
+ {
+  "name": "Google DeepMind",
+  "page": "https://deepmind.google/research",
+  "feeds": [
+   "https://deepmind.google/blog/rss.xml"
+  ]
+ },
+ {
+  "name": "Google Research",
+  "page": "https://research.google/blog",
+  "feeds": [
+   "https://research.google/blog/rss/"
+  ]
+ },
+ {
+  "name": "Microsoft Research",
+  "page": "https://www.microsoft.com/en-us/research/blog/",
+  "feeds": [
+   "https://www.microsoft.com/en-us/research/feed/"
+  ]
+ },
+ {
+  "name": "NVIDIA Research",
+  "page": "https://blogs.nvidia.com/blog/tag/nvidia-research/",
+  "feeds": [
+   "https://blogs.nvidia.com/blog/tag/nvidia-research/feed/"
+  ]
+ },
+ {
+  "name": "Apple ML Research",
+  "page": "https://machinelearning.apple.com"
+ },
+ {
+  "name": "Amazon Science",
+  "page": "https://www.amazon.science",
+  "feeds": [
+   "https://www.amazon.science/index.rss"
+  ]
+ },
+ {
+  "name": "IBM Research",
+  "page": "https://research.ibm.com/blog"
+ },
+ {
+  "name": "Hugging Face (blog)",
+  "page": "https://huggingface.co/blog",
+  "feeds": [
+   "https://huggingface.co/blog/feed.xml"
+  ]
+ },
+ {
+  "name": "Anthropic",
+  "page": "https://www.anthropic.com/research",
+  "sitemap": {
+   "url": "https://www.anthropic.com/sitemap.xml",
+   "contains": [
+    "/research/",
+    "/news/",
+    "/engineering/"
+   ]
+  }
+ },
+ {
+  "name": "Mistral",
+  "page": "https://mistral.ai/news",
+  "feeds": [
+   "https://mistral.ai/news/rss"
+  ]
+ },
+ {
+  "name": "Allen AI",
+  "page": "https://allenai.org/blog"
+ },
+ {
+  "name": "Thinking Machines",
+  "page": "https://thinkingmachines.ai/blog"
+ },
+ {
+  "name": "Databricks",
+  "page": "https://www.databricks.com/blog",
+  "feeds": [
+   "https://www.databricks.com/feed"
+  ]
+ },
+ {
+  "name": "BAIR (Berkeley)",
+  "page": "https://bair.berkeley.edu/blog"
+ },
+ {
+  "name": "Solana News",
+  "page": "https://solana.com/news"
+ },
+ {
+  "name": "Firedancer (releases)",
+  "page": "https://github.com/firedancer-io/firedancer/releases",
+  "feeds": [
+   "https://github.com/firedancer-io/firedancer/releases.atom"
+  ]
+ },
+ {
+  "name": "Solana SIMD",
+  "page": "https://github.com/solana-foundation/solana-improvement-documents",
+  "feeds": [
+   "https://github.com/solana-foundation/solana-improvement-documents/commits/main.atom"
+  ]
+ },
+ {
+  "name": "Helius",
+  "page": "https://www.helius.dev/blog"
+ },
+ {
+  "name": "Bitcoin Optech",
+  "page": "https://bitcoinops.org",
+  "feeds": [
+   "https://bitcoinops.org/feed.xml"
+  ]
+ },
+ {
+  "name": "Bitcoin BIPs",
+  "page": "https://github.com/bitcoin/bips",
+  "feeds": [
+   "https://github.com/bitcoin/bips/commits/master.atom"
+  ]
+ },
+ {
+  "name": "Delving Bitcoin",
+  "page": "https://delvingbitcoin.org",
+  "feeds": [
+   "https://delvingbitcoin.org/latest.rss"
+  ]
+ },
+ {
+  "name": "a16z crypto",
+  "page": "https://a16zcrypto.com"
+ },
+ {
+  "name": "SEC Press Releases",
+  "page": "https://www.sec.gov/newsroom/press-releases",
+  "feeds": [
+   "https://www.sec.gov/news/pressreleases.rss"
+  ]
+ },
+ {
+  "name": "SEC Trading Suspensions",
+  "page": "https://www.sec.gov/enforcement-litigation/trading-suspensions",
+  "feeds": [
+   "https://www.sec.gov/enforcement-litigation/trading-suspensions/rss"
+  ]
+ },
+ {
+  "name": "SEC Speeches & Statements",
+  "page": "https://www.sec.gov/newsroom/speeches-statements",
+  "feeds": [
+   "https://www.sec.gov/news/speeches-statements.rss"
+  ]
+ }
+]
