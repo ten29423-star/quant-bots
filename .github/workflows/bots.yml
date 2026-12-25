@@ -1,1 +1,46 @@
-
+name: bots
+on:
+  workflow_dispatch:   # запускает cron-job.org
+permissions:
+  contents: write
+jobs:
+  run:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { bot: news, secret: NEWS_TOKEN }
+          - { bot: research, secret: RESEARCH_TOKEN }
+          - { bot: sec, secret: SEC_TOKEN }
+          - { bot: github, secret: GH_BOT_TOKEN }
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency:
+      group: bot-${{ matrix.bot }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref_name }}" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: python hub.py ${{ matrix.bot }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets[matrix.secret] }}
+          BOT_TOKEN: ${{ secrets[matrix.secret] }}
+          TELEGRAM_CHAT_ID: ${{ secrets.CHAT_ID }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "quant-bot"
+          git config user.email "quant-bot@users.noreply.github.com"
+          git add -A -- '${{ matrix.bot }}/*.json'
+          git diff --cached --quiet && exit 0
+          git commit -m "state: ${{ matrix.bot }}"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash && git push && exit 0
+            sleep $((i * 3))
+          done
+          exit 1
