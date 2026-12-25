@@ -1,0 +1,148 @@
+{
+  "rss_sources": [
+    "https://techcrunch.com/feed/",
+    "https://www.theverge.com/rss/index.xml",
+    "https://feeds.arstechnica.com/arstechnica/index",
+    "https://www.wired.com/feed/rss",
+    "https://www.technologyreview.com/feed/",
+    "https://feeds.bbci.co.uk/news/rss.xml",
+    "https://feeds.npr.org/1001/rss.xml",
+    "https://www.coindesk.com/arc/outboundfeeds/rss/",
+    "https://cointelegraph.com/rss",
+    "https://www.sciencedaily.com/rss/plants_animals.xml",
+    "https://earther.com/rss",
+    "https://news.mongabay.com/feed/",
+    "https://nypost.com/lifestyle/feed/",
+    "https://nypost.com/wildlife/feed/"
+  ],
+  "categories": {
+    "Animal": {
+      "emoji": "🟢",
+      "keywords": [
+        "cat",
+        "dog",
+        "bird",
+        "parrot",
+        "fish",
+        "shark",
+        "whale",
+        "dolphin",
+        "elephant",
+        "tiger",
+        "lion",
+        "bear",
+        "wolf",
+        "fox",
+        "monkey",
+        "snake",
+        "lizard",
+        "frog",
+        "insect",
+        "spider",
+        "bee",
+        "butterfly",
+        "animal",
+        "species",
+        "wildlife",
+        "zoo",
+        "mammal",
+        "reptile",
+        "amphibian",
+        "endangered",
+        "extinct",
+        "pet",
+        "kitten",
+        "puppy",
+        "horse",
+        "rabbit",
+        "owl",
+        "duck",
+        "pig",
+        "cow",
+        "turtle",
+        "eagle",
+        "deer",
+        "squirrel",
+        "hamster",
+        "raccoon",
+        "penguin",
+        "wolves",
+        "puppies",
+        "butterflies",
+        "mice",
+        "mouse"
+      ],
+      "exclude_keywords": [],
+      "match_plurals": true
+    },
+    "AI": {
+      "emoji": "🟡",
+      "keywords": [
+        "ai",
+        "robot",
+        "neural",
+        "gpt",
+        "model",
+        "claude",
+        "openai"
+      ],
+      "exclude_keywords": []
+    },
+    "Crypto": {
+      "emoji": "🔴",
+      "keywords": [
+        "memecoin",
+        "pump.fun",
+        "shitcoin",
+        "coin",
+        "crypto"
+      ],
+      "exclude_keywords": [
+        "coin collection",
+        "coin collector",
+        "numismatic",
+        "challenge coin"
+      ]
+    }
+  },
+  "sport_exclude_keywords": [
+    "sport",
+    "football",
+    "soccer",
+    "basketball",
+    "baseball",
+    "hockey",
+    "tennis",
+    "nfl",
+    "nba",
+    "nhl",
+    "mlb",
+    "olympics",
+    "championship",
+    "tournament",
+    "match",
+    "league",
+    "athlete",
+    "coach",
+    "stadium",
+    "playoffs"
+  ],
+  "default_emoji": "⚪",
+  "default_category": "Other",
+  "source_health": {
+    "alert_after_days": 1
+  },
+  "check_interval_note": "Actual interval is controlled by the cron schedule in .github/workflows/run.yml, not this file",
+  "block_keywords": [
+    "coupon",
+    "promo code",
+    "promo codes",
+    "discount code",
+    "voucher code",
+    "promo"
+  ],
+  "block_url_contains": [
+    "promo-code",
+    "coupon"
+  ]
+}
