@@ -3052,10 +3052,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 281,
+  "Thinking Machines": 282,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 281,
+  "Solana News": 282,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3191,7 +3191,7 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 281,
+  "runs": 282,
   "sent": 10,
   "by_source": {
    "Delving Bitcoin": 10
