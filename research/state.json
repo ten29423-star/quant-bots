@@ -2896,7 +2896,8 @@
    "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=12",
    "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=13",
    "https://delvingbitcoin.org/t/unmigrated-coins-getting-the-data-on-the-table/3834?page=2",
-   "https://delvingbitcoin.org/t/subject-question-about-the-technical-direction-of-bitcoin-s-post-quantum-upgrade/3654"
+   "https://delvingbitcoin.org/t/subject-question-about-the-technical-direction-of-bitcoin-s-post-quantum-upgrade/3654",
+   "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=13"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3050,10 +3051,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 219,
+  "Thinking Machines": 220,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 219,
+  "Solana News": 220,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3162,8 +3163,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Subject: Question About the Technical Direction of Bitcoin’s Post-Quantum Upgrade",
-   "url": "https://delvingbitcoin.org/t/subject-question-about-the-technical-direction-of-bitcoin-s-post-quantum-upgrade/3654#post_8",
+   "title": "Hashstone: Hashcover + P-521",
+   "url": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=13#post_250",
    "exact": true
   },
   "a16z crypto": {
@@ -3189,10 +3190,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 219,
-  "sent": 8,
+  "runs": 220,
+  "sent": 9,
   "by_source": {
-   "Delving Bitcoin": 8
+   "Delving Bitcoin": 9
   }
  }
 }
