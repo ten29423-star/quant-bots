@@ -1,0 +1,70 @@
+{
+ "crypto": {
+  "count": 0,
+  "ok": true
+ },
+ "cryptocurrency": {
+  "count": 0,
+  "ok": true
+ },
+ "meme": {
+  "count": 0,
+  "ok": true
+ },
+ "memes": {
+  "count": 0,
+  "ok": true
+ },
+ "chan": {
+  "count": 0,
+  "ok": true
+ },
+ "weird": {
+  "count": 0,
+  "ok": true
+ },
+ "animals": {
+  "count": 0,
+  "ok": true
+ },
+ "pet": {
+  "count": 0,
+  "ok": true
+ },
+ "anti-ai": {
+  "count": 0,
+  "ok": true
+ },
+ "data-poisoning": {
+  "count": 0,
+  "ok": true
+ },
+ "llm-jailbreak": {
+  "count": 0,
+  "ok": true
+ },
+ "prompt-injection": {
+  "count": 0,
+  "ok": true
+ },
+ "jailbreak": {
+  "count": 0,
+  "ok": true
+ },
+ "nvidia": {
+  "count": 0,
+  "ok": true
+ },
+ "solana": {
+  "count": 0,
+  "ok": true
+ },
+ "bitcoin": {
+  "count": 0,
+  "ok": true
+ },
+ "stocks": {
+  "count": 0,
+  "ok": true
+ }
+}
