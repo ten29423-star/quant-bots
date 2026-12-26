@@ -1,5 +1,16 @@
 [
  {
+  "summary": "",
+  "source": "Gizmodo",
+  "snippet": "There’s this famous .gif of a sewing machine making a stitch. In its humble way, it set the internet on fire in about 2013 because it reveals, in cross-section, why the crude-looking up-and-down action of the needle is really a lovely mechanical dance between the familiar visible feed mechanism and the secretive, subte…",
+  "text": "There’s this famous .gif of a sewing machine making a stitch. In its humble way, it set the internet on fire in about 2013 because it reveals, in cross-section, why the crude-looking up-and-down action of the needle is really a lovely mechanical dance between the familiar visible feed mechanism and the secretive, subterranean bobbin. North Korean hackers have devised the hacking and social engineering version of that beautiful, mechanical dance. The scheme, dubbed FaceStealer by the FBI last month, is elegant, ingenious, and evil. FaceStealer, which targeted crypto holders, escaped my notice because its announcement in November by the FBI came just on the heels of another North Korean crypto hack, which happened to be the biggest heist ever, period: October’s $6.3 billion Binance hack. FaceStealer, by contrast, only extracted $400 million—the budget of one measly Marvel movie rather than an amount equal to one of the biggest fortunes in the world. (As it happens, both schemes targeted Binance employees, but they were separate). From the name, you probably think FaceStealer was basically just AI face-stealing right? You think that because you’re tacky and unimaginative. A report from the Wall Street Journal published on Friday provides illuminating victim testimonial, revealing how a true evil genius hacks away people’s crypto. A South African crypto entrepreneur named Robin Philip, whose LinkedIn profile has an AI avatar and says he’s 66-years-old, says he was targeted, and it worked like this: The attacker arranged for him to receive LinkedIn messages roping him into a video chat, making him think he was about to do some crypto networking The video chat displayed actual video of two guys, one of whom was the guy he planned to talk to, but there was no sound In text chat messages (apparently), Philip was told he’d need to update his software to get his audio to work, while all through this process he was being recorded, presumably from the chest up, typing, waiting, looking awkward, etc. Per the WSJ, “instructions told Philip to copy and paste code into his computer’s terminal” The supposed update didn’t work, and the chat was called off, because obviously he had just helped the attackers lard up his computer with malware, causing his system to start “overheating and working overtime” a few days later Shortly after that, his Telegram account was compromised, locking him out and probably cluing him into the fact that he’d been hacked into oblivion The morni…",
+  "id": "72c839ae577fb566",
+  "kw": [],
+  "title": "This North Korean Face-Stealing Hack Was a Masterpiece of Evil",
+  "url": "https://gizmodo.com/this-north-korean-face-stealing-hack-was-a-masterpiece-of-evil-2000856779",
+  "time": 1798312542181
+ },
+ {
   "source": "BBC News",
   "snippet": "Watch: Are Boxing Day sales as popular as they used to be? Watch: Are Boxing Day sales as popular as they used to be?Close Boxing Day sales have long been a UK high street tradition, but with bigger sales events earlier in the year and many consumers now shopping online, some say the annual festive sales are less popul…",
   "text": "Watch: Are Boxing Day sales as popular as they used to be? Watch: Are Boxing Day sales as popular as they used to be?Close Boxing Day sales have long been a UK high street tradition, but with bigger sales events earlier in the year and many consumers now shopping online, some say the annual festive sales are less popular than they used to be. Despite the ongoing cost of living, a Barclays survey found that the number of people planning on shopping this year was over 33%, up from last year's figure of 26%. However, the survey projected overall spending on Saturday to fall from £3.6bn last year to around £3bn. BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales. Subsection Business Published 2 hours ago Share close panel Share page Copy link About sharing Related topics UK High Streets Follow UK High Streets Read description",
@@ -474,12 +485,5 @@
   "title": "⚪ Other · Uuna Tek iAuto Real-Pen Handwriting Machine Review · WIRED",
   "url": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
   "time": 1798283131024
- },
- {
-  "id": "98f3f21a350de801",
-  "kw": [],
-  "title": "⚪ Other · Two men die in Christmas Day house fire · BBC News",
-  "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss",
-  "time": 1798282864790
  }
 ]
