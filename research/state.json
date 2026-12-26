@@ -3042,10 +3042,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 34,
+  "Thinking Machines": 35,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 34,
+  "Solana News": 35,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3181,7 +3181,7 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 34,
+  "runs": 35,
   "sent": 0,
   "by_source": {}
  }
