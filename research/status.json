@@ -1,0 +1,106 @@
+{
+ "OpenAI": {
+  "count": 0,
+  "ok": true
+ },
+ "Google DeepMind": {
+  "count": 0,
+  "ok": true
+ },
+ "Google Research": {
+  "count": 0,
+  "ok": true
+ },
+ "Microsoft Research": {
+  "count": 0,
+  "ok": true
+ },
+ "NVIDIA Research": {
+  "count": 0,
+  "ok": true
+ },
+ "Apple ML Research": {
+  "count": 0,
+  "ok": true
+ },
+ "Amazon Science": {
+  "count": 0,
+  "ok": true
+ },
+ "IBM Research": {
+  "count": 0,
+  "ok": true
+ },
+ "Hugging Face (blog)": {
+  "count": 0,
+  "ok": true
+ },
+ "Anthropic": {
+  "count": 0,
+  "ok": true
+ },
+ "Mistral": {
+  "count": 0,
+  "ok": true
+ },
+ "Allen AI": {
+  "count": 0,
+  "ok": true
+ },
+ "Thinking Machines": {
+  "count": 0,
+  "ok": false
+ },
+ "Databricks": {
+  "count": 0,
+  "ok": true
+ },
+ "BAIR (Berkeley)": {
+  "count": 0,
+  "ok": true
+ },
+ "Solana News": {
+  "count": 0,
+  "ok": false
+ },
+ "Firedancer (releases)": {
+  "count": 0,
+  "ok": true
+ },
+ "Solana SIMD": {
+  "count": 0,
+  "ok": true
+ },
+ "Helius": {
+  "count": 0,
+  "ok": true
+ },
+ "Bitcoin Optech": {
+  "count": 0,
+  "ok": true
+ },
+ "Bitcoin BIPs": {
+  "count": 0,
+  "ok": true
+ },
+ "Delving Bitcoin": {
+  "count": 0,
+  "ok": true
+ },
+ "a16z crypto": {
+  "count": 0,
+  "ok": true
+ },
+ "SEC Press Releases": {
+  "count": 0,
+  "ok": true
+ },
+ "SEC Trading Suspensions": {
+  "count": 0,
+  "ok": true
+ },
+ "SEC Speeches & Statements": {
+  "count": 0,
+  "ok": true
+ }
+}
