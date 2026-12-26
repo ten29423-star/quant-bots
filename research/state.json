@@ -2888,7 +2888,13 @@
    "https://delvingbitcoin.org/t/bip-drafts-opcode-free-hash-locks-trifold-hash-based-signatures-running-on-a-live-fork/3863",
    "https://delvingbitcoin.org/t/a-cryptographic-bill-of-materials-cbom-for-bitcoin-core-v32-1/3862",
    "https://delvingbitcoin.org/t/private-proofs-of-p2mr-spending-rules-before-the-first-deposit/3861",
-   "https://delvingbitcoin.org/t/querying-for-balances-without-public-keys/3858"
+   "https://delvingbitcoin.org/t/querying-for-balances-without-public-keys/3858",
+   "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=11",
+   "https://delvingbitcoin.org/t/bip-q-day-discussion-draft-can-bitcoin-s-block-history-serve-as-a-second-factor/3758",
+   "https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980?page=3",
+   "https://delvingbitcoin.org/t/shrincs-signing-performance-on-hardware-wallets/3809",
+   "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=12",
+   "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=13"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3023,7 +3029,7 @@
   "Helius": "https://www.helius.dev/blog/rss.xml",
   "Bitcoin Optech": "https://bitcoinops.org/feed.xml",
   "Bitcoin BIPs": "https://github.com/bitcoin/bips/commits/master.atom",
-  "Delving Bitcoin": "https://delvingbitcoin.org/latest.rss",
+  "Delving Bitcoin": "https://delvingbitcoin.org/posts.rss",
   "a16z crypto": "https://a16zcrypto.com/feed.xml",
   "SEC Press Releases": "https://www.sec.gov/news/pressreleases.rss",
   "SEC Trading Suspensions": "https://www.sec.gov/enforcement-litigation/trading-suspensions/rss",
@@ -3042,10 +3048,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 132,
+  "Thinking Machines": 133,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 132,
+  "Solana News": 133,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3154,8 +3160,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Satp521d1: a transparently generated replacement for P-521 in Hashstone and Waystone",
-   "url": "https://delvingbitcoin.org/t/satp521d1-a-transparently-generated-replacement-for-p-521-in-hashstone-and-waystone/3997",
+   "title": "Waystone: Bitcoin cryptography upgrade proposal",
+   "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=13#post_250",
    "exact": true
   },
   "a16z crypto": {
@@ -3181,8 +3187,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 132,
-  "sent": 0,
-  "by_source": {}
+  "runs": 133,
+  "sent": 6,
+  "by_source": {
+   "Delving Bitcoin": 6
+  }
  }
 }
