@@ -1,6 +1,6 @@
 """Обёртка над ботом: берёт настройки расширения (ext.json) и записывает отправленное в feed.json.
 Запуск: python hub.py news|research|sec|github"""
-import hashlib, html, importlib, json, os, re, sys, time
+import hashlib, html, importlib, io, json, os, re, sys, time
 import urllib.parse, urllib.request
 from pathlib import Path
 
@@ -84,6 +84,19 @@ def record(text):
     save("feed.json", ([item] + load("feed.json", []))[:60])
 
 
+def github_filter(text):
+    """Keywords для GitHub действуют, только если в расширении они назначены этому боту."""
+    ext = load("ext.json", {})
+    words = [k["w"] for k in ext.get("keywords", [])]
+    if not words:
+        return text
+    plain = html.unescape(re.sub(r"<[^>]+>", " ", text)).lower()
+    found = [w for w in words if re.search(r"(?<!\w)" + re.escape(w.lower()) + r"(?:s|es)?(?!\w)", plain)]
+    if found:
+        return "🔎 " + ", ".join(found) + "\n" + text
+    return text if ext.get("mode") == "mark" else None
+
+
 def is_message(url):
     return "api.telegram.org" in url and url.endswith("/sendMessage")
 
@@ -98,6 +111,10 @@ def urlopen(req, *a, **k):
     raw = req.data.decode()
     body = json.loads(raw) if raw.startswith("{") else dict(urllib.parse.parse_qsl(raw))
     body["text"] = keywords_first(body["text"])
+    if NAME == "github" and "github.com/" in body["text"]:
+        body["text"] = github_filter(body["text"])
+        if body["text"] is None:  # не прошло по keywords: боту отвечаем как об успешной отправке
+            return io.BytesIO(b'{"ok": true}')
     req.data = json.dumps(body).encode()
     req.add_header("Content-Type", "application/json")
     response = real_urlopen(req, *a, **k)
