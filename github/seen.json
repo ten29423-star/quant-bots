@@ -36,17 +36,22 @@
  "trending_seen": {
   "0x0funky/agent-sprite-forge": "2026-12-25T21:38:22.565473+00:00",
   "alibaba/open-code-review": "2026-12-25T21:38:22.565473+00:00",
+  "anthropics/claude-code-action": "2026-12-26T10:35:30.364409+00:00",
   "armanlife/arman-vpn-client": "2026-12-25T21:38:22.565473+00:00",
   "berriai/litellm": "2026-12-25T21:38:22.565473+00:00",
   "ccch1mneyyy/dsh-go": "2026-12-25T21:38:22.565473+00:00",
   "ccch1mneyyy/dsh-tui": "2026-12-25T21:38:22.565473+00:00",
+  "future-agi/future-agi": "2026-12-26T10:35:30.364409+00:00",
   "gamer92000/echo-dot-assist": "2026-12-25T21:38:22.565473+00:00",
   "google-gemini/demolab": "2026-12-25T21:38:22.565473+00:00",
+  "google/or-tools": "2026-12-26T10:35:30.364409+00:00",
   "kalil0321/reverse-api-engineer": "2026-12-25T21:38:22.565473+00:00",
+  "meta/astryx": "2026-12-26T10:35:30.364409+00:00",
   "mlflow/mlflow": "2026-12-25T21:38:22.565473+00:00",
   "nextlevelbuilder/ui-ux-pro-max-skill": "2026-12-25T21:38:22.565473+00:00",
   "pingdotgg/t3code": "2026-12-25T21:38:22.565473+00:00",
   "pydantic/monty": "2026-12-25T21:38:22.565473+00:00",
+  "sergebulaev/linkedin-skills": "2026-12-26T10:35:30.364409+00:00",
   "thesysdev/openui": "2026-12-25T21:38:22.565473+00:00",
   "thysrael/horizon": "2026-12-25T21:38:22.565473+00:00"
  }
