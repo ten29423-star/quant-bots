@@ -3037,15 +3037,15 @@
   "NVIDIA Research": 0,
   "Apple ML Research": 0,
   "Amazon Science": 0,
-  "IBM Research": 0,
+  "IBM Research": 1,
   "Hugging Face (blog)": 0,
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 39,
+  "Thinking Machines": 40,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 39,
+  "Solana News": 40,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3181,7 +3181,7 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 39,
+  "runs": 40,
   "sent": 0,
   "by_source": {}
  }
