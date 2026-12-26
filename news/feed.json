@@ -1,5 +1,15 @@
 [
  {
+  "source": "NPR Topics: News",
+  "snippet": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut. Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six…",
+  "text": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut. Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut. (Image credit: Hassan Ammar)",
+  "id": "a8adde467192411f",
+  "kw": [],
+  "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+  "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+  "time": 1798305643367
+ },
+ {
   "source": "Latest Lifestyle News | New York Post",
   "snippet": "nWhJH0tx Settle down! States across the nation are about to see a nice chunk of change hit accounts after the telecommunications company agreed to a $59 million payout — but consumers won’t get a cent. The Texas-based behemoth settled claims that it failed to protect personal information in two separate data breaches s…",
   "text": "nWhJH0tx Settle down! States across the nation are about to see a nice chunk of change hit accounts after the telecommunications company agreed to a $59 million payout — but consumers won’t get a cent. The Texas-based behemoth settled claims that it failed to protect personal information in two separate data breaches spanning 42 states. The investigation found AT&T had security protections readily available but failed to quickly notify customers about one of the breaches. Despite getting hacked and having information on the dark web, AT&T users will not see a dime. gguy – stock.adobe.com Advertisement The first breach was in 2019 and 2020 where former customers’ personal information was hacked. The second was in April 2024 where its current customers’ call and text records were hacked. While the 141-year-old company is coughing up $59 million, New York is getting a cool $2.46 million. “Companies that handle the private communications of millions of Americans have a duty to protect their customers’ personal information,” Attorney General Letitia James said. Advertisement “AT&T failed to guard its customers’ sensitive data and then kept them in the dark when it was leaked online. We’re holding AT&T accountable and ensuring they make significant changes to their practices to protect New Yorkers.” Here’s what happened in the first breach: hackers got ahold of a database with more than 70 million records, belonging to former AT&T users. The bad apples were able to score about 39 million Social Security numbers. Some of the stolen information leaked on the dark web between 2020 and 2024. Until 2024, AT&T remained strong, claiming that the information did not come from its network, but still delayed alerting its customers. Breach two is where it got ugly. Advertisement Hackers were able to steal login credentials to access an AT&T workspace hosted on a third-party cloud platform. The cybercriminals took call and text logs that belonged to nearly all AT&T wireless customers. We secured $59 million from @ATT after it failed to protect its customers’ sensitive data and kept them in the dark when it was leaked online. We're ensuring AT&T makes significant changes to strengthen its security practices. Protecting personal data is never up for debate. — AG Letitia James (@NewYorkStateAG) December 17, 2026 Here’s the nasty part, investigators said the company didn’t apply security safeguards available on the cloud platform. So when will you see the cash that you rightful…",
@@ -432,12 +442,5 @@
   "title": "🟡 AI · You’ll Need to Update Your Phone More Often Now · WIRED",
   "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
   "time": 1798279529591
- },
- {
-  "id": "c9a21459a9bf40d4",
-  "kw": [],
-  "title": "⚪ Other · AT&T vs. T-Mobile: Unlimited Plans Compared · WIRED",
-  "url": "https://www.wired.com/story/att-vs-tmobile/",
-  "time": 1798279528774
  }
 ]
