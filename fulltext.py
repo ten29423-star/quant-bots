@@ -126,14 +126,19 @@ def find_keywords(text, keywords):
     return found
 
 
+INFO = {}  # ссылка -> (найденные слова, текст) для карточек расширения
+
+
 def check(settings, title, url, feed_html="", fetch=None):
     """Возвращает (слать_ли, пометка). Пометка пустая, если добавить нечего."""
     keywords = settings["keywords"]
     if not keywords:
+        INFO[url] = ([], html_to_text(feed_html))
         return True, ""
     head = f"{title} {html_to_text(feed_html)}"
     body = (fetch or fetch_text)(url)
     found = find_keywords(f"{head} {body or ''}", keywords)
+    INFO[url] = (found, body or html_to_text(feed_html))
     if found:
         return True, "🔎 " + ", ".join(found)
     unreadable = body is None or len(body) < MIN_TEXT

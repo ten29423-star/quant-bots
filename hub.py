@@ -24,6 +24,27 @@ def keywords_first(text):
     return "\n".join(kw + [l for l in lines if l not in kw])
 
 
+SOURCE = {}  # ссылка статьи -> ключ источника (News, GitHub)
+NAME = ""
+
+
+def mark_status(key, ok=None, add=0):
+    data = load("status.json", {})
+    row = data.setdefault(key, {"count": 0, "ok": True})
+    row["count"] += add
+    if ok is not None:
+        row["ok"] = bool(ok)
+    save("status.json", data)
+
+
+def excerpt(body, kw):
+    low = body.lower()
+    hits = [i for i in (low.find(w.lower()) for w in kw) if i >= 0]
+    start = max(min(hits, default=0) - 100, 0)
+    cut = lambda n: ("…" if start else "") + body[start:start + n] + ("…" if len(body) > start + n else "")
+    return cut(320), cut(2500)
+
+
 def record(text):
     if text.startswith(("⚠️", "📊", "🔎 Проверка")):
         return
@@ -36,9 +57,31 @@ def record(text):
     kw = []
     if lines and lines[0].startswith("🔎 "):
         kw = lines.pop(0)[2:].split(", ")
-    item = {"id": hashlib.sha1((links[0] + plain).encode()).hexdigest()[:16], "kw": kw,
-            "title": " · ".join(lines[:3]), "url": links[0], "time": int(time.time() * 1000)}
-    save("feed.json", ([item] + load("feed.json", []))[:100])
+    url = links[0]
+    source = {"news": lines[2] if len(lines) > 2 else "", "research": lines[0].replace("🆕 ", "") if lines else "",
+              "sec": "SEC EDGAR", "github": "GitHub"}.get(NAME, "")
+    key = SOURCE.get(url)
+    if NAME == "news":
+        title = lines[1] if len(lines) > 1 else url
+    elif NAME == "research":
+        key, title = source, lines[1] if len(lines) > 1 else url
+    elif NAME == "sec" and lines:
+        found = re.search(r"\(([^()]+)\)", lines[0])
+        key, title = found and found.group(1), " · ".join(lines[:3])
+    else:
+        title = " · ".join(lines[:2])
+    body = ""
+    if NAME in ("news", "research", "sec"):
+        import fulltext
+        body = fulltext.INFO.get(url, ([], ""))[1]
+        if len(body) < 200 and NAME != "sec":
+            body = fulltext.fetch_text(url) or body
+    snippet, long = excerpt(body, kw)
+    if key:
+        mark_status(key, add=1)
+    item = {"source": source, "snippet": snippet, "text": long, "id": hashlib.sha1((links[0] + plain).encode()).hexdigest()[:16], "kw": kw,
+            "title": title, "url": url, "time": int(time.time() * 1000)}
+    save("feed.json", ([item] + load("feed.json", []))[:60])
 
 
 def is_message(url):
@@ -82,8 +125,52 @@ def patch_requests():
     requests.post = post
 
 
+def watch(bot):
+    """Следит за источниками, не меняя код самих ботов."""
+    if NAME == "news":
+        real = bot.feedparser.parse
+
+        def parse(url, *a, **k):
+            feed = real(url, *a, **k)
+            mark_status(url, bool(feed.entries) or not feed.bozo)
+            SOURCE.update({e.get("link"): url for e in feed.entries})
+            return feed
+
+        bot.feedparser.parse = parse
+    elif NAME == "sec":
+        tickers, resolve, fetch = {}, bot.resolve_companies, bot.fetch_filings
+
+        def resolve_companies(*a):
+            result = resolve(*a)
+            tickers.update({c["cik"]: c["ticker"] for c in result[0]})
+            return result
+
+        def fetch_filings(cik, *a):
+            try:
+                result = fetch(cik, *a)
+            except Exception:
+                mark_status(tickers.get(cik, str(cik)), False)
+                raise
+            mark_status(tickers.get(cik, str(cik)), True)
+            return result
+
+        bot.resolve_companies, bot.fetch_filings = resolve_companies, fetch_filings
+    elif NAME == "github":
+        search = bot.search_repos
+
+        def search_repos(tag, *a):
+            result = search(tag, *a)
+            mark_status(tag, result is not None)
+            for repo in result or []:
+                SOURCE[repo.get("html_url") or repo.get("url")] = tag
+            return result
+
+        bot.search_repos = search_repos
+
+
 def main(name):
-    global DIR
+    global DIR, NAME
+    NAME = name
     DIR, module = ROOT / name, MODULES[name]
     os.chdir(DIR)
     ext = load("ext.json", {})
@@ -107,7 +194,12 @@ def main(name):
         save("sources_default.json", load("sources_default.json", bot.SOURCES))
         bot.SOURCES = ext.get("sources", bot.SOURCES)
         bot.DIGEST_THRESHOLD = 10**6  # по одной новости на сообщение
+    watch(bot)
     bot.main()
+    if name == "research":
+        fails = load("state.json", {}).get("fails", {})
+        for source in bot.SOURCES:
+            mark_status(source["name"], not fails.get(source["name"]))
     save("hub_state.json", {"last": time.time()})
 
 
