@@ -2894,7 +2894,8 @@
    "https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980?page=3",
    "https://delvingbitcoin.org/t/shrincs-signing-performance-on-hardware-wallets/3809",
    "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=12",
-   "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=13"
+   "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=13",
+   "https://delvingbitcoin.org/t/unmigrated-coins-getting-the-data-on-the-table/3834?page=2"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3048,10 +3049,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 133,
+  "Thinking Machines": 134,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 133,
+  "Solana News": 134,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3160,8 +3161,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Waystone: Bitcoin cryptography upgrade proposal",
-   "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=13#post_250",
+   "title": "Unmigrated coins: getting the data on the table",
+   "url": "https://delvingbitcoin.org/t/unmigrated-coins-getting-the-data-on-the-table/3834?page=2#post_33",
    "exact": true
   },
   "a16z crypto": {
@@ -3187,10 +3188,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 133,
-  "sent": 6,
+  "runs": 134,
+  "sent": 7,
   "by_source": {
-   "Delving Bitcoin": 6
+   "Delving Bitcoin": 7
   }
  }
 }
