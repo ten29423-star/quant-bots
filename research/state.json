@@ -2899,7 +2899,8 @@
    "https://delvingbitcoin.org/t/subject-question-about-the-technical-direction-of-bitcoin-s-post-quantum-upgrade/3654",
    "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=13",
    "https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980?page=4",
-   "https://delvingbitcoin.org/t/qsecp512k1-a-512-bit-alternative-to-p-521-for-bitcoin/4040"
+   "https://delvingbitcoin.org/t/qsecp512k1-a-512-bit-alternative-to-p-521-for-bitcoin/4040",
+   "https://delvingbitcoin.org/t/case-for-vault-in-the-post-quantum-migration-era/4041"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3053,10 +3054,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 305,
+  "Thinking Machines": 306,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 305,
+  "Solana News": 306,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3165,8 +3166,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Qsecp512k1: A 512-bit alternative to P-521 for Bitcoin",
-   "url": "https://delvingbitcoin.org/t/qsecp512k1-a-512-bit-alternative-to-p-521-for-bitcoin/4040#post_1",
+   "title": "Case for VAULT in the Post-Quantum migration era",
+   "url": "https://delvingbitcoin.org/t/case-for-vault-in-the-post-quantum-migration-era/4041#post_2",
    "exact": true
   },
   "a16z crypto": {
@@ -3192,10 +3193,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 305,
-  "sent": 11,
+  "runs": 306,
+  "sent": 12,
   "by_source": {
-   "Delving Bitcoin": 11
+   "Delving Bitcoin": 12
   }
  }
 }
