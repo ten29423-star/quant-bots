@@ -2895,7 +2895,8 @@
    "https://delvingbitcoin.org/t/shrincs-signing-performance-on-hardware-wallets/3809",
    "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=12",
    "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=13",
-   "https://delvingbitcoin.org/t/unmigrated-coins-getting-the-data-on-the-table/3834?page=2"
+   "https://delvingbitcoin.org/t/unmigrated-coins-getting-the-data-on-the-table/3834?page=2",
+   "https://delvingbitcoin.org/t/subject-question-about-the-technical-direction-of-bitcoin-s-post-quantum-upgrade/3654"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3049,10 +3050,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 152,
+  "Thinking Machines": 153,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 152,
+  "Solana News": 153,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3161,8 +3162,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Unmigrated coins: getting the data on the table",
-   "url": "https://delvingbitcoin.org/t/unmigrated-coins-getting-the-data-on-the-table/3834?page=2#post_33",
+   "title": "Subject: Question About the Technical Direction of Bitcoin’s Post-Quantum Upgrade",
+   "url": "https://delvingbitcoin.org/t/subject-question-about-the-technical-direction-of-bitcoin-s-post-quantum-upgrade/3654#post_8",
    "exact": true
   },
   "a16z crypto": {
@@ -3188,10 +3189,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 152,
-  "sent": 7,
+  "runs": 153,
+  "sent": 8,
   "by_source": {
-   "Delving Bitcoin": 7
+   "Delving Bitcoin": 8
   }
  }
 }
