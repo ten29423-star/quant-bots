@@ -1,0 +1,58 @@
+{
+ "https://techcrunch.com/feed/": {
+  "count": 0,
+  "ok": true
+ },
+ "https://www.theverge.com/rss/index.xml": {
+  "count": 0,
+  "ok": true
+ },
+ "https://feeds.arstechnica.com/arstechnica/index": {
+  "count": 0,
+  "ok": true
+ },
+ "https://www.wired.com/feed/rss": {
+  "count": 0,
+  "ok": true
+ },
+ "https://www.technologyreview.com/feed/": {
+  "count": 0,
+  "ok": true
+ },
+ "https://feeds.bbci.co.uk/news/rss.xml": {
+  "count": 1,
+  "ok": true
+ },
+ "https://feeds.npr.org/1001/rss.xml": {
+  "count": 0,
+  "ok": true
+ },
+ "https://www.coindesk.com/arc/outboundfeeds/rss/": {
+  "count": 0,
+  "ok": true
+ },
+ "https://cointelegraph.com/rss": {
+  "count": 0,
+  "ok": true
+ },
+ "https://www.sciencedaily.com/rss/plants_animals.xml": {
+  "count": 0,
+  "ok": true
+ },
+ "https://earther.com/rss": {
+  "count": 0,
+  "ok": true
+ },
+ "https://news.mongabay.com/feed/": {
+  "count": 0,
+  "ok": true
+ },
+ "https://nypost.com/lifestyle/feed/": {
+  "count": 0,
+  "ok": true
+ },
+ "https://nypost.com/wildlife/feed/": {
+  "count": 0,
+  "ok": true
+ }
+}
