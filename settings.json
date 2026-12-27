@@ -1,0 +1,35 @@
+{
+  "keywords": [],
+  "mode": "mark",
+  "bots": {
+    "github": {
+      "color": "#b4a7f5",
+      "enabled": true,
+      "interval": 30,
+      "sound": "ding"
+    },
+    "news": {
+      "color": "#96f2d7",
+      "enabled": true,
+      "interval": 5,
+      "sound": "ding"
+    },
+    "research": {
+      "color": "#74c0fc",
+      "enabled": true,
+      "interval": 30,
+      "sound": "ding"
+    },
+    "sec": {
+      "color": "#ffc078",
+      "enabled": true,
+      "interval": 60,
+      "sound": "ding"
+    }
+  },
+  "ai": {
+    "models": [],
+    "on": false,
+    "prompt": "Кратко, 2–3 предложения по-русски: о чём этот материал и почему он может быть важен."
+  }
+}
