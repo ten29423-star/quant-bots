@@ -12,7 +12,7 @@
   "ok": true
  },
  "https://www.wired.com/feed/rss": {
-  "count": 0,
+  "count": 1,
   "ok": true
  },
  "https://www.technologyreview.com/feed/": {
@@ -24,7 +24,7 @@
   "ok": true
  },
  "https://feeds.npr.org/1001/rss.xml": {
-  "count": 4,
+  "count": 7,
   "ok": true
  },
  "https://www.coindesk.com/arc/outboundfeeds/rss/": {
