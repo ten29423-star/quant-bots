@@ -2,6 +2,17 @@
  {
   "summary": "",
   "source": "Delving Bitcoin",
+  "snippet": "Keeping the baseline and candidate on one Jade Plus unit is what would matter for me, since the cross-compiled stack frame numbers only tell us about code size, not real signing cost. I’m weighing a hardware wallet for personal use and came across Trezor Safe 3 Solar Gold Review: Crypto Hardware Wallet with Secure Elem…",
+  "text": "Keeping the baseline and candidate on one Jade Plus unit is what would matter for me, since the cross-compiled stack frame numbers only tell us about code size, not real signing cost. I’m weighing a hardware wallet for personal use and came across Trezor Safe 3 Solar Gold Review: Crypto Hardware Wallet with Secure Element, but your benchmark is about timing discipline, not features. For the UXMSS comparison, will you reset the device between the checkpoint-on and checkpoint-off runs so the first signature after restart is measured the same way each time?",
+  "id": "0793a70568b9fe7e",
+  "kw": [],
+  "title": "Could someone run a paired SHRINCS benchmark on a Jade Plus?",
+  "url": "https://delvingbitcoin.org/t/could-someone-run-a-paired-shrincs-benchmark-on-a-jade-plus/3710#post_2",
+  "time": 1798408547649
+ },
+ {
+  "summary": "",
+  "source": "Delving Bitcoin",
   "snippet": "Alternatively/additionally, I guess switching to Flock or Binius64 where sha256 is faster could help? First time posting here, sorry if this has already been discussed. Is on-chain verification through OP_CAT in Tapscript still something you’re considering, or is chainproof verify-snapshot meant to be strictly off-chai…",
   "text": "Alternatively/additionally, I guess switching to Flock or Binius64 where sha256 is faster could help? First time posting here, sorry if this has already been discussed. Is on-chain verification through OP_CAT in Tapscript still something you’re considering, or is chainproof verify-snapshot meant to be strictly off-chain? I’ve been exploring M31 / QM31 arithmetic in Tapscript lately, and M31 (like Stwo uses) seems to has a nice advantage here, the elements fit directly into Script’s 32-bit signed integers without needing OP_MUL, which could possiblu make Script-level verification a lot more practical. Binius64 and Flock make a lot of sense from the SHA-256 proving side, so I was wondering which side matters more here…",
   "id": "535fefc41d7a87e2",
