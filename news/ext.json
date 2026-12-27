@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "interval": 5,
+  "keywords": [],
+  "mode": "mark",
+  "ai": {
+    "telegram": false,
+    "prompt": "Кратко, 2–3 предложения по-русски: о чём этот материал и почему он может быть важен.",
+    "models": []
+  }
+}
