@@ -12,7 +12,7 @@
   "ok": true
  },
  "https://www.wired.com/feed/rss": {
-  "count": 1,
+  "count": 3,
   "ok": true
  },
  "https://www.technologyreview.com/feed/": {
@@ -20,7 +20,7 @@
   "ok": true
  },
  "https://feeds.bbci.co.uk/news/rss.xml": {
-  "count": 41,
+  "count": 42,
   "ok": true
  },
  "https://feeds.npr.org/1001/rss.xml": {
@@ -49,7 +49,7 @@
  },
  "https://nypost.com/lifestyle/feed/": {
   "count": 7,
-  "ok": false
+  "ok": true
  },
  "https://nypost.com/wildlife/feed/": {
   "count": 0,

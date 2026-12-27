@@ -1,6 +1,39 @@
 [
  {
   "summary": "",
+  "source": "BBC News",
+  "snippet": "Image caption, The alarm was raised at BAE Systems' Scotstoun yard shortly after 09:30 on Saturday ByBenjamin Russell BBC Scotland Published 11 minutes ago A defence firm has launched an investigation after the Royal Navy warship HMS Glasgow took on water. The Scottish Fire and Rescue Service sent two appliances to BAE…",
+  "text": "Image caption, The alarm was raised at BAE Systems' Scotstoun yard shortly after 09:30 on Saturday ByBenjamin Russell BBC Scotland Published 11 minutes ago A defence firm has launched an investigation after the Royal Navy warship HMS Glasgow took on water. The Scottish Fire and Rescue Service sent two appliances to BAE Systems' site in Scotstoun, Glasgow, just after 09:30 on Saturday, after being alerted to \"reports of flooding within a ship\". The company, which is currently fitting out the vessel, said it had worked alongside the fire service and all of the water had now been pumped out. A spokesperson added: \"An investigation into the cause of this incident is under way.\" HMS Glasgow is the ninth Royal Navy warship to carry the name, and the first of eight Type 26 frigates being built by BAE Systems at its Glasgow yards in Govan and Scotstoun. The 150m (492ft) vessel, which will have a crew of 161, was laid down in Govan in 2017 and launched into the River Clyde at the end of 2022. Image source, MOD Image caption, The ship was officially named by the Princess of Wales in a ceremony last year Speaking at the time, the Royal Navy's Second Sea Lord Vice Admiral, Sir Martin Connell, said the ship was \"a pure-bred Anti-Submarine Warfare platform, setting the standard for naval warfare\". She was officially named in May 2025 by the Princess of Wales who smashed a bottle of whisky against the hull. Chancellor John Healey and Defence Secretary Wes Streeting were pictured on board HMS Glasgow during a visit to the Govan yard in October. All eight Type 26 frigates are named after UK cities and are expected to enter service between 2028 and the mid-2030s. Their primary role will be anti-submarine warfare, including protecting aircraft carriers and Trident submarines. Related topics BAE Systems Royal Navy British Armed Forces Glasgow More on this story Fire crews called after Royal Navy warship HMS Glasgow takes on water Published 17 hours ago Kate officially names new Royal Navy warship HMS Glasgow Published 22 May 2025 New Navy frigate makes first journey on giant barge Published 30 August 2024",
+  "id": "b8f7115a2cbf07a3",
+  "kw": [],
+  "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
+  "url": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss",
+  "time": 1798368044773
+ },
+ {
+  "summary": "",
+  "source": "WIRED",
+  "snippet": "Save this story Save this story In the not-too-distant future, the flavor of Arabica coffee—the plant species that produces most of the world’s coffee beans—could deteriorate significantly due to climate change. New research, published in Frontiers in Plant Science, indicates that rising temperatures and climate-relate…",
+  "text": "Save this story Save this story In the not-too-distant future, the flavor of Arabica coffee—the plant species that produces most of the world’s coffee beans—could deteriorate significantly due to climate change. New research, published in Frontiers in Plant Science, indicates that rising temperatures and climate-related variations in water availability are already affecting the cup of coffee you drink in the morning, especially if you like high-quality beans. The coffee analyzed in the study was grown near the city of Antigua in the Guatemalan highlands, where volcanic soils and atmospheric conditions favor coffee cultivation. Beans from Antigua are considered especially high-quality and command prices up to 88 percent higher, on average, than those from other parts of Guatemala. The samples included three types of Arabica cultivars: Bourbon-Typica, native Ethiopian varieties, and introgressed varieties—the latter being partially descended from Arabica coffee plants crossed with a second species, known as Coffea canephora. For the trials, the researchers processed the beans under the same conditions, even using a single grinder for consistency. To evaluate the beans, the scientists brought in a group of certified “cuppers,” essentially sommeliers for coffee. And much like a sommelier would for wine, the cuppers analyze each brew across several categories, collectively known as the coffee’s “sensory quality.” This includes the aroma, flavor, acidity, body, and aftertaste, and considering these variables, the cuppers assign each sample a score out of 100 points. The authors correlated these scores with historical specialty coffee prices, recorded in a commercial database, to estimate the market value that each farm’s product could achieve. Then to identify the influence of climatic conditions, the team compared the ratings with records of temperature, precipitation, and drought. They also considered other factors, such as altitude, the variety grown, and processing methods. Using this dataset, the researchers applied statistical models to project the potential effects on coffee quality and price under two global warming scenarios—one in which temperatures rise by 2 degrees Celsius relative to the preindustrial average and the other with temperatures rising by 4 degrees. Their projections showed that with 2 degrees of warming, the average coffee quality rating would drop only slightly, by a little less than a point. However, their analyses predicted that at 4…",
+  "id": "1d7125a3eec94393",
+  "kw": [],
+  "title": "Climate Change Is Coming for Your Cup of Coffee",
+  "url": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
+  "time": 1798368043279
+ },
+ {
+  "summary": "",
+  "source": "WIRED",
+  "snippet": "Save this story Save this story I enjoy customizing my smartphone, from notifications to wallpapers, but I’ve never really latched onto widgets before. Most widgets felt superfluous, saving me only a tap or two. After spending a week using personalized widgets I vibe-coded with Anthropic’s Claude, I’ve been converted. …",
+  "text": "Save this story Save this story I enjoy customizing my smartphone, from notifications to wallpapers, but I’ve never really latched onto widgets before. Most widgets felt superfluous, saving me only a tap or two. After spending a week using personalized widgets I vibe-coded with Anthropic’s Claude, I’ve been converted. It’s true. I’m a widget guy now. Even though Claude’s current build process is slow and a bit cumbersome, the personalized experiences are making my phone’s home screen feel like a fresh, interactive canvas. Anthropic launched a new Claude capability earlier in December, building on its vibe-coding feature, called Artifacts, and uses those code-generating capabilities to build custom widgets you can add to your home screen. The feature is in beta on iOS and Android and is accessible only to users of Claude’s paid plans, which start at $20 a month. Courtesy of Anthropic All I had to do was request the specific widget I wanted, and Claude found the data sources and designed the widget’s layout for multiple sizing formats. The biggest drawback is that it’s a lengthy process. In my tests, I requested a new widget using Claude’s mobile app and set my phone down for 30 minutes. When I came back, Claude had only just finished generating the widget. YouTube’s premade widget options only include functions to search or browse the platform. I wanted to see the most recent uploads from my favorite channels, without opening the app and likely getting distracted by all the options. So I asked Claude to make a widget showing just the latest uploads from my four favorite channels, and it worked perfectly. The extra-large version of this widget takes up a full page on my home screen, with the latest video titles and thumbnails available for one-tap plays. Another favorite vibe-coded widget I made is a Golden State Warriors ticket deal tracker. I pointed Claude at Gametime, a ticket reseller, and asked it to check for deals every few hours. Claude even designed the widget using the team’s colors, blue and golden yellow, without my asking. The finished build prominently shows the lowest ticket price listed on Gametime for the next home game, the tip-off time, and their opponent. Perfect for checking at a glance to see when cheap tickets drop. Courtesy of Anthropic These widgets have limitations, like connecting directly to just one app per widget and eating into your usage limit with every request to Claude. Also, many sensitive apps are blocked. So, you can’t …",
+  "id": "e56742136ee0ad66",
+  "kw": [],
+  "title": "It’s Official. I’m a Widget Guy Now",
+  "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+  "time": 1798368042067
+ },
+ {
+  "summary": "",
   "source": "NPR Topics: News",
   "snippet": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism. It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheava…",
   "text": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism. It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
@@ -614,35 +647,5 @@
   "title": "Viral Times Square bakery unveils champagne donut to help you ring in the new year",
   "url": "https://nypost.com/2026/12/26/us-news/nyc-bakery-im-donut-has-new-years-eve-champagne-donut/",
   "time": 1798307141246
- },
- {
-  "source": "Gizmodo",
-  "snippet": "Though every year has many video games that stand out critically or financially, 2026 is certainly one of the biggest to date. It might be the most substantial as well, and not just because Grand Theft Auto VI occupied everyone’s thoughts. If anything, Rockstar’s latest was a sizable was addition to a year where games …",
-  "text": "Though every year has many video games that stand out critically or financially, 2026 is certainly one of the biggest to date. It might be the most substantial as well, and not just because Grand Theft Auto VI occupied everyone’s thoughts. If anything, Rockstar’s latest was a sizable was addition to a year where games took up oxygen in ways that were expected, interesting, and often frustrating. Nowhere is this clearer than in film and TV. From January 2026 to now, every month had at least one adaptation grace the screen. Some, like Mortal Kombat II and Cyberpunk: Edgerunners II, were based on popular games; others were based on indie hits such as Iron Lung and The Mortuary Assistant. The Super Mario Galaxy Movie might’ve been the top earner, but Zach Cregger’s Resident Evil had a clearer staying power with audiences thanks to piggybacking off his 2025 hit Weapons and putting everyone’s favorite sad white boy Austin Abrams as the lead. Who needs complete fidelity to the source material when you can watch him suck at being a Resident Evil protagonist? On the small screen, video games were represented via online and streaming series. Naturally, Cyberpunk: Edgerunners II was the biggest, joined by surprises including an adaptation of Suikoden II and Paramount+’s Among Us and Golden Axe shows. Personally, one of the more engaging was Diomedéa’s Young Ladies Don’t Play Fighting Games. Most game adaptations want to tell a story within the IP or prove games are creatively and financially fertile for future exploration. But in using Street Fighter 6 (continuing from the live-action show using Street Fighter V), the Young Ladies anime was more interested in showing fighting games’ impact on their players. At the same time it wants you to see Aya and Mio could only have come together from their love of the game, you’re meant to understand the anime’s characters need a fuller life and to leave toxic thoughts behind. © TRIGGER/CD Projekt RED/Netflix Speaking of ditching toxicity, how about Grand Theft Auto VI? Of the game’s many accomplishments, it’s how it was truly something for everyone: players fell in love with the life sim elements evolved from GTA V and Red Dead Redemption II, and most importantly, fallen in love with Lucia and Jason. Big shock, the internet (and women in particular!) glommed onto two attractive people and the actors who play them, but the affection for the criminal couple feels tangibly different than other internet-beloved pairings. This is t…",
-  "id": "06654fb0f0e356bf",
-  "kw": [],
-  "title": "2026 Is the Year Video Games Were the World",
-  "url": "https://gizmodo.com/2026-is-the-year-video-games-were-the-world-2000853469",
-  "time": 1798306533757
- },
- {
-  "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-  "snippet": "",
-  "text": "",
-  "id": "9650e90b65ff7b74",
-  "kw": [],
-  "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-  "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
-  "time": 1798306251297
- },
- {
-  "source": "NPR Topics: News",
-  "snippet": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut. Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six…",
-  "text": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut. Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut. (Image credit: Hassan Ammar)",
-  "id": "a8adde467192411f",
-  "kw": [],
-  "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-  "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-  "time": 1798305643367
  }
 ]
