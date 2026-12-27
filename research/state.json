@@ -2900,7 +2900,8 @@
    "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=13",
    "https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980?page=4",
    "https://delvingbitcoin.org/t/qsecp512k1-a-512-bit-alternative-to-p-521-for-bitcoin/4040",
-   "https://delvingbitcoin.org/t/case-for-vault-in-the-post-quantum-migration-era/4041"
+   "https://delvingbitcoin.org/t/case-for-vault-in-the-post-quantum-migration-era/4041",
+   "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=14"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3054,10 +3055,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 319,
+  "Thinking Machines": 320,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 319,
+  "Solana News": 320,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3166,8 +3167,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Case for VAULT in the Post-Quantum migration era",
-   "url": "https://delvingbitcoin.org/t/case-for-vault-in-the-post-quantum-migration-era/4041#post_2",
+   "title": "Waystone: Bitcoin cryptography upgrade proposal",
+   "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=14#post_266",
    "exact": true
   },
   "a16z crypto": {
@@ -3193,10 +3194,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 319,
-  "sent": 12,
+  "runs": 320,
+  "sent": 13,
   "by_source": {
-   "Delving Bitcoin": 12
+   "Delving Bitcoin": 13
   }
  }
 }
