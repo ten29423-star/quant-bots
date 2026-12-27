@@ -2902,7 +2902,8 @@
    "https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980?page=4",
    "https://delvingbitcoin.org/t/qsecp512k1-a-512-bit-alternative-to-p-521-for-bitcoin/4040",
    "https://delvingbitcoin.org/t/case-for-vault-in-the-post-quantum-migration-era/4041",
-   "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=14"
+   "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=14",
+   "https://delvingbitcoin.org/t/sok-waystone-hashcover-and-hsm-support/3833"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3056,10 +3057,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 503,
+  "Thinking Machines": 504,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 503,
+  "Solana News": 504,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3168,8 +3169,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Waystone: Bitcoin cryptography upgrade proposal",
-   "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=14#post_266",
+   "title": "SoK: Waystone, Hashcover, and HSM support",
+   "url": "https://delvingbitcoin.org/t/sok-waystone-hashcover-and-hsm-support/3833#post_5",
    "exact": true
   },
   "a16z crypto": {
@@ -3195,10 +3196,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 503,
-  "sent": 14,
+  "runs": 504,
+  "sent": 15,
   "by_source": {
-   "Delving Bitcoin": 13,
+   "Delving Bitcoin": 14,
    "Google DeepMind": 1
   }
  }
