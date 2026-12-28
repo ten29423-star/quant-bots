@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "Ars Technica",
+  "snippet": "The good, the bad, and the hype of AI's role in today's security regimens. The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with …",
+  "text": "The good, the bad, and the hype of AI's role in today's security regimens. The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels. Let’s unpack. Muse: The poster child for AI insecurity Muse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI security failures so severe that they pose a clear and present danger not only to users but potentially to non-AI users who interact with them. Within days of CEO and founder Mark Zuckerberg declaring that Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle discovered a zero-day vulnerability that gave installed apps and terminal commands complete control of the agent. Read full article Comments",
+  "id": "32e7e4fcfd92587a",
+  "kw": [],
+  "title": "2026 was the year that AI changed security forever",
+  "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+  "time": 1798463133033
+ },
+ {
+  "summary": "",
   "source": "Latest Lifestyle News | New York Post",
   "snippet": "Larry Beresford turned 70 earlier this year. He doesn't feel old — and he's still trying new things. Larry Beresford turned 70 earlier this year. He doesn't feel old — and he's still trying new things.",
   "text": "Larry Beresford turned 70 earlier this year. He doesn't feel old — and he's still trying new things. Larry Beresford turned 70 earlier this year. He doesn't feel old — and he's still trying new things.",
@@ -647,16 +658,5 @@
   "title": "'No basis' for border poll, reiterate UK officials, as Irish plans continue",
   "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
   "time": 1798451454751
- },
- {
-  "summary": "",
-  "source": "BBC News",
-  "snippet": "Image source, Reuters Image caption, Hezbollah members were among those in attendence for Abu Issa's funeral ByRaffi Berg and Helen Davidson Published 26 December 2026 Updated 27 December 2026 Crowds of supporters have taken to the streets of Beirut for the funeral of Hezbollah's top military commander who was assassin…",
-  "text": "Image source, Reuters Image caption, Hezbollah members were among those in attendence for Abu Issa's funeral ByRaffi Berg and Helen Davidson Published 26 December 2026 Updated 27 December 2026 Crowds of supporters have taken to the streets of Beirut for the funeral of Hezbollah's top military commander who was assassinated in an Israeli air strike in the south of the Lebanese capital. The Israel Defense Forces (IDF) said in a social media post on Saturday that it hit Bilal Abu Issa, chief-of-staff for the Iran-backed Shia Islamist group, \"at a hideout in the Mount Lebanon area in order to remove an immediate threat\". Hezbollah confirmed the death of its \"senior Jihadi commander\" Abu Issa \"following a treacherous Israeli attack\". The strike marks Israel's most significant attack on the Lebanese armed group since Gadi Eisenkot replaced Benjamin Netanyahu as prime minister this month. Figure caption, 'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession Lebanese President Joseph Aoun condemned the strike that killed Abu Issa as \"unacceptable\", saying it \"adds to the series of violations by Israel\" of a US-brokered ceasefire deal. Israel's Defence Minister Avigdor Lieberman said its military \"will act on all fronts to prevent our enemies from recovering, building up their strength and returning to threaten\" his nation. Israel also killed a Hamas West Bank leader, Shakib al-Awiwi, in a strike near Gaza City on Saturday - one of 11 people Gaza's emergency services said were killed by Israel that day. Abu Issa was second in command to Hezbollah Secretary-General Naim Qassem, taking on the role about one year ago. Speaking at the funeral, the head of Hezbollah's executive council, Ali Damous, said \"in loyalty to the blood\" of Abu Issa \"we will continue our action with full determination and strength in rejection of the government's unjust decisions\". He also warned that the killing \"opens a new phase ... marked by US-Israeli escalation, and will have dangerous consequences and repercussions not only for Lebanon, but for the whole region\". Image source, EPA Image caption, Bilal Abu Issa was targeted in an area south of Beirut, the Israeli military says He is the third Hezbollah military chief to have been killed by Israel since October 2023, when the group began firing at Israeli positions in what it said was in support of Palestinians in Gaza. After an initial ceasefire beginning in November 2024, fighting resumed in March this y…",
-  "id": "344758d2ff35a6ce",
-  "kw": [],
-  "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-  "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-  "time": 1798451453846
  }
 ]
