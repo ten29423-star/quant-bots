@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "Cointelegraph.com News",
+  "snippet": "Written by Helen Partz, staff writerEdited by Yohan Yun, staff editor Written by Helen Partz, staff writer Edited by Yohan Yun, staff editor China warns of crypto mining malware targeting AI developers Latest NewsPublishedDec 28, 2026 The malware can mine more than 30 cryptocurrencies and steal login credentials from A…",
+  "text": "Written by Helen Partz, staff writerEdited by Yohan Yun, staff editor Written by Helen Partz, staff writer Edited by Yohan Yun, staff editor China warns of crypto mining malware targeting AI developers Latest NewsPublishedDec 28, 2026 The malware can mine more than 30 cryptocurrencies and steal login credentials from AI coding tools including Claude Code and Cursor. SummaryHideShow Chinese cybersecurity researchers warned that a Windows Trojan targeting AI developers can hijack computing power to mine more than 30 cryptocurrencies and steal login credentials. The malware targets Claude Code, Cursor, Telegram, Discord and 18 web browsers, while disguising itself with a fake Nvidia certificate to evade detection. Researchers urged isolation of infected computers and changes to compromised credentials. AI-generated, editor-reviewed Chinese cybersecurity researchers have warned of malware targeting artificial intelligence developers that can hijack computing power to mine more than 30 cryptocurrencies and steal login credentials. China’s National Computer Virus Emergency Response Center and the National Engineering Laboratory for Computer Virus Prevention and Control Technology issued a warning on Monday about a Windows-based Trojan that can run seven crypto mining programs. An accompanying technical report identified AI-powered coding tools, including Anthropic’s Claude Code and Anysphere’s Cursor, as targets for credential theft. The malware also targets messaging platforms Telegram and Discord and 18 web browsers. The researchers said the growing adoption of AI has made computing resources, particularly high-value graphics processing units (GPUs), an increasingly attractive target for cybercriminals. Malware uses fake Nvidia certificate to evade detection The malware disguises itself as a Windows system service and uses a fake digital certificate bearing the name of US chipmaker Nvidia to evade security checks, according to the researchers. The Trojan supports mining a range of proof-of-work cryptocurrencies, including Kaspa (KAS), Conflux (CFX), Ergo (ERG), Flux (FLUX) and Ravencoin (RVN), according to the technical report. Cryptocurrency mining programs and coins supported by the malware. Source: National Computer Virus Emergency Response Center The malware can adjust its mining activity based on GPU temperatures and available computing resources to avoid detection. Unauthorized mining could increase victims’ electricity bills and accelerate hardware wear…",
+  "id": "e5e859408d90f3bc",
+  "kw": [],
+  "title": "China warns of crypto mining malware targeting AI developers",
+  "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "time": 1798447540430
+ },
+ {
+  "summary": "",
   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
   "snippet": "",
   "text": "",
@@ -647,16 +658,5 @@
   "title": "Tributes to men killed in Christmas Day house fire",
   "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss",
   "time": 1798400739515
- },
- {
-  "summary": "",
-  "source": "BBC News",
-  "snippet": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS Astronauts complete six-hour spacewalk to fix faulty pump on ISSClose Two astronauts have completed a six-hour spacewalk mission to repair a faulty pump that shut down \"unexpectedly\" on the International Space Station (ISS) earlier this week. Anil Menon a…",
-  "text": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS Astronauts complete six-hour spacewalk to fix faulty pump on ISSClose Two astronauts have completed a six-hour spacewalk mission to repair a faulty pump that shut down \"unexpectedly\" on the International Space Station (ISS) earlier this week. Anil Menon and Joshua Kutryk spent several hours trying to fix the fault. They previously tried to resolve the issue during a Christmas Eve spacewalk but ran into \"repeated problems\". In this spacewalk, the astronauts safely removed and stored the faulty pump, and secured the electrical wires to the new pump unit. Two crew members are expected to head back out for a third spacewalk so they can resolve the cooling issue on the ISS. Nasa earlier said this would not take place before 29 December. Read more on this story. Subsection World Published 32 minutes ago Share close panel Share page Copy link About sharing Related topics International Space Station Follow International Space Station Space exploration Follow Space exploration Nasa Follow Nasa Read description",
-  "id": "ff03e0e96191566c",
-  "kw": [],
-  "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-  "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-  "time": 1798400437803
  }
 ]
