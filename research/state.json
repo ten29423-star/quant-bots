@@ -2908,7 +2908,8 @@
    "https://delvingbitcoin.org/t/could-someone-run-a-paired-shrincs-benchmark-on-a-jade-plus/3710",
    "https://delvingbitcoin.org/t/bip-draft-p2mr-fields-for-psbt/4051",
    "https://delvingbitcoin.org/t/regscript-a-formally-verified-register-based-bitcoin-script-upgrade-for-post-quantum-signatures/4052",
-   "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=14"
+   "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=14",
+   "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=15"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3062,10 +3063,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 612,
+  "Thinking Machines": 613,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 612,
+  "Solana News": 613,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3174,8 +3175,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Hashstone: Hashcover + P-521",
-   "url": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=14#post_262",
+   "title": "Waystone: Bitcoin cryptography upgrade proposal",
+   "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=15#post_286",
    "exact": true
   },
   "a16z crypto": {
@@ -3201,10 +3202,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 612,
-  "sent": 20,
+  "runs": 613,
+  "sent": 21,
   "by_source": {
-   "Delving Bitcoin": 19,
+   "Delving Bitcoin": 20,
    "Google DeepMind": 1
   }
  }

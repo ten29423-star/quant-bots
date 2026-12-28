@@ -2,6 +2,17 @@
  {
   "summary": "",
   "source": "Delving Bitcoin",
+  "snippet": "LOL. A Tripwire supporter talking about defending property rights. You cannot make this stuff up. A Tripwire that indiscriminately invalidates previously valid spend paths WILL freeze coins. So much for property rights. False. (a) As long as users don’t reuse addresses or leak pubkeys, their secp256k1 pubkeys stay hidd…",
+  "text": "LOL. A Tripwire supporter talking about defending property rights. You cannot make this stuff up. A Tripwire that indiscriminately invalidates previously valid spend paths WILL freeze coins. So much for property rights. False. (a) As long as users don’t reuse addresses or leak pubkeys, their secp256k1 pubkeys stay hidden behind a hash. No quantum computer can steal those coins unless the owner chooses to spend via the secp256k1 leaf. (b) A mempool-speed quantum computer won’t appear out of thin air. There will be plenty of signs along the way (including actually factoring 21). Once signs of practicality show up, wallets and users will move away from standalone secp256k1 immediately and migrate via the SHRINCS fallback. (c) Before worrying about standalone secp256k1 users in P2MR (whose UTXOs are likely small value anyway), worry about Satoshi’s coins. They are several orders of magnitude larger. There’s no use debating Tripwire here. It isn’t part of Waystone, and this is the Waystone thread.",
+  "id": "ea041215e3e00103",
+  "kw": [],
+  "title": "Waystone: Bitcoin cryptography upgrade proposal",
+  "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=15#post_286",
+  "time": 1798448135687
+ },
+ {
+  "summary": "",
+  "source": "Delving Bitcoin",
   "snippet": "I think most hashstone fans are okay with, even supportive of, opt in tripwires, but they have a lot more engineering surface and thus more political risk. Like … NUMS tripwire is obvious but arguably never trips, miner-does stuff tripwire just sounds like a terrible incentive to lobby sometimes-absentee miners to disa…",
   "text": "I think most hashstone fans are okay with, even supportive of, opt in tripwires, but they have a lot more engineering surface and thus more political risk. Like … NUMS tripwire is obvious but arguably never trips, miner-does stuff tripwire just sounds like a terrible incentive to lobby sometimes-absentee miners to disable stuff for no good reason (with a minor potential conflict of interest in terms of driving up fee pressure). A nums disable is at least evidence that the attack is somehow “worth it” for worthless outputs. I think no one would advocate for K1 in the spec (even as a hybrid! though they might want a second unrelated curve as a hybrid!) if a nums break existed today for K1. In any case, opt in is also about preserving confidence against sabotage and protecting middle ground usage (e.g. no “opt in” is likely desirable for k1 in a multifactor script where other factors already guarantee more secure cryptosystems) Once you’re out of NUMS disabling… different users would rightfully have different key tolerances, if the security story becomes stable at 2^85 fully costed non-amortizable per key bitops that implies a certain energy cost so even though you could argue that it’s “broken” with an attack at that level, keys with a value a tiny fraction of that are as economically safe as anything else in Bitcoin.",
   "id": "b5382ad274fc5df9",
