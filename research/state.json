@@ -2905,7 +2905,8 @@
    "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=14",
    "https://delvingbitcoin.org/t/sok-waystone-hashcover-and-hsm-support/3833",
    "https://delvingbitcoin.org/t/a-stark-proof-of-bitcoins-utxo-set-at-block-972-500-with-circuits-proven-in-lean/3070",
-   "https://delvingbitcoin.org/t/could-someone-run-a-paired-shrincs-benchmark-on-a-jade-plus/3710"
+   "https://delvingbitcoin.org/t/could-someone-run-a-paired-shrincs-benchmark-on-a-jade-plus/3710",
+   "https://delvingbitcoin.org/t/bip-draft-p2mr-fields-for-psbt/4051"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3059,10 +3060,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 595,
+  "Thinking Machines": 596,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 595,
+  "Solana News": 596,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3171,8 +3172,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Could someone run a paired SHRINCS benchmark on a Jade Plus?",
-   "url": "https://delvingbitcoin.org/t/could-someone-run-a-paired-shrincs-benchmark-on-a-jade-plus/3710#post_2",
+   "title": "[BIP Draft] P2MR fields for PSBT",
+   "url": "https://delvingbitcoin.org/t/bip-draft-p2mr-fields-for-psbt/4051#post_1",
    "exact": true
   },
   "a16z crypto": {
@@ -3198,10 +3199,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 595,
-  "sent": 17,
+  "runs": 596,
+  "sent": 18,
   "by_source": {
-   "Delving Bitcoin": 16,
+   "Delving Bitcoin": 17,
    "Google DeepMind": 1
   }
  }
