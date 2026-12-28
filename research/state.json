@@ -2909,7 +2909,9 @@
    "https://delvingbitcoin.org/t/bip-draft-p2mr-fields-for-psbt/4051",
    "https://delvingbitcoin.org/t/regscript-a-formally-verified-register-based-bitcoin-script-upgrade-for-post-quantum-signatures/4052",
    "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=14",
-   "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=15"
+   "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=15",
+   "https://delvingbitcoin.org/t/completing-waystone-p2mr-post-quantum-non-aggregation-two-truc-policy-cliffs-and-a-pure-hash-fix-for-op-ccv/4061",
+   "https://delvingbitcoin.org/t/rate-limit-exposed-key-coins-after-the-sunset-instead-of-freezing-them/4062"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3063,10 +3065,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 626,
+  "Thinking Machines": 627,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 626,
+  "Solana News": 627,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3175,8 +3177,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Waystone: Bitcoin cryptography upgrade proposal",
-   "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=15#post_286",
+   "title": "Rate-limit exposed-key coins after the sunset instead of freezing them",
+   "url": "https://delvingbitcoin.org/t/rate-limit-exposed-key-coins-after-the-sunset-instead-of-freezing-them/4062#post_1",
    "exact": true
   },
   "a16z crypto": {
@@ -3202,10 +3204,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 626,
-  "sent": 21,
+  "runs": 627,
+  "sent": 23,
   "by_source": {
-   "Delving Bitcoin": 20,
+   "Delving Bitcoin": 22,
    "Google DeepMind": 1
   }
  }
