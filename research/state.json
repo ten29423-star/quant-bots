@@ -2913,7 +2913,8 @@
    "https://delvingbitcoin.org/t/completing-waystone-p2mr-post-quantum-non-aggregation-two-truc-policy-cliffs-and-a-pure-hash-fix-for-op-ccv/4061",
    "https://delvingbitcoin.org/t/rate-limit-exposed-key-coins-after-the-sunset-instead-of-freezing-them/4062",
    "https://delvingbitcoin.org/t/grin-mimblewimble-and-how-nothing-is-yet-broken/4064",
-   "https://delvingbitcoin.org/t/shrincs-sf-sl-key-review/3808"
+   "https://delvingbitcoin.org/t/shrincs-sf-sl-key-review/3808",
+   "https://delvingbitcoin.org/t/shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore/3666?page=2"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3068,10 +3069,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 642,
+  "Thinking Machines": 643,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 642,
+  "Solana News": 643,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3180,8 +3181,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "SHRINCS SF+SL Key Review",
-   "url": "https://delvingbitcoin.org/t/shrincs-sf-sl-key-review/3808#post_9",
+   "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
+   "url": "https://delvingbitcoin.org/t/shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore/3666?page=2#post_29",
    "exact": true
   },
   "a16z crypto": {
@@ -3207,10 +3208,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 642,
-  "sent": 26,
+  "runs": 643,
+  "sent": 27,
   "by_source": {
-   "Delving Bitcoin": 24,
+   "Delving Bitcoin": 25,
    "Google DeepMind": 1,
    "a16z crypto": 1
   }
