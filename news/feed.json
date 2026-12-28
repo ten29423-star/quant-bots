@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "Ars Technica",
+  "snippet": "So far, no details on what's gone wrong, or schedule for restoring access. The quiet week between Christmas and New Year's is often a good opportunity for people to catch up on things they've neglected during the busy year that came before. Those in the research community who were planning on taking the opportunity may…",
+  "text": "So far, no details on what's gone wrong, or schedule for restoring access. The quiet week between Christmas and New Year's is often a good opportunity for people to catch up on things they've neglected during the busy year that came before. Those in the research community who were planning on taking the opportunity may have run into a roadblock, though: Access to all the papers hosted by a major scientific publisher has been lost for five days, and there's no indication of when it might be restored. Springer-Nature, which hosts all the journals from (as its name implies) Nature and Springer as well as the open-access BioMed Central, has been down since December 24th. Collectively, Nature and BioMed Central publish roughly 500 journals, and Springer handles many more. Trying to get an accurate, up-to-date account of just how many journals are affected is impossible, because going to any of the publisher's properties brings up a lightly branded \"503 Service Unavailable\" message from the site's Fastly content delivery network saying \"Backend is unhealthy.\" (This is the CDN telling visitors that its connectivity health check to Springer-Nature's origin server or servers is failing, which is what would happen if the origin is offline.) Want to read some science over the holidays? You may be out of luck. A statement on the company's LinkedIn page is slightly more forthcoming. \"Internal teams are working with urgency alongside external cybersecurity specialists to determine the scope of the incident,\" it reads. \"The team has proactively suspended some systems for security reasons while they investigate.\" Read full article Comments",
+  "id": "205586c448dd7070",
+  "kw": [],
+  "title": "Big scientific publisher down for five days due to cybersecurity incident",
+  "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+  "time": 1798471532497
+ },
+ {
+  "summary": "",
   "source": "The Verge",
   "snippet": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\"…",
   "text": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […] President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" Congress unanimously passed the Export Controls Modernization Act of 2026 last week, driven by heightened AI chip smuggling concerns and Nvidia CEO Jensen Huang's affair with an alleged Chinese spy. It consists of a package of rules that bans the sale of Nvidia's most advanced Blackwell chips to China and requires the Trump a … Read the full story at The Verge.",
@@ -647,16 +658,5 @@
   "title": "Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station",
   "url": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/",
   "time": 1798454132611
- },
- {
-  "summary": "",
-  "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-  "snippet": "",
-  "text": "",
-  "id": "c36b2b27885d97e9",
-  "kw": [],
-  "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
-  "url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
-  "time": 1798453536498
  }
 ]
