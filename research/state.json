@@ -2944,7 +2944,8 @@
    "https://a16zfrontier.com/posts/article/blockchains-create-net-new-markets",
    "https://a16zfrontier.com/posts/article/rwa-perps-charts",
    "https://a16zfrontier.com/posts/article/sec-clarify-exchange-rules-blockchains",
-   "https://a16zfrontier.com/posts/article/us-senate-prevent-next-ftx"
+   "https://a16zfrontier.com/posts/article/us-senate-prevent-next-ftx",
+   "https://a16zfrontier.com/posts/article/power-myth-unix-gilgamesh"
   ],
   "SEC Press Releases": [
    "https://sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
@@ -3066,10 +3067,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 635,
+  "Thinking Machines": 636,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 635,
+  "Solana News": 636,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3183,8 +3184,8 @@
    "exact": true
   },
   "a16z crypto": {
-   "title": "A few of the things we’re excited about at the frontier (2027)",
-   "url": "https://a16zfrontier.com/posts/article/big-ideas-2027/",
+   "title": "The power of myth: Unix as our Gilgamesh",
+   "url": "https://a16zfrontier.com/posts/article/power-myth-unix-gilgamesh/",
    "exact": true
   },
   "SEC Press Releases": {
@@ -3205,11 +3206,12 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 635,
-  "sent": 24,
+  "runs": 636,
+  "sent": 25,
   "by_source": {
    "Delving Bitcoin": 23,
-   "Google DeepMind": 1
+   "Google DeepMind": 1,
+   "a16z crypto": 1
   }
  }
 }
