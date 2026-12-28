@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+  "snippet": "",
+  "text": "",
+  "id": "e2dae1cf0192de99",
+  "kw": [],
+  "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+  "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+  "time": 1798434638950
+ },
+ {
+  "summary": "",
   "source": "Cointelegraph.com News",
   "snippet": "Written by Felix Ng, staff editorEdited by Yohan Yun, staff editor Written by Felix Ng, staff editor Edited by Yohan Yun, staff editor No ‘Merry Christmas’ for crypto as holiday hacks hit record high Latest NewsPublishedDec 28, 2026 At least 13 crypto projects and platforms were targeted over three days, while banks ac…",
   "text": "Written by Felix Ng, staff editorEdited by Yohan Yun, staff editor Written by Felix Ng, staff editor Edited by Yohan Yun, staff editor No ‘Merry Christmas’ for crypto as holiday hacks hit record high Latest NewsPublishedDec 28, 2026 At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services. The crypto industry has just experienced its busiest Christmas on record for cyberattacks, with at least 13 crypto projects and platforms hit by hacks and exploits over three days, resulting in more than $8 million in estimated losses. DefiLlama’s database shows an average of less than one crypto hack between Christmas Eve and Boxing Day each year from 2011 to 2025. This year, it recorded 10 incidents, though Cointelegraph identified at least 13 projects hit over the three-day period. The cyberattack spree also hit major banks in India, Cambodia, Singapore and Malaysia, which were forced to suspend or restrict online banking services over the Christmas holidays. “We’re seeing a tsunami of attacks, worldwide,” Gadi Evron, the founder and CEO of Knostic, wrote on X on Friday. “I apologize for writing like an alarmist, and on Christmas.” Source: Gadi Evron Crypto projects attacked over Christmas Dec. 24 — Christmas Eve Fuel-based decentralized exchange o2 suffered an estimated $497,000 exploit, forcing it to briefly pause services to fix the bug. The exchange said the attacker exploited a vulnerability in its spot order book smart contracts, with losses confined to its own funds. According to Anceta Research, the attacker exploited a mathematical flaw in the exchange’s smart contracts, tricking them into processing unusually large buy orders at a fraction of their intended cost and draining funds from 14 of its 17 markets. On the same day, Gunzilla Games temporarily suspended its game Off The Grid, the GUNZ blockchain and its testnet as it disclosed a cyberattack. Gunzilla has since restored its testnet and video game, but at the time of publication, its mainnet is still halted. The GUNZ mainnet had not produced a new block in four days as of Dec. 26. Source: GUNZScan Crosschain protocol Butter Network suffered an exploit that allowed attackers to drain funds directly from users’ wallets by abusing permissions they had previously granted to its smart contracts. Initial loss estimates stood at $3.2 million, but subsequent investigations by Arisk and Anceta put the figures at $4.05 millio…",
@@ -647,16 +658,5 @@
   "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
   "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
   "time": 1798392342507
- },
- {
-  "summary": "",
-  "source": "BBC News",
-  "snippet": "ByKirstie Brewer and James Percy A country music superstar, a British icon of cinema, a Bollywood queen and a civil rights leader who paved the way for the first black US president - just some of the well-known people no longer with us as 2026 draws to a close. In our annual review marking many of the year's notable de…",
-  "text": "ByKirstie Brewer and James Percy A country music superstar, a British icon of cinema, a Bollywood queen and a civil rights leader who paved the way for the first black US president - just some of the well-known people no longer with us as 2026 draws to a close. In our annual review marking many of the year's notable deaths, we remember figures who made exceptional contributions in their field or who changed the course of history. Dolly Parton Figure caption, Dolly Parton: I look like a woman but I think like a man From humble beginnings in Tennessee's Smoky Mountains, Dolly Parton's dazzling career spanned seven decades. The country music icon sold more than 100 million records, her numerous hits including Jolene, I Will Always Love You and 9 to 5. The big-hearted performer sang \"I'm just a backwoods Barbie / too much make-up, too much hair\", while astutely building a business empire worth hundreds of millions of dollars. She funded many humanitarian causes through her Dollywood Foundation, with a particular focus on education and childhood literacy. Read more Victor Willis Image source, Getty Images Texas-born musician Victor Willis was the frontman of the flamboyant '70s disco group Village People and co-wrote the band's biggest hits, including YMCA, Go West and In the Navy. He was arguably the most recognisable member of the ensemble - The New York Times singled him out for his \"hoarse, sweaty vocals\" - and he would alternate between dressing as a cop and a naval officer on stage. He quit the group in 1979 before returning in 2017 - and performed YMCA at US President Donald Trump's pre-inauguration rally last year. Read more Don McLean Image source, Getty Images US folk singer Don McLean's most famous song, American Pie, was a huge hit in 1971, when he was 24. The eight-minute ballad was the longest song to reach number one in the US charts at that time (a record it held for nearly 50 years) and its cryptic, poetic verses have been pored over by generations ever since. Vincent, a melancholy tribute to painter Vincent Van Gogh, followed. Both that song and his 1980 cover of Roy Orbison's Crying reached number one in the UK charts. \"All my stuff is about loss and a certain kind of psychic pain,\" said the New Yorker in 2020. Read more Sonny Rollins Image source, Getty Images Rollins worked with the jazz artists Miles Davis, Charlie Parker and John Coltrane, and released more than 60 albums during his prolific career. Nicknamed the \"saxophone colossus\", the…",
-  "id": "cfe22c49ee266634",
-  "kw": [],
-  "title": "Dolly Parton, Jesse Jackson, Michael Caine and more notable deaths 2026",
-  "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
-  "time": 1798392341446
  }
 ]
