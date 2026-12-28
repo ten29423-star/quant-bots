@@ -2911,7 +2911,8 @@
    "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=14",
    "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=15",
    "https://delvingbitcoin.org/t/completing-waystone-p2mr-post-quantum-non-aggregation-two-truc-policy-cliffs-and-a-pure-hash-fix-for-op-ccv/4061",
-   "https://delvingbitcoin.org/t/rate-limit-exposed-key-coins-after-the-sunset-instead-of-freezing-them/4062"
+   "https://delvingbitcoin.org/t/rate-limit-exposed-key-coins-after-the-sunset-instead-of-freezing-them/4062",
+   "https://delvingbitcoin.org/t/grin-mimblewimble-and-how-nothing-is-yet-broken/4064"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3065,10 +3066,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 628,
+  "Thinking Machines": 629,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 628,
+  "Solana News": 629,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3177,8 +3178,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Rate-limit exposed-key coins after the sunset instead of freezing them",
-   "url": "https://delvingbitcoin.org/t/rate-limit-exposed-key-coins-after-the-sunset-instead-of-freezing-them/4062#post_1",
+   "title": "Grin/Mimblewimble and how nothing is yet broken",
+   "url": "https://delvingbitcoin.org/t/grin-mimblewimble-and-how-nothing-is-yet-broken/4064#post_1",
    "exact": true
   },
   "a16z crypto": {
@@ -3204,10 +3205,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 628,
-  "sent": 23,
+  "runs": 629,
+  "sent": 24,
   "by_source": {
-   "Delving Bitcoin": 22,
+   "Delving Bitcoin": 23,
    "Google DeepMind": 1
   }
  }
