@@ -1,6 +1,28 @@
 [
  {
   "summary": "",
+  "source": "Cointelegraph.com News",
+  "snippet": "Written by Nate Kostar, staff writerEdited by Ana Paula Pereira, staff editor Written by Nate Kostar, staff writer Edited by Ana Paula Pereira, staff editor Bitget Wallet denies breach after discovery of fake AI agent tools Latest NewsPublishedDec 28, 2026 Malicious clones of Bitget Wallet’s AI agent tools were uploade…",
+  "text": "Written by Nate Kostar, staff writerEdited by Ana Paula Pereira, staff editor Written by Nate Kostar, staff writer Edited by Ana Paula Pereira, staff editor Bitget Wallet denies breach after discovery of fake AI agent tools Latest NewsPublishedDec 28, 2026 Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers. SummaryHideShow Bitget Wallet denied its infrastructure was compromised after researchers identified four malicious packages impersonating its AI agent tools. Published on PyPI, the packages were designed to steal private keys and credentials and redirect Ethereum-compatible cryptocurrency transfers to attackers. Bitget Wallet said official applications, backend services and GitHub repositories were unaffected, and urged exposed users to generate new keys and migrate funds. AI-generated, editor-reviewed Bitget Wallet has denied that its infrastructure was compromised after security researchers identified malicious software packages impersonating the crypto wallet provider’s artificial intelligence (AI) agent tools. In a security statement on Monday, the self-custodial crypto wallet provider said four unauthorized packages published on the Python Package Index (PyPI) had been quarantined and that its official applications, backend services and GitHub repositories remained unaffected. The statement followed a Sunday exchange on X in which Bitget Wallet chief operating officer Alvin Kan disputed claims that the company had suffered a supply chain attack. “It’s not a supply chain attack nor an exploit,” Kan said. “These packages were never published or authorized by us, and our official wallet systems have not been compromised.” The malicious packages were identified on Christmas Day, with cybersecurity firm Corgea publishing a report detailing how the software was designed to steal private keys and other sensitive wallet credentials, as well as redirect cryptocurrency transfers on Ethereum-compatible networks to an attacker-controlled address. Other researchers also documented the malicious code in an Open Source Security Foundation advisory. Bitget Wallet said it had observed no balance or outgoing transaction activity at the identified attacker address across major Ethereum Virtual Machine (EVM) networks. The company advised developers who installed the fraudulent packages to uninstall them and urged anyone who may have exposed wallet credentials to …",
+  "id": "765291653f320081",
+  "kw": [],
+  "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+  "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "time": 1798493134441
+ },
+ {
+  "summary": "",
+  "source": "TechCrunch",
+  "snippet": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+  "text": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+  "id": "d2f9bfc719d5e063",
+  "kw": [],
+  "title": "Megaspeed now faces criminal charges in Singapore",
+  "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+  "time": 1798493132583
+ },
+ {
+  "summary": "",
   "source": "Latest Lifestyle News | New York Post",
   "snippet": "What’s in a name? Parents-to-be often struggle with the pressure of making the right choice for their newborn, but help is on hand. The California Post has spoken exclusively to LA-based Pamela Redmond, of expert naming platform Nameberry, about which monikers will dominate across the state in 2027. Parents-to-be often…",
   "text": "What’s in a name? Parents-to-be often struggle with the pressure of making the right choice for their newborn, but help is on hand. The California Post has spoken exclusively to LA-based Pamela Redmond, of expert naming platform Nameberry, about which monikers will dominate across the state in 2027. Parents-to-be often struggle with the pressure of... What’s in a name? Parents-to-be often struggle with the pressure of making the right choice for their newborn, but help is on hand. The California Post has spoken exclusively to LA-based Pamela Redmond, of expert naming platform Nameberry, about which monikers will dominate across the state in 2027. Parents-to-be often struggle with the pressure of...",
@@ -636,27 +658,5 @@
   "title": "Springer Nature’s websites have been offline for days after a cyberattack",
   "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
   "time": 1798473051679
- },
- {
-  "summary": "",
-  "source": "Latest Lifestyle News | New York Post",
-  "snippet": "Forget the champagne toast or midnight kiss — American workers will have another reason to celebrate when the clock strikes midnight on Jan. 1: a little extra cash in their paychecks. The minimum wage is set to increase in 16 states on Jan. 1, and more than 6.6 million people will be affected, as per the Economic Polic…",
-  "text": "Forget the champagne toast or midnight kiss — American workers will have another reason to celebrate when the clock strikes midnight on Jan. 1: a little extra cash in their paychecks. The minimum wage is set to increase in 16 states on Jan. 1, and more than 6.6 million people will be affected, as per the Economic Policy Institute. The raises range from a modest 26 cents an hour in Nebraska to a more generous $1.27 in Michigan, where the minimum wage will climb to $15 an hour. That makes Michigan the 18th state to reach the $15 threshold. For full-time workers affected by the increases, the average annual pay bump is estimated at $645, according to EPI. Advertisement EPI’s estimates include some workers earning slightly above minimum wage, since employers often bump up pay for more experienced employees when the wage floor rises. Most of the increases are inflation-driven, as prices have outpaced wage growth for much of the past year. A few states, however, are following a different playbook: Michigan and Rhode Island’s increases are the result of legislation, while Nebraska’s was previously scheduled. Advertisement The changes come as the federal minimum wage remains frozen at $7.25 an hour — where it has sat since 2009. California, Connecticut, Rhode Island and Washington will all have minimum wages of at least $17 an hour starting New Year’s Day. The Evergreen State will lead the pack, with its statewide rate climbing 60 cents to $17.73 an hour — the highest of any state. Workers ages 14 and 15, however, can be paid a lower rate. Industry and employer size can also make a difference. California fast-food workers at large chains, for instance, must be paid at least $20 an hour under a separate state law. Advertisement New year, new wages — and for millions of workers, a little more reason to celebrate. WesSide/peopleimages.com – stock.adobe.com Ten of the 16 states will have minimum wages of $15 or more. Those include Arizona, California, Colorado, Connecticut, Maine, Michigan, Nebraska, New Jersey, Rhode Island and Washington. Montana will have the lowest rate among the states raising wages, at $11.20 an hour. Where you work could mean an even bigger payday: 48 cities and counties are also hiking their minimum wages in 2027, with Tukwila, Washington, leading the pack at $22.45 an hour. Advertisement Tipped workers may fare differently. While some states are raising their lower base rates, those wages will remain unchanged in Connecticut, Nebraska, Rhode …",
-  "id": "192b9c838eb50747",
-  "kw": [],
-  "title": "Millions of Americans to get a pay pump in days — see who cashes in",
-  "url": "https://nypost.com/2026/12/28/lifestyle/minimum-wage-hikes-6-6-million-workers-get-a-raise-in-2027/",
-  "time": 1798472459629
- },
- {
-  "summary": "",
-  "source": "BBC News",
-  "snippet": "Image source, Press Association Image caption, Tristan Durrell rode his second winner of the day at Chepstow in the Welsh Grand National ByDylan Mohammad-Smart BBC Sport Wales Published 9 minutes ago Fishery Lane delivered a shock first win over fences to win the 2026 Welsh Grand National at Chepstow. It proved to be a…",
-  "text": "Image source, Press Association Image caption, Tristan Durrell rode his second winner of the day at Chepstow in the Welsh Grand National ByDylan Mohammad-Smart BBC Sport Wales Published 9 minutes ago Fishery Lane delivered a shock first win over fences to win the 2026 Welsh Grand National at Chepstow. It proved to be an incredible half hour for the horse's owner Bryan Drew, with Final Demand winning the Savills Chase at Leapordstown in Ireland beforehand. The Dan Skelton-trained gelding went off at 33-1 and was ridden by Tristan Durrell. The seven-year-old held off Kap Vert in second to win by one and three quarter lengths, with Be Aware third. Related topics Horse Racing More on this story Latest horse racing results",
-  "id": "a5f463e99d5ff5c3",
-  "kw": [],
-  "title": "Shock Welsh Grand National win for 33-1 shot Fishery Lane",
-  "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cwvggevn3k6eo?at_medium=RSS&at_campaign=rss",
-  "time": 1798472457894
  }
 ]
