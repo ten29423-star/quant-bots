@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "NPR Topics: News",
+  "snippet": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government. Hundreds of Cubans gathered in the streets of Little Havana in…",
+  "text": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government. Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government. (Image credit: Rebecca Blackwell)",
+  "id": "5efdb3b22e3587f0",
+  "kw": [],
+  "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+  "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+  "time": 1798499740039
+ },
+ {
+  "summary": "",
   "source": "Gizmodo",
   "snippet": "Here’s a novel concept that is sweeping across the investor class: A company should generate revenue. According to a report from the Financial Times, investors are starting to have second thoughts about making OpenAI one of the biggest initial public offerings in history due to concerns that the company already got bea…",
   "text": "Here’s a novel concept that is sweeping across the investor class: A company should generate revenue. According to a report from the Financial Times, investors are starting to have second thoughts about making OpenAI one of the biggest initial public offerings in history due to concerns that the company already got beaten to market by Anthropic and continues to struggle to show any meaningful path to consistent revenue that would outstrip its exorbitant spending. OpenAI still has an absurd hypothetical valuation, of course: It’s expected to be valued at over $1 trillion when it does go public, likely sometime in 2027. But that figure has been slowly ticking down over the last few months. In November, the company managed to raise a new round of funding at a $1.25 trillion valuation, short of the $1.4 trillion figure that it reportedly sought. Part of the reason the company struggled to get the number it wanted, when it typically has been able to ask for and get just about anything, is the fact that it continues to struggle to show meaningful, scalable revenue, and the window for hypothetical growth is quickly closing as expectations for real returns are starting to hit. Back in September, the ChatGPT maker reported an annualized revenue of $50 billion. Well, kind of. Two notes: First, it initially leaked that its annualized revenue was $70 billion, but that got dropped by $20 billion when investor hype got stripped out. Second, “annualized revenue” is an accounting trick in which a company takes its most recent month of sales and multiplies it by 12 to create a rosy picture of an entire year. The latter is where OpenAI’s current problem lies, because, according to The Wall Street Journal, the company’s annualized revenue did not budge in November. It still sat at $50 billion. Which means that the company’s revenue is flat—so flat that it can’t even point to month-over-month growth because it’s hitting the same ceiling for the already extremely company-friendly figure. Flat growth is bad in the eyes of the money people, who all expect exponential growth at all times. Making matters worse, though, is the fact that the company is also producing a burn rate that is outpacing its revenue. Per the Financial Times, OpenAI spent $13.5 billion last quarter (somehow that figure doesn’t get annualized, but if it did, it’d be $54 billion, which would put the company about $4 billion in the red using this business equivalent of napkin math). Subscribe to our daily AI ne…",
@@ -647,16 +658,5 @@
   "title": "Horner in the running to be Ferrari team boss",
   "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
   "time": 1798478144310
- },
- {
-  "summary": "",
-  "source": "Ars Technica",
-  "snippet": "Infected ant cadavers lasted months longer than other infected arthropod remains. The parasitic fungi in the Cordyceps genus have infiltrated popular culture via the zombie-apocalypse video game The Last of Us (2013) and its TV adaptation, in which the fungi mutate to infect humans. The complex relationship between the…",
-  "text": "Infected ant cadavers lasted months longer than other infected arthropod remains. The parasitic fungi in the Cordyceps genus have infiltrated popular culture via the zombie-apocalypse video game The Last of Us (2013) and its TV adaptation, in which the fungi mutate to infect humans. The complex relationship between the two species—and the role it plays in the broader ecosystem—is of great interest to scientists. A new paper published in the journal PeerJ sheds more light on that relationship, finding corpses of infected ants last significantly longer than the corpses of other arthropod species. As previously reported, there are more than 400 different species of Cordyceps fungi, each targeting a particular insect species—ants, dragonflies, cockroaches, aphids, or beetles. The spores attach to the appropriate target insect and germinate, spreading through the host’s body via long tendrils called mycelia. Cordyceps essentially turns its host into a zombie slave, compelling the ant to climb to the top of the nearest plant and clamp its tiny jaws in a death grip around a leaf or twig. The fungus then slowly devours the ant, sprouting through its head in a final indignity. The bulbous growths on the ends of the mycelia burst, releasing more spores into the air to infect more unsuspecting ants. It’s not a great way to go: The entire process can take four to 14 days. Prior research showed that the zombification might be due to the release of a special chemical that causes the muscles in the infected ants’ mandibles to contract forcefully for that death-grip bite. Read full article Comments",
-  "id": "b380f704dc94289d",
-  "kw": [],
-  "title": "Why zombie-ant corpses linger longer",
-  "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-  "time": 1798478142726
  }
 ]
