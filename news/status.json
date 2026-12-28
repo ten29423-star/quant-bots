@@ -1,6 +1,6 @@
 {
  "https://techcrunch.com/feed/": {
-  "count": 14,
+  "count": 15,
   "ok": true
  },
  "https://www.theverge.com/rss/index.xml": {
@@ -48,7 +48,7 @@
   "ok": true
  },
  "https://nypost.com/lifestyle/feed/": {
-  "count": 24,
+  "count": 25,
   "ok": true
  },
  "https://nypost.com/wildlife/feed/": {
