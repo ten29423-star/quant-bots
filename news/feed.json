@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "Cointelegraph.com News",
+  "snippet": "Written by William Suberg, staff writerEdited by Yohan Yun, staff editor Written by William Suberg, staff writer Edited by Yohan Yun, staff editor Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week MarketsPublishedDec 28, 2026 Bitcoin retreated from two-week highs as traders weighed US…",
+  "text": "Written by William Suberg, staff writerEdited by Yohan Yun, staff editor Written by William Suberg, staff writer Edited by Yohan Yun, staff editor Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week MarketsPublishedDec 28, 2026 Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets. SummaryHideShow Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and $1.66 billion in Mt. Gox-linked Bitcoin transfers. BTC fell as low as $47,644 on Monday, but analyst Andrew Kamsky said a daily close above $50,600 could open the door to $60,500. Federal Reserve meeting minutes are due Wednesday as traders price in an 85% probability of another 25-basis-point rate hike in January. AI-generated, editor-reviewed Bitcoin (BTC) heads into the end of 2026 struggling to reclaim $50,000 as US strikes on Cuba inject fresh geopolitical uncertainty into financial markets. Bitcoin faces year-end battle for $50,000 Bitcoin fell nearly 2.5% in a reversal that began hours before Sunday’s weekly candle close. Despite the decline, Bitcoin closed the week at $49,250 on Bitstamp, up 6.1%. Data from TradingView showed an intraday low of $47,644 on Monday as crypto markets reacted to news of US military action against Cuba. Separately, wallets linked to defunct crypto exchange Mt. Gox transferred about 34,358 BTC worth $1.66 billion on Monday, their first major movement in nearly seven months, according to blockchain analytics platform Arkham. BTC/USD one-hour chart. Source: Cointelegraph/TradingView BTC/USD failed to hold above $50,000 after hitting that level for the first time in over two weeks on Christmas Day. Bitcoin is down 19% so far in December and 42.3% in the fourth quarter, according to CoinGlass. BTC/USD monthly returns. Source: CoinGlass While 2026 could mark Bitcoin’s worst fourth quarter since at least 2018, one analyst has outlined a potential path back above $60,000. In commentary for crypto data provider CryptoQuant on Monday, Andrew Kamsky, founder of analytics platform Coinjuice, identified an ascending triangle on Bitcoin’s price chart, a potentially bullish technical pattern. “Bitcoin needs a daily close above $50,600 to open a path to about $60,500, a gain of roughly 20% from the breakout. Price has been forming an ascending triangle, also called a right-angle triangle, since December 4,” he wrote. Kams…",
+  "id": "4110fcf57875ec1c",
+  "kw": [],
+  "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+  "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "time": 1798454740974
+ },
+ {
+  "summary": "",
   "source": "WIRED",
   "snippet": "Save this story Save this story They roll around on four wheels and have separate receptacles for recycling and animated puppy-dog eyes as if they’re begging for your trash. These self-driving trash cans have been zooming around Tokyo’s Shinjuku Station, a major hub that has the distinction of being the “world’s busies…",
   "text": "Save this story Save this story They roll around on four wheels and have separate receptacles for recycling and animated puppy-dog eyes as if they’re begging for your trash. These self-driving trash cans have been zooming around Tokyo’s Shinjuku Station, a major hub that has the distinction of being the “world’s busiest train station.” With 2.7 million people passing through on an average day, it’s a pretty intense testing ground for autonomous vehicles. This fall, these brightly colored trash cans were set loose inside the ticket gates at Shinjuku Station. Looking a bit like cartoon train cars themselves, they wandered through the passageways between platforms during daylight hours as part of a pilot program to test their abilities to navigate a complex environment teeming with passengers. “The operation of autonomous vehicles within station facilities had previously been limited to late-night hours or backstage areas where they would not come into close contact with passengers,” says Shinya Kawamichi of the Research and Development Center at JR East— Japan’s largest railway company—who is overseeing this pilot test. “This demonstration experiment will likely lead to a rapid expansion of its applications. We’ve taken the first step.” Photograph: Masashi Ura For obvious reasons, autonomous vehicles are first tested in environments free of congestion, but their final applications involve navigating the real world. Bridging that gap can be a challenge, especially for something like a car where there are major safety concerns. However, a self-driving trash can that moves at about 0.6 miles per hour—less than a foot per second—doesn’t pose the same kind of threat, so testing in crowded settings is possible and can provide useful data about autonomous technologies. And there are benefits to having self-driving trash cans. Currently, Shinjuku Station has only seven sets of trash cans, a ridiculously small number given the volume of traffic and the size of the station, which is over a mile across. “With so many people using the station, that means a corresponding amount of trash is generated. As a result, at Shinjuku Station, trash bags had to be collected more than a dozen times a day, placing a tremendous burden on staff,” says Kawamichi. Additionally, passengers began to complain that “it’s hard to tell where the trash cans are.” Photograph: Masashi Ura There used to be more bins available throughout the station, but JR East had to remove some due to security …",
@@ -647,16 +658,5 @@
   "title": "China warns of crypto mining malware targeting AI developers",
   "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "time": 1798447540430
- },
- {
-  "summary": "",
-  "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-  "snippet": "",
-  "text": "",
-  "id": "c3560d705c00ec8a",
-  "kw": [],
-  "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
-  "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
-  "time": 1798447240898
  }
 ]
