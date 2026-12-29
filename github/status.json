@@ -40,7 +40,7 @@
   "ok": true
  },
  "llm-jailbreak": {
-  "count": 0,
+  "count": 1,
   "ok": true
  },
  "prompt-injection": {
