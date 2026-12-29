@@ -2914,7 +2914,8 @@
    "https://delvingbitcoin.org/t/rate-limit-exposed-key-coins-after-the-sunset-instead-of-freezing-them/4062",
    "https://delvingbitcoin.org/t/grin-mimblewimble-and-how-nothing-is-yet-broken/4064",
    "https://delvingbitcoin.org/t/shrincs-sf-sl-key-review/3808",
-   "https://delvingbitcoin.org/t/shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore/3666?page=2"
+   "https://delvingbitcoin.org/t/shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore/3666?page=2",
+   "https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3069,10 +3070,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 664,
+  "Thinking Machines": 665,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 664,
+  "Solana News": 665,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3181,8 +3182,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "SHRINCS: subaccounts for stateful signatures after a seed restore",
-   "url": "https://delvingbitcoin.org/t/shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore/3666?page=2#post_29",
+   "title": "Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
+   "url": "https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615#post_13",
    "exact": true
   },
   "a16z crypto": {
@@ -3208,10 +3209,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 664,
-  "sent": 27,
+  "runs": 665,
+  "sent": 28,
   "by_source": {
-   "Delving Bitcoin": 25,
+   "Delving Bitcoin": 26,
    "Google DeepMind": 1,
    "a16z crypto": 1
   }

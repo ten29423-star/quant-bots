@@ -2,6 +2,17 @@
  {
   "summary": "",
   "source": "Delving Bitcoin",
+  "snippet": "An update on the open questions in §15, which now include a per-block cap on escrow settlements, following overdoingism’s suggestion in 4062. To see how the options interact, a scenario model now compares ES8 with and without a time-graded share, a permanent ceiling and the cap against a BIP-361-style freeze. Code, tes…",
+  "text": "An update on the open questions in §15, which now include a per-block cap on escrow settlements, following overdoingism’s suggestion in 4062. To see how the options interact, a scenario model now compares ES8 with and without a time-graded share, a permanent ceiling and the cap against a BIP-361-style freeze. Code, tests and results are in model/. Several results cut against ES8’s own options, and they are reported as such. The share defeats hurried or competing attackers but not a patient one. A lone attacker who waits for the end of the ramp takes coins with no owner response in full. Only a permanent ceiling limits what he takes. The starting share grades a prompt honest owner and a prompt thief identically. With a share starting at zero, an unprepared owner who wins a prompt claim recovers about 1% of the coin. Exempting E3 claims does not help: an attacker who commits by E3 then takes everything. Under a share, the attacker’s best play depends on how many owners act on the trigger. With some owners unaware, he spends nothing until the ramp ends, so they get no warning. With every owner aware, he commits as each key is broken and wins any later claim by challenge. The share recovers more for owners than ES8 without one only in between, with partial awareness and fast attackers: 14 of 45 settings in the wallet-level model. An owner who acts only after the trigger is protected only by committing before his key is broken, which leaves pre-trigger evidence as the reliable path. A freeze protects unclaimed coins only if the trigger comes after its sunset. Against owners, its advantage at long warnings depends on how many could recover by seed proof. At 25% that advantage is small. The cap bounds release per block without changing who receives what. For large escrows, a strict cap would need partial settlement. The populations and behaviors are assumptions, set out with the sensitivity runs in the repository. Mixed attacker strategies are being tested next. Review of the assumptions is the most useful help right now if anyone wants to dig in.",
+  "id": "2c5dec6acb7d950b",
+  "kw": [],
+  "title": "Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
+  "url": "https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615#post_13",
+  "time": 1798542068780
+ },
+ {
+  "summary": "",
+  "source": "Delving Bitcoin",
   "snippet": "Not sure what this means. The sender has to delete their state (or otherwise mark the stateful path as unusable), and only once that deletion is permanently committed in durable storage, send the final ACK. If the durable storage fails (rolls back) security is compromised.",
   "text": "Not sure what this means. The sender has to delete their state (or otherwise mark the stateful path as unusable), and only once that deletion is permanently committed in durable storage, send the final ACK. If the durable storage fails (rolls back) security is compromised.",
   "id": "21e0dcb3b6fe30b1",
