@@ -2572,7 +2572,8 @@
    "https://databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
    "https://databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
    "https://databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
-   "https://databricks.com/blog/deconstructing-lakebase"
+   "https://databricks.com/blog/deconstructing-lakebase",
+   "https://databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally"
   ],
   "BAIR (Berkeley)": [
    "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
@@ -3081,10 +3082,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 684,
+  "Thinking Machines": 685,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 684,
+  "Solana News": 685,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3158,8 +3159,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "Deconstructing Lakebase",
-   "url": "https://www.databricks.com/blog/deconstructing-lakebase",
+   "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
+   "url": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -3220,13 +3221,13 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 684,
-  "sent": 39,
+  "runs": 685,
+  "sent": 40,
   "by_source": {
    "Delving Bitcoin": 27,
    "Google DeepMind": 1,
    "a16z crypto": 1,
-   "Databricks": 2,
+   "Databricks": 3,
    "Bitcoin BIPs": 7,
    "Firedancer (releases)": 1
   }
