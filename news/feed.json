@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "The Verge",
+  "snippet": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it per…",
+  "text": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […] Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. Information gathered by the feature included details about hardware specifications, security software, and even user activity. In an updated Claude Support article, Anthropic said the module was a \"fraud prevention test\" that ran b … Read the full story at The Verge.",
+  "id": "be3ae9d6ac485cd4",
+  "kw": [],
+  "title": "Anthropic removes Claude feature that silently scanned your devices",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "time": 1798542940716
+ },
+ {
+  "summary": "",
   "source": "Cointelegraph.com News",
   "snippet": "Written by Zoltan Vardai, staff writerEdited by Yohan Yun, staff editor Written by Zoltan Vardai, staff writer Edited by Yohan Yun, staff editor Crypto’s biggest market winners and losers of 2026 MagazinePublishedDec 29, 2026 Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bi…",
   "text": "Written by Zoltan Vardai, staff writerEdited by Yohan Yun, staff editor Written by Zoltan Vardai, staff writer Edited by Yohan Yun, staff editor Crypto’s biggest market winners and losers of 2026 MagazinePublishedDec 29, 2026 Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026. SummaryHideShow Hyperliquid, Pump.fun, Zcash and Monero emerged as crypto’s standout performers in 2026, powered by token buybacks or growing demand for financial privacy. Hyperliquid and Pump.fun accounted for nearly 90% of industry token buybacks by August. Bitcoin fell to as low as $40,863, while XRP dropped about 57% despite $589.6 million entering its US spot ETFs. AI-generated, editor-reviewed Political connections and appearing on Wall Street’s investment menu didn’t guarantee 2026 crypto success. Instead, some of the winners offered holders a share of the benefits through token buybacks or privacy. Hyperliquid and Pump.fun spent hundreds of millions of dollars repurchasing their tokens, while Zcash and Monero drew attention amid concerns about financial surveillance. All four had their moments in the spotlight during a turbulent year for crypto. Among the largest cryptocurrencies, XRP slumped despite attracting hundreds of millions of dollars in net inflows through US spot exchange-traded funds (ETFs). Here’s a look at the narratives that gave some cryptocurrencies their turn in the limelight in 2026, and those that didn’t live up to the hype. Protocols turn to buybacks In August, Bitwise chief investment officer Matt Hougan said that crypto valuations could double in the next two years as protocols increasingly use revenue to fund token buybacks and burns, hence returning more value to investors. The appeal of token buybacks is quite straightforward, akin to public companies buying back their own stock to support share price. The Hyperliquid (HYPE) token saw a notable rally of about 40% in the four days following Aug. 19, after US President Donald Trump said regulators were working on a path for Hyperliquid to enter the US market. HYPE saw another 20% surge on Oct. 29, after Intercontinental Exchange, the New York Stock Exchange’s parent company, announced plans to develop US perpetual futures markets using Hyperliquid-based platform Trade[XYZ]. Hyperliquid was coming off a strong 2025, when it handled $2.9 trillion in trading volume, more than any other decentralized pe…",
@@ -647,16 +658,5 @@
   "title": "Hibs hit with double stand closure over pyro displays",
   "url": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
   "time": 1798518673277
- },
- {
-  "summary": "",
-  "source": "BBC News",
-  "snippet": "Image source, Metropolitan Police Image caption, Archie Cruxton, 17, died of stab wounds on Tuesday Published 28 December 2026 A young man has appeared in court charged with the murder of a 17-year-old boy who was found with stab wounds at the wheel of a car after it crashed in south-east London. Adam Salah, 19, is acc…",
-  "text": "Image source, Metropolitan Police Image caption, Archie Cruxton, 17, died of stab wounds on Tuesday Published 28 December 2026 A young man has appeared in court charged with the murder of a 17-year-old boy who was found with stab wounds at the wheel of a car after it crashed in south-east London. Adam Salah, 19, is accused of murdering Archie Cruxton, who died in Eltham in the early hours of 22 December. Appearing at Bromley Magistrates' Court on Monday morning for a one-minute hearing, he spoke only to confirm his name, date of birth and address. Salah, of the Coldharbour Estate, New Eltham, was remanded back into custody and will next appear at Snaresbrook Crown Court on Wednesday. Officers were called to reports of a traffic collision at the Yorkshire Grey roundabout at 00.30 GMT, the Metropolitan Police said. He is thought to have been the driver of the car in the single-vehicle crash and died at the scene. Salah was arrested on Christmas Eve and later charged with murder. Listen to the best of BBC Radio London on Sounds and follow BBC London on Facebook, external, X, external and Instagram, external. Send your story ideas to hello.bbclondon@bbc.co.uk, external Related topics London Eltham New Eltham London violence More on this story Man charged with murder of teen stabbed in Eltham Published 1 day ago",
-  "id": "ef352e2265037028",
-  "kw": [],
-  "title": "Man accused of teen's murder appears in court",
-  "url": "https://www.bbc.co.uk/news/articles/c94gg365ge5eo?at_medium=RSS&at_campaign=rss",
-  "time": 1798518671884
  }
 ]
