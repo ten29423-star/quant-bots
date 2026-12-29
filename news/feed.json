@@ -1,6 +1,28 @@
 [
  {
   "summary": "",
+  "source": "NPR Topics: News",
+  "snippet": "NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow & director of military analysis at Defense Priorities, about the U.S. strikes on Cuba. NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow & director of military analysis at Defense Priorities, about the U.S. strikes on Cuba.",
+  "text": "NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow & director of military analysis at Defense Priorities, about the U.S. strikes on Cuba. NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow & director of military analysis at Defense Priorities, about the U.S. strikes on Cuba.",
+  "id": "2a858f02097cadb0",
+  "kw": [],
+  "title": "Military analyst calls U.S. strikes on Cuba 'reckless'",
+  "url": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+  "time": 1798504840676
+ },
+ {
+  "summary": "",
+  "source": "NPR Topics: News",
+  "snippet": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires. The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's off…",
+  "text": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires. The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
+  "id": "a70cfcc0403087b0",
+  "kw": [],
+  "title": "Cuba vows defiance after U.S. military strikes",
+  "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+  "time": 1798504839802
+ },
+ {
+  "summary": "",
   "source": "Cointelegraph.com News",
   "snippet": "Written by Felix Ng, staff editorEdited by Yohan Yun, staff editor Written by Felix Ng, staff editor Edited by Yohan Yun, staff editor Aave proposal seeks to accelerate $477M leveraged ETH unwind Latest NewsPublishedDec 29, 2026 Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of A…",
   "text": "Written by Felix Ng, staff editorEdited by Yohan Yun, staff editor Written by Felix Ng, staff editor Edited by Yohan Yun, staff editor Aave proposal seeks to accelerate $477M leveraged ETH unwind Latest NewsPublishedDec 29, 2026 Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit. A risk adviser to decentralized lending protocol Aave has proposed accelerating the unwinding of $477 million in loans backed by liquid staking and restaking tokens on Aave V3, as part of a broader effort to reduce the protocol’s exposure to riskier collateral. In a governance proposal posted Monday, LlamaRisk described the measures as “the next step” in unwinding frozen liquid staking and restaking tokens on Aave V3’s main Ethereum lending market. The proposal primarily targets $314 million in loans backed by Kelp DAO’s restaked Ether (rsETH) and another $162.9 million backed by StakeWise’s staked Ether (osETH), with additional measures covering Rocket Pool’s rETH, Stader’s ETHx and Renzo’s ezETH. Aave froze rsETH as collateral for new loans in April after an attacker exploited Kelp DAO’s cross-chain bridge and used unbacked rsETH to borrow crypto assets from the lending protocol. It subsequently froze ETHx and ezETH in September due to limited adoption, followed by osETH and rETH in November as part of a broader push to reduce depositors’ exposure to riskier collateral. However, LlamaRisk said that while Aave has stopped borrowers from taking out new loans against these tokens, existing leveraged staking positions can remain open for as long as they are profitable. To accelerate the wind-down, LlamaRisk proposed freezing the exchange rates used by Aave to value the liquid staking and restaking tokens, preventing future staking rewards from increasing the recognized value of borrowers’ collateral while interest continues to accrue on their loans. Related: Aave proposal seeks to scale back token borrowing as risks outweigh revenue It also proposed gradually lowering liquidation thresholds for certain tokens, putting pressure on borrowers to pay down their debt or risk liquidation. LlamaRisk estimated that at the average borrowing rate of 2.2% over the past 30 days, the first osETH-backed position could become eligible for liquidation around 53 days after implementation if borrowers take no action. Aave seeks to reduce lending risks Aave has taken other steps to reduce risk in recent months, temporarily freezing ne…",
@@ -636,27 +658,5 @@
   "title": "The Arctic Ocean Is So Acidic Prize Crabs Are Dissolving",
   "url": "https://gizmodo.com/the-arctic-ocean-is-so-acidic-prize-crabs-are-dissolving-2000857207",
   "time": 1798484132772
- },
- {
-  "summary": "",
-  "source": "Latest Lifestyle News | New York Post",
-  "snippet": "A California wedding was thrown into chaos after a petty officiant took matters into her own hands by forbidding a musician from performing. A California wedding was thrown into chaos after a petty officiant took matters into her own hands by forbidding a musician from performing.",
-  "text": "A California wedding was thrown into chaos after a petty officiant took matters into her own hands by forbidding a musician from performing. A California wedding was thrown into chaos after a petty officiant took matters into her own hands by forbidding a musician from performing.",
-  "id": "0999cd3baa883aff",
-  "kw": [],
-  "title": "Petty wedding officiant throws California ceremony into chaos by banning harpist",
-  "url": "https://nypost.com/2026/12/28/lifestyle/san-diego-harpist-kicked-off-california-wedding-by-officiant/",
-  "time": 1798483844492
- },
- {
-  "summary": "",
-  "source": "Gizmodo",
-  "snippet": "After public backlash, an engineer at Anthropic says the company has removed a hidden module from its Claude Desktop software that was used to identify specific characteristics of the device on which it was running. Critics have referred to the module as “spyware,” while Anthropic says it was used to deter unauthorized…",
-  "text": "After public backlash, an engineer at Anthropic says the company has removed a hidden module from its Claude Desktop software that was used to identify specific characteristics of the device on which it was running. Critics have referred to the module as “spyware,” while Anthropic says it was used to deter unauthorized use of Claude. The controversy comes as Anthropic and its competitors face increased criticism over the perception that frontier AI companies are exerting far too much control over how their models can be used, especially when it comes to cryptography research. The most detailed look at the module came from pseudonymous developer WJZ_P, who works on the unofficial LiteLoaderCC project for Claude Desktop. After WJZ_P had multiple Claude accounts banned earlier this month, the developer inspected the Windows client and its network traffic on Christmas Day. That inspection unpacked an encrypted file, named umber-finch.bin, which was decrypted via Anthropic’s servers roughly 30 seconds after a user logged into the software. WJZ_P published a breakdown of the module on GitHub over the weekend. According to the report, an offline run on Windows executed 153 native system queries and produced a report with 136 fields, covering hardware identifiers, TPM keys, antivirus and Windows Defender status, BitLocker, and listening TCP ports. Additionally, the module checked for virtual machines, proxies, and hooks, while also counting keyboard and mouse events over five seconds without recording which keys were pressed. Anthropic removed umber-finch.bin and related code from the Windows and macOS versions of Claude Desktop in version 20.3155.2, which was released on Monday. Addy Osmani, an engineer who works on Claude Code at Anthropic, confirmed the “test” in a post on X. “This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn’t read your chats and we’ve turned off the test,” Osmani wrote. In a follow-up post, Osmani added that he had not been involved in the changes and had pushed to turn them off. Symbolic Software director Nadim Kobeissi was among the critics who described the module as spyware. Kobeissi also argued that defending the module by saying it didn’t read users’ chats was strange, because the chats are the one thing Anthropic would seemingly be allowed to read, rather than details about the underlying device. “What started with Claude secretly …",
-  "id": "6d57d5eeec3e1315",
-  "kw": [],
-  "title": "Anthropic Pulls Hidden ‘Spyware’ Module From Claude Desktop After Backlash",
-  "url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
-  "time": 1798483843087
  }
 ]
