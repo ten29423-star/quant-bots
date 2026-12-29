@@ -4,7 +4,7 @@
   "ok": true
  },
  "https://www.theverge.com/rss/index.xml": {
-  "count": 19,
+  "count": 20,
   "ok": true
  },
  "https://feeds.arstechnica.com/arstechnica/index": {
@@ -20,7 +20,7 @@
   "ok": true
  },
  "https://feeds.bbci.co.uk/news/rss.xml": {
-  "count": 283,
+  "count": 284,
   "ok": true
  },
  "https://feeds.npr.org/1001/rss.xml": {
@@ -36,7 +36,7 @@
   "ok": true
  },
  "https://www.sciencedaily.com/rss/plants_animals.xml": {
-  "count": 2,
+  "count": 4,
   "ok": true
  },
  "https://earther.com/rss": {
