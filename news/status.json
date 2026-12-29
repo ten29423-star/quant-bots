@@ -4,7 +4,7 @@
   "ok": true
  },
  "https://www.theverge.com/rss/index.xml": {
-  "count": 20,
+  "count": 21,
   "ok": true
  },
  "https://feeds.arstechnica.com/arstechnica/index": {
@@ -20,7 +20,7 @@
   "ok": true
  },
  "https://feeds.bbci.co.uk/news/rss.xml": {
-  "count": 284,
+  "count": 285,
   "ok": true
  },
  "https://feeds.npr.org/1001/rss.xml": {
@@ -36,7 +36,7 @@
   "ok": true
  },
  "https://www.sciencedaily.com/rss/plants_animals.xml": {
-  "count": 4,
+  "count": 6,
   "ok": true
  },
  "https://earther.com/rss": {
@@ -48,7 +48,7 @@
   "ok": true
  },
  "https://nypost.com/lifestyle/feed/": {
-  "count": 38,
+  "count": 39,
   "ok": true
  },
  "https://nypost.com/wildlife/feed/": {
