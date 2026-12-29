@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "Cointelegraph.com News",
+  "snippet": "Written by Nate Kostar, staff writerEdited by Ana Paula Pereira, staff editor Written by Nate Kostar, staff writer Edited by Ana Paula Pereira, staff editor Solana lender Save to shut down after exploit, citing AI security risks Latest NewsPublishedDec 29, 2026 Save is winding down after more than five years of operati…",
+  "text": "Written by Nate Kostar, staff writerEdited by Ana Paula Pereira, staff editor Written by Nate Kostar, staff writer Edited by Ana Paula Pereira, staff editor Solana lender Save to shut down after exploit, citing AI security risks Latest NewsPublishedDec 29, 2026 Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools. SummaryHideShow Save said it will shut down after a $10,000 exploit, citing growing security risks posed by advances in artificial intelligence. The protocol suspended deposits and new borrowing, giving users two weeks to repay their loans before remaining positions close on Jan. 12, 2027. DefiLlama data showed $48.6 million in TVL and $22.6 million in outstanding loans, while withdrawals remain available through March 1. AI-generated, editor-reviewed Solana-based decentralized finance (DeFi) lending protocol Save, formerly known as Solend, is shutting down a day after suffering a $10,000 exploit, citing growing security risks posed by advances in artificial intelligence. In a Tuesday announcement, Save said deposits and new borrowing had been suspended, giving borrowers just two weeks to repay outstanding loans before remaining positions are closed on Jan. 12, 2027. The shutdown marks the end of more than five years of operations. Save disclosed earlier on Tuesday that an exploit had affected three of its lending pools on Monday, resulting in approximately $10,000 in losses. The protocol said the exploit had been mitigated, but pointed to the growing challenges of securing user funds against AI-assisted attacks, saying that “finding and exploiting vulnerabilities is getting faster and cheaper, and a team our size can’t keep up with the confidence that holding your funds deserves.” According to data from DefiLlama, Save had $48.6 million in total value locked (TVL) and $22.6 million in outstanding loans on Tuesday. Save did not specify how remaining borrow positions would be closed or whether borrowers would incur liquidation penalties. Users have until March 1 to withdraw funds through the protocol’s frontend, which will then go offline. Withdrawals will still be possible directly onchain. Save’s TVL has declined nearly 95% since reaching a peak of $928.5 million in November 2021, just months after its launch. Save’s total value locked and daily fees since 2021. Source: DefiLlama Save is not the only DeFi lender to wind down operations this year. In February, ZeroLend ann…",
+  "id": "c56c3114e6d1baee",
+  "kw": [],
+  "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+  "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "time": 1798582243519
+ },
+ {
+  "summary": "",
   "source": "Latest Lifestyle News | New York Post",
   "snippet": "Volunteers put the finishing touches on Rose Parade floats in Pasadena and Burbank on Dec. 28, using flowers, fruit, seeds, bark and grasses to bring the elaborate designs to life ahead of New Year’s Day. Volunteers put the finishing touches on Rose Parade floats in Pasadena and Burbank on Dec. 28, using flowers, fruit…",
   "text": "Volunteers put the finishing touches on Rose Parade floats in Pasadena and Burbank on Dec. 28, using flowers, fruit, seeds, bark and grasses to bring the elaborate designs to life ahead of New Year’s Day. Volunteers put the finishing touches on Rose Parade floats in Pasadena and Burbank on Dec. 28, using flowers, fruit, seeds, bark and grasses to bring the elaborate designs to life ahead of New Year’s Day.",
@@ -647,16 +658,5 @@
   "title": "Velociraptor was hiding three new dinosaur species in plain sight",
   "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
   "time": 1798562137469
- },
- {
-  "summary": "",
-  "source": "Plants & Animals News -- ScienceDaily",
-  "snippet": "The world’s largest known wild chimpanzee community has split into two rival groups, leading to years of lethal attacks against former companions. The extraordinarily rare event offers new clues about the origins of social polarization, collective violence, and human warfare.",
-  "text": "The world’s largest known wild chimpanzee community has split into two rival groups, leading to years of lethal attacks against former companions. The extraordinarily rare event offers new clues about the origins of social polarization, collective violence, and human warfare.",
-  "id": "deaf927ce9df8689",
-  "kw": [],
-  "title": "After decades of unity, the world’s largest chimpanzee community descends into violence",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm",
-  "time": 1798562136485
  }
 ]
