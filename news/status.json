@@ -24,7 +24,7 @@
   "ok": true
  },
  "https://feeds.npr.org/1001/rss.xml": {
-  "count": 30,
+  "count": 31,
   "ok": true
  },
  "https://www.coindesk.com/arc/outboundfeeds/rss/": {
@@ -44,7 +44,7 @@
   "ok": true
  },
  "https://news.mongabay.com/feed/": {
-  "count": 15,
+  "count": 16,
   "ok": true
  },
  "https://nypost.com/lifestyle/feed/": {
