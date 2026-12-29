@@ -2917,7 +2917,8 @@
    "https://delvingbitcoin.org/t/grin-mimblewimble-and-how-nothing-is-yet-broken/4064",
    "https://delvingbitcoin.org/t/shrincs-sf-sl-key-review/3808",
    "https://delvingbitcoin.org/t/shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore/3666?page=2",
-   "https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615"
+   "https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615",
+   "https://delvingbitcoin.org/t/post-quantum-payjoin-message-encryption/4090"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3072,10 +3073,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 677,
+  "Thinking Machines": 678,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 677,
+  "Solana News": 678,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3184,8 +3185,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Evidence-graded settlement: handling quantum-vulnerable coins without a freeze (spec, prototype, second implementation)",
-   "url": "https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615#post_13",
+   "title": "Post-Quantum Payjoin Message Encryption",
+   "url": "https://delvingbitcoin.org/t/post-quantum-payjoin-message-encryption/4090#post_1",
    "exact": true
   },
   "a16z crypto": {
@@ -3211,10 +3212,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 677,
-  "sent": 30,
+  "runs": 678,
+  "sent": 31,
   "by_source": {
-   "Delving Bitcoin": 26,
+   "Delving Bitcoin": 27,
    "Google DeepMind": 1,
    "a16z crypto": 1,
    "Databricks": 2
