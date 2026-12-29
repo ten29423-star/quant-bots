@@ -1,6 +1,50 @@
 [
  {
   "summary": "",
+  "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+  "snippet": "",
+  "text": "",
+  "id": "f5ff2756a56f0eff",
+  "kw": [],
+  "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+  "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+  "time": 1798543538867
+ },
+ {
+  "summary": "",
+  "source": "NPR Topics: News",
+  "snippet": "President Trump's strike on Cuba raises questions about what comes next, Cuba's president condemns U.S. attack on Havana, Cuban Americans react to U.S. strikes on their home country. President Trump's strike on Cuba raises questions about what comes next, Cuba's president condemns U.S. attack on Havana, Cuban Americans…",
+  "text": "President Trump's strike on Cuba raises questions about what comes next, Cuba's president condemns U.S. attack on Havana, Cuban Americans react to U.S. strikes on their home country. President Trump's strike on Cuba raises questions about what comes next, Cuba's president condemns U.S. attack on Havana, Cuban Americans react to U.S. strikes on their home country.",
+  "id": "ad7eb8028100a875",
+  "kw": [],
+  "title": "Morning news brief",
+  "url": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
+  "time": 1798543537827
+ },
+ {
+  "summary": "",
+  "source": "NPR Topics: News",
+  "snippet": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill. U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill. (Image credit: Alex Brandon)",
+  "text": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill. U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill. (Image credit: Alex Brandon)",
+  "id": "0813713ea1e2ba64",
+  "kw": [],
+  "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+  "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+  "time": 1798543536965
+ },
+ {
+  "summary": "",
+  "source": "BBC News",
+  "snippet": "Image source, Getty Images Image caption, Ibrahima Konate left Liverpool to join Real Madrid in the summer By Aadam Patel Liverpool reporter Published 1 hour ago Ibrahima Konate says the circumstances that led to his summer Liverpool departure were \"not what the fans think\" - as he set his sights on becoming the best c…",
+  "text": "Image source, Getty Images Image caption, Ibrahima Konate left Liverpool to join Real Madrid in the summer By Aadam Patel Liverpool reporter Published 1 hour ago Ibrahima Konate says the circumstances that led to his summer Liverpool departure were \"not what the fans think\" - as he set his sights on becoming the best centre-back in the world at new club Real Madrid. The Frenchman, 27, left the Reds to join Real on a free transfer in June after his contract expired, signing a four-year deal with the Spanish giants. That came despite Konate telling reporters in April that he was \"close to an agreement\" with Liverpool over an extension to his contract and that there was a \"big chance\" he would remain at Anfield. And now playing regularly under Jose Mourinho in Madrid, Konate has ambitions of becoming the world's best in his position. Asked by BBC Sport whether it was his dream to play for Real Madrid, Konate said: \"I don't know if I can speak about what really happened with Liverpool. What can I say is that it's not what the fans think but my dream came true as well. \"At the end of the day, I'm more than happy. The time will come to to talk about it later. It's step by step and everything will have his moment. \"But the most important thing is I'm very happy at Madrid. And I hope we're going to win something special at the end of the season.\" The centre-back joined Liverpool in 2021 from RB Leipzig for £35m and made 183 appearances for the Reds across all competitions, winning the Premier League, FA Cup and the League Cup twice. Liverpool and Konate were in lengthy talks from November 2023 to renew his contract but ultimately failed to come an agreement. On whether he had a message for Liverpool supporters, Konate said: \"With Liverpool fans I have a special story. And they know how much I love them. \"I still follow the games because I have very good friends there as well. And it's an amazing club. It's a family with amazing fans. I can say it again, I love them and I don't listen to people on social media. \"Especially even here in Dubai, I meet so many Liverpool fans and all of them, the only thing they say is 'oh, why did you leave Liverpool?'. \"That shows me that they love me and I love them. There is social media and real life and real life is the most important and I'm very happy with that.\" Image source, Getty Images Image caption, Konate won the Premier League with Liverpool in 2024-25 'Last season wasn't easy' - Konate Konate had a challenging campaign …",
+  "id": "1e542e6bb97ee31b",
+  "kw": [],
+  "title": "Konate on Liverpool exit and wanting to become best in the world",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
+  "time": 1798543535887
+ },
+ {
+  "summary": "",
   "source": "The Verge",
   "snippet": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it per…",
   "text": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […] Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. Information gathered by the feature included details about hardware specifications, security software, and even user activity. In an updated Claude Support article, Anthropic said the module was a \"fraud prevention test\" that ran b … Read the full story at The Verge.",
@@ -614,49 +658,5 @@
   "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
   "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
   "time": 1798519538639
- },
- {
-  "summary": "",
-  "source": "BBC News",
-  "snippet": "Image source, PA Media ByIain Watson Political correspondent Published 28 December 2026 The UK's trade union leader has warned ministers that public sector workers \"can't afford real-terms pay cuts\" in 2027. TUC boss Paul Nowak told the BBC that Andy Burnham would fail to give employees promised \"breathing space\" amid …",
-  "text": "Image source, PA Media ByIain Watson Political correspondent Published 28 December 2026 The UK's trade union leader has warned ministers that public sector workers \"can't afford real-terms pay cuts\" in 2027. TUC boss Paul Nowak told the BBC that Andy Burnham would fail to give employees promised \"breathing space\" amid a cost-of-living crisis, unless he \"put more money in the pockets of working people\". Last month, the Treasury presented a document of \"economic evidence\" to the Pay Review Bodies, which recommend the level of wage increases for many public sector workers. It said rises above 2.3-2.4% could be regarded as unaffordable by government departments, as they will not receive any additional funding to meet the costs of pay awards. CPI inflation is currently at 3.6%. Nowak, who is general secretary of the Trades Union Congress, said: \"I don't think anybody in our public services would look forward to the prospect of industrial action next year, but I also know that hundreds of thousands of public sector workers can't afford real-terms pay cuts - and the government will need to listen to that.\" A government spokesperson said the independent pay review bodies would consider a wide range of evidence before making their recommendations. But with public sector wage increases running ahead of inflation since Labour came to power, wasn't it time now for restraint? Nowak said workers on the average weekly wage have been considerably worse off in the extended period since the financial crash nearly 20 years ago. Had earnings since 2007 risen at the same rate as they did in the period 2000 to 2007 then, TUC research suggests, those on the average wage would be more than £18,000 a year better off. The TUC leader said he was not calling for pay restitution, but argued that both public and private sector pay needed a \"boost\" in 2027. He said his solution to the constraints on public spending was to shift the burden of taxation from income to wealth, and he was \"disappointed\" to see the surcharge on bank profits increase only from 3% to 6% in the Budget and for that rise to be temporary. A permanent increase could have knocked \"hundreds\" of pounds off energy bills, rather than the £100 reduction for most households this winter, he argued, adding that if the government wanted to demonstrate that it's on the side of working class people, \"they're going to have to be prepared to take on the vested interest of banks - that's the sort of ambition that we're going to ne…",
-  "id": "be31c137a51b3a10",
-  "kw": [],
-  "title": "Public sector workers can't afford pay cuts - TUC",
-  "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
-  "time": 1798518676673
- },
- {
-  "summary": "",
-  "source": "BBC News",
-  "snippet": "Image source, Getty BySimon King Lead Weather Presenter Published 28 December 2026 While the week may start off relatively mild in southern areas, temperatures will fall across the UK from Wednesday. It will also be unsettled with spells of rain, sleet and even snow which, combined with the lower temperatures, will lea…",
-  "text": "Image source, Getty BySimon King Lead Weather Presenter Published 28 December 2026 While the week may start off relatively mild in southern areas, temperatures will fall across the UK from Wednesday. It will also be unsettled with spells of rain, sleet and even snow which, combined with the lower temperatures, will lead to ice in places. Wintry hazards could therefore lead to some difficult travelling conditions around the new year period. With some gales around the Irish Sea and western Scotland at times, combined with large waves, it could become dangerous around coastal areas. December has been much milder than average across the UK. Up to Christmas Day - which was one of the mildest on record with 15.5C observed in North Yorkhire - the mean average temperature in the UK has been 7.1C. BBC analysis of Met Office data shows that this would put it on track to become the second warmest December on record. Temperatures will, however, drop below average in the final days of 2026 and into the start of 2027 on Friday. Snow forecast from midweek onward Monday will be mostly dry with variable cloud for much of the UK but there will be some scattered showers in northern areas and especially western Scotland. Temperatures will be close to the average of around 8 to 11C. By Tuesday, heavier rain will spread across England and Wales with strengthening winds. It will start to turn colder with some wintry showers in Scotland and Northern Ireland. But it is Wednesday when colder weather will reach all parts of the UK with temperatures just below average at 5 to 9C. Image source, Getty Image caption, Most of the snow forecast this week will accumulate over the higher ground of Scotland, Northern Ireland, northern England and north Wales There will be heavy showers in northern and western areas of the UK which will turn wintry with sleet and snow. The will occur mostly over higher ground, but are possible even down to some lower levels in the Pennines, north Wales and western Scotland. Snow amounts will be relatively small for most and are not unusual for the time of year. As temperatures drop overnight into Thursday, ice will be a hazard across much of the northern half of the UK. New Year's Eve will then be a colder day with further wintry showers in parts of Wales, northern England, Scotland and Northern Ireland. Anyone venturing out in these areas should expect potentially hazardous driving conditions. No prolonged cold weather likely into 2027 The colder snap later …",
-  "id": "fc87277c779eeae5",
-  "kw": [],
-  "title": "Colder air to return to UK this week with chances for snow",
-  "url": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&at_campaign=rss",
-  "time": 1798518675411
- },
- {
-  "summary": "",
-  "source": "BBC News",
-  "snippet": "Figure caption, ByCharlie Buckland BBC Wales Published 6 hours ago Eight-year-old working bearded collie Shahla was facing early retirement from agility three years ago, due to short-sightedness in one eye. But thanks to the help of prescribed contact lens she has since progressed to championship level and has qualifie…",
-  "text": "Figure caption, ByCharlie Buckland BBC Wales Published 6 hours ago Eight-year-old working bearded collie Shahla was facing early retirement from agility three years ago, due to short-sightedness in one eye. But thanks to the help of prescribed contact lens she has since progressed to championship level and has qualified for Crufts 2027. Believed to be one of the only dogs in the whole world to wear contact lenses, Shahla last competed at Crufts three years ago, and now she will represent Wales once again in what could be one of her final major competitions. Her owner, Emma Bryden, 34, from Risca, Caerphilly, said: \"Three years ago we thought she was going to retire, so to get the chance to carry on and still achieve things like this is amazing.\" Image source, Royal Kennel Club Image caption, Shahla was facing early retirement from agility competitions three years ago due to being short sighted \"I'm really proud of her qualifying again, really proud and really excited,\" she added. Emma said they first discovered difficulties with Shahla's eyesight when she couldn't work out where the jumps were on apparatus and she was slowing down taking off for ramps. She said: \"We knew something was wrong... and a friend of mine said to get her eyes tested. \"After really thorough testing from an ophthalmologist, we found out she was short sighted in one eye. \"The ophthalmologist asked if we wanted to try a contact lens, and I said if she was fine with it then absolutely.\" Emma said they saw improvements in her performance just 10 minutes after the contact lens was placed in her eye, and Shahla had \"no problems at all\" with it. \"We've never had any issues,\" said Emma, adding that Shahla even lies on her side ready to be fitted with her contact lens. There is little documentation about how many dogs in the UK wear contact lenses, Emma believes Shahla to be \"one of the first, if not the first in the UK\". \"Less than 10 dogs in the world have had them,\" she said. Image source, Royal Kennel Club Image caption, Eight-year-old Shahla is believed to be one of the only dogs in the world to wear contact lenses \"She wears them half an hour before she's competing, and we take them out an hour after competing, to have a bit of a break,\" said Emma. \"They only go in for training and competing, she sees it as part of her pre-competition routine, she gets excited.\" Emma said it would always be more important that Shahla is happy than competing. \"If she ever shows discomfort or she doesn't…",
-  "id": "ca01a69d50bcc5f9",
-  "kw": [],
-  "title": "One of the few dogs in the world to wear contact lenses qualifies for Crufts",
-  "url": "https://www.bbc.co.uk/news/articles/ck0jxxxdny65o?at_medium=RSS&at_campaign=rss",
-  "time": 1798518674358
- },
- {
-  "summary": "",
-  "source": "BBC News",
-  "snippet": "Image source, SNS Image caption, Hibernian fans put on a pyrotechnics display Published 28 December 2026 Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters. The Leith club has urged their fan…",
-  "text": "Image source, SNS Image caption, Hibernian fans put on a pyrotechnics display Published 28 December 2026 Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters. The Leith club has urged their fans \"to stop bringing and using pyrotechnics at matches\" following the latest sanctions by the Scottish Professional Football League. It follows an investigation into \"large-scale, organised and illegal pyrotechnics displays\" at their match against Rangers at Easter Road Stadium on 7 December and the Premier Sports Cup final at Hampden on 13 December. Hibs have also suffered a 500-ticket reduction at their next League Cup semi-final at Hampden and been warned there will be a further stand closure at a Premiership game should their fans transgress again. 'Pyro use must stop' - Rangers warn fans after latest sanctions Published 6 days ago Rangers had already received a double sanction of 1,250 fewer tickets for their Premiership trip to St Johnstone on 13 January and an 800-ticket reduction for their next League Cup fixture at Hampden. Acknowledging their sanctions, Hibs said: \"As always, we remind all supporters that unacceptable conduct will not be tolerated and anyone caught in possession of pyrotechnics, throwing objects, causing damage, entering the trackside or field of play, or bringing bottles/cans into the stadium can expect action to be taken. \"The club strongly urges all supporters to stop bringing and using pyrotechnics at matches. \"Their use puts the safety of fellow supporters, players and staff at risk and is completely unacceptable. \"It also exposes the club to the threat of further significant sanctions, which could have a direct impact on other supporters and the club.\" The SPFL has ordered \"an immediate closure of Block 18, North Stand, Rows B, C, D and E at Easter Road Stadium\" for St Mirren's visit on 30 December and Motherwell's trip to Edinburgh on 9 January. Hibs could have received stiffer punishment had it not been their first rule breach at Easter Road - and their first at Hampden in the League Cup. Related topics Football Scottish Football Scottish Premiership Hibernian More on this story Visit our Hibs page for all the latest news, analysis and fan views Get Hibs news notifications in the BBC Sport app Published 18 June 2023",
-  "id": "c6ffab6b0e55eb33",
-  "kw": [],
-  "title": "Hibs hit with double stand closure over pyro displays",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
-  "time": 1798518673277
  }
 ]
