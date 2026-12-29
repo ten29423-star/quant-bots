@@ -1,6 +1,83 @@
 [
  {
   "summary": "",
+  "source": "Bitcoin BIPs",
+  "snippet": "Merge pull request #2430 from BitcoinHODLiday/bip360-p2mr-py-hardening bip360: harden p2mr.py structure checks and empty expectations Merge pull request #2430 from BitcoinHODLiday/bip360-p2mr-py-hardening bip360: harden p2mr.py structure checks and empty expectations",
+  "text": "Merge pull request #2430 from BitcoinHODLiday/bip360-p2mr-py-hardening bip360: harden p2mr.py structure checks and empty expectations Merge pull request #2430 from BitcoinHODLiday/bip360-p2mr-py-hardening bip360: harden p2mr.py structure checks and empty expectations",
+  "id": "487a463ccba17ebd",
+  "kw": [],
+  "title": "Merge pull request #2430 from BitcoinHODLiday/bip360-p2mr-py-hardening",
+  "url": "https://github.com/bitcoin/bips/commit/3410119719cea7e2f5703393719aa7e907b9da4c",
+  "time": 1798569091569
+ },
+ {
+  "summary": "",
+  "source": "Bitcoin BIPs",
+  "snippet": "bip360: assert fixed test counts and check collect_control_blocks at depth 128 Address minikwave's nits on #2430. negative_structure_tests() and empty_expectation_tests() now fail if the number of cases that ran differs from the expected count (36 and 7), instead of printing passed/passed. Add a depth-128 check on coll…",
+  "text": "bip360: assert fixed test counts and check collect_control_blocks at depth 128 Address minikwave's nits on #2430. negative_structure_tests() and empty_expectation_tests() now fail if the number of cases that ran differs from the expected count (36 and 7), instead of printing passed/passed. Add a depth-128 check on collect_control_blocks, the path run_single_test uses for the construction vectors. Verified: python3 p2mr.py and python3 -O p2mr.py both pass 10/10 construction, 7/7 PQC construction, 36/36 negative structure and 7/7 empty/null expectation tests. bip360: assert fixed test counts and check collect_control_blocks at depth 128 Address minikwave's nits on #2430. negative_structure_tests() and empty_expectation_tests() now fail if the number of cases that ran differs from the expected count (36 and 7), instead of printing passed/passed. Add a depth-128 check on collect_control_blocks, the path run_single_test uses for the construction vectors. Verified: python3 p2mr.py and python3 -O p2mr.py both pass 10/10 construction, 7/7 PQC construction, 36/36 negative structure and 7/7 empty/null expectation tests.",
+  "id": "eb5617162cb9d9ac",
+  "kw": [],
+  "title": "bip360: assert fixed test counts and check collect_control_blocks at …",
+  "url": "https://github.com/bitcoin/bips/commit/09ad1277e0b249920182925cfd5d3cf91d4c381c",
+  "time": 1798569089858
+ },
+ {
+  "summary": "",
+  "source": "Bitcoin BIPs",
+  "snippet": "File tree Expand file treeCollapse file tree Open diff view settings Filter options bip-0360/ref-impl/python p2mr.py Expand file treeCollapse file tree Open diff view settings Collapse file ‎bip-0360/ref-impl/python/p2mr.py‎ Copy file name to clipboardExpand all lines: bip-0360/ref-impl/python/p2mr.py +1-1Lines changed…",
+  "text": "File tree Expand file treeCollapse file tree Open diff view settings Filter options bip-0360/ref-impl/python p2mr.py Expand file treeCollapse file tree Open diff view settings Collapse file ‎bip-0360/ref-impl/python/p2mr.py‎ Copy file name to clipboardExpand all lines: bip-0360/ref-impl/python/p2mr.py +1-1Lines changed: 1 addition & 1 deletion Original file line numberDiff line numberDiff line change @@ -347,7 +347,7 @@ def collect_control_blocks(script_tree: ScriptTree) -> List[bytes]: 347 347 348 348 349 349 def extract_test_data(v: Dict[str, Any]) -> Dict[str, Any]: 350 - \"\"\"Extract test data from a test vector; omitted expected keys become _MISSING.\"\"\" 350 + \"\"\"Extract test data from a test vector; omitted optional expected keys become _MISSING.\"\"\" 351 351 given = v.get(\"given\", {}) 352 352 intermediary = v.get(\"intermediary\", {}) 353 353 expected = v.get(\"expected\", {}) 0 commit comments Comments 0 (0)",
+  "id": "034026dfbb84c170",
+  "kw": [],
+  "title": "bip360: note optional expected keys in extract_test_data docstring",
+  "url": "https://github.com/bitcoin/bips/commit/e8d8181824ed10f1ad7f606a24ab4805664140f6",
+  "time": 1798569088256
+ },
+ {
+  "summary": "",
+  "source": "Bitcoin BIPs",
+  "snippet": "File tree Expand file treeCollapse file tree Open diff view settings Filter options bip-0360/ref-impl/python p2mr.py Expand file treeCollapse file tree Open diff view settings Collapse file ‎bip-0360/ref-impl/python/p2mr.py‎ Copy file name to clipboardExpand all lines: bip-0360/ref-impl/python/p2mr.py +6-5Lines changed…",
+  "text": "File tree Expand file treeCollapse file tree Open diff view settings Filter options bip-0360/ref-impl/python p2mr.py Expand file treeCollapse file tree Open diff view settings Collapse file ‎bip-0360/ref-impl/python/p2mr.py‎ Copy file name to clipboardExpand all lines: bip-0360/ref-impl/python/p2mr.py +6-5Lines changed: 6 additions & 5 deletions Original file line numberDiff line numberDiff line change @@ -469,8 +469,9 @@ def negative_structure_tests() -> None: 469 469 leaf_c = {\"leafVersion\": 0xC0, \"script\": \"53\"} 470 470 471 471 # A ternary branch must be refused, never reduced to its first two children. 472 + ternary: ScriptTree = [leaf_a, leaf_b, leaf_c] 472 473 try: 473 - compute_merkle_root([leaf_a, leaf_b, leaf_c]) 474 + compute_merkle_root(ternary) 474 475 raise SystemExit(\"FAILED: ternary branch accepted\") 475 476 except ValueError: 476 477 passed += 1 @@ -505,7 +506,7 @@ def negative_structure_tests() -> None: 505 506 passed += 1 506 507 507 508 # collect_leaf_hashes applies the same structure checks as compute_merkle_root. 508 - for bad_tree in ([leaf_a, leaf_b, leaf_c], tree, shallow): 509 + for bad_tree in (ternary, tree, shallow): 509 510 try: 510 511 collect_leaf_hashes(bad_tree) 511 512 raise SystemExit(\"FAILED: collect_leaf_hashes accepted a malformed tree\") @@ -516,7 +517,7 @@ def negative_structure_tests() -> None: 516 517 passed += 1 517 518 518 519 # walk_script_tree_paths applies the same structure and depth checks, including under python -O. 519 - for bad_tree in ([leaf_a, leaf_b, leaf_c], tree, shallow): 520 + for bad_tree in (ternary, tree, shallow): 520 521 try: 521 522 walk_script_tree_paths(bad_tree) 522 523 raise SystemExit(\"FAILED: walk_script_tree_paths accepted a malformed tree\") @@ -535,13 +536,13 @@ def negative_structure_tests() -> None: 535 536 (leaf_a, 0.5), 536 537 (leaf_a, CONTROL_MAX_NODE_COUNT + 1), 537 538 ): 538 - for attempt in ( 539 + for check in ( 539 540 lambda t=target, d=bad_depth: compute_merkle_root(t, d), 540 541 lambda t=target, d=bad_depth: collect_leaf_hashes(t, d), 541 542 lambda t=target, d=bad_depth: walk_script_tree_paths(t, depth=d), 542 543 ): 543 544 try: 544 - attempt() 545 + check() 545 546 raise SystemExit(f\"FAILED: invalid depth {bad_depth!r} accepted\") 546 547 except ValueError: 547 548 passed += 1 0 commit comments Comments 0 (0)",
+  "id": "47c1d0a1ad12321a",
+  "kw": [],
+  "title": "bip360: fix mypy errors in negative_structure_tests",
+  "url": "https://github.com/bitcoin/bips/commit/3b3851ae3117e9eb966b5f890e0a2a6ad2d53d5a",
+  "time": 1798569086220
+ },
+ {
+  "summary": "",
+  "source": "Bitcoin BIPs",
+  "snippet": "bip360: share depth validation and compare explicit null expectations Add _validate_depth and call it at entry in compute_merkle_root, collect_leaf_hashes and walk_script_tree_paths, replacing the repeated per-function depth checks and the redundant branch-level depth >= CONTROL_MAX_NODE_COUNT guards. Distinguish an ex…",
+  "text": "bip360: share depth validation and compare explicit null expectations Add _validate_depth and call it at entry in compute_merkle_root, collect_leaf_hashes and walk_script_tree_paths, replacing the repeated per-function depth checks and the redundant branch-level depth >= CONTROL_MAX_NODE_COUNT guards. Distinguish an explicit JSON null from an omitted key in expected.bip350Address and expected.scriptPathControlBlocks with a _MISSING sentinel, so null is compared and fails instead of being skipped. Extend empty_expectation_tests to cover null as well. Count the negative structure and expectation checks instead of hardcoding 7/7 and 2/2, and fail with an explicit message when the sample vector p2mr_two_leaf_same_version is missing. bip360: share depth validation and compare explicit null expectations Add _validate_depth and call it at entry in compute_merkle_root, collect_leaf_hashes and walk_script_tree_paths, replacing the repeated per-function depth checks and the redundant branch-level depth >= CONTROL_MAX_NODE_COUNT guards. Distinguish an explicit JSON null from an omitted key in expected.bip350Address and expected.scriptPathControlBlocks with a _MISSING sentinel, so null is compared and fails instead of being skipped. Extend empty_expectation_tests to cover null as well. Count the negative structure and expectation checks instead of hardcoding 7/7 and 2/2, and fail with an explicit message when the sample vector p2mr_two_leaf_same_version is missing.",
+  "id": "0055cbd0aeaf7320",
+  "kw": [],
+  "title": "bip360: share depth validation and compare explicit null expectations",
+  "url": "https://github.com/bitcoin/bips/commit/6fe2263be6b95fe1156aae5b9a82fc16341529fe",
+  "time": 1798569084009
+ },
+ {
+  "summary": "",
+  "source": "Bitcoin BIPs",
+  "snippet": "bip360: check leaf depth up front and test invalid depths on valid trees Follow-up to review on #2430: - compute_merkle_root and collect_leaf_hashes: reject depth > CONTROL_MAX_NODE_COUNT before the leaf branch, so a leaf passed directly at depth 129 raises ValueError while a leaf at depth 128 is still allowed. - walk_…",
+  "text": "bip360: check leaf depth up front and test invalid depths on valid trees Follow-up to review on #2430: - compute_merkle_root and collect_leaf_hashes: reject depth > CONTROL_MAX_NODE_COUNT before the leaf branch, so a leaf passed directly at depth 129 raises ValueError while a leaf at depth 128 is still allowed. - walk_script_tree_paths: validate depth (non-negative int, not bool) and enforce CONTROL_MAX_NODE_COUNT the same way. - Tests: exercise invalid depths (-5, True, False, 0.5, 129) against a valid leaf so the type, sign and upper-bound checks are actually tested, and keep (tree, -5) for the bypass check. Check that walk_script_tree_paths refuses the depth-129 tree and shallow tree, accepts the depth-128 tree, and that a leaf passed directly at depth 128 is accepted by all three. - empty_expectation_tests: take the already-loaded p2mr_construction.json vector instead of reopening it with a CWD-dependent relative path, check the unmodified vector once outside the loop, and assert that a missing expected key is still skipped. bip360: check leaf depth up front and test invalid depths on valid trees Follow-up to review on #2430: - compute_merkle_root and collect_leaf_hashes: reject depth > CONTROL_MAX_NODE_COUNT before the leaf branch, so a leaf passed directly at depth 129 raises ValueError while a leaf at depth 128 is still allowed. - walk_script_tree_paths: validate depth (non-negative int, not bool) and enforce CONTROL_MAX_NODE_COUNT the same way. - Tests: exercise invalid depths (-5, True, False, 0.5, 129) against a valid leaf so the type, sign and upper-bound checks are actually tested, and keep (tree, -5) for the bypass check. Check that walk_script_tree_paths refuses the depth-129 tree and shallow tree, accepts the depth-128 tree, and that a leaf passed directly at depth 128 is accepted by all three. - empty_expectation_tests: take the already-loaded p2mr_construction.json vector instead of reopening it with a CWD-dependent relative path, check the unmodified vector once outside the loop, and assert that a missing expected key is still skipped.",
+  "id": "f58602c2cd43cae3",
+  "kw": [],
+  "title": "bip360: check leaf depth up front and test invalid depths on valid trees",
+  "url": "https://github.com/bitcoin/bips/commit/0c43c3d9dd21879d30841503d44518d260689629",
+  "time": 1798569082455
+ },
+ {
+  "summary": "",
+  "source": "Bitcoin BIPs",
+  "snippet": "bip360: harden p2mr.py structure checks and empty expectations - walk_script_tree_paths: replace assert with an explicit ValueError, so a non-binary branch is refused under python -O instead of silently dropping extra children. - collect_leaf_hashes: apply the same binary-branch and depth-128 checks as compute_merkle_r…",
+  "text": "bip360: harden p2mr.py structure checks and empty expectations - walk_script_tree_paths: replace assert with an explicit ValueError, so a non-binary branch is refused under python -O instead of silently dropping extra children. - collect_leaf_hashes: apply the same binary-branch and depth-128 checks as compute_merkle_root. - compute_merkle_root and collect_leaf_hashes: reject a negative, bool or non-integer depth, which bypassed the depth >= 128 check. - run_single_test: compare bip350Address and scriptPathControlBlocks when present but empty, instead of skipping them on truthiness. Add structure tests and empty expectation tests covering each change. bip360: harden p2mr.py structure checks and empty expectations - walk_script_tree_paths: replace assert with an explicit ValueError, so a non-binary branch is refused under python -O instead of silently dropping extra children. - collect_leaf_hashes: apply the same binary-branch and depth-128 checks as compute_merkle_root. - compute_merkle_root and collect_leaf_hashes: reject a negative, bool or non-integer depth, which bypassed the depth >= 128 check. - run_single_test: compare bip350Address and scriptPathControlBlocks when present but empty, instead of skipping them on truthiness. Add structure tests and empty expectation tests covering each change.",
+  "id": "cebb3d3bbb3807ff",
+  "kw": [],
+  "title": "bip360: harden p2mr.py structure checks and empty expectations",
+  "url": "https://github.com/bitcoin/bips/commit/920080903b15cca0ef30340a0308d4a4ed7a2265",
+  "time": 1798569080856
+ },
+ {
+  "summary": "",
   "source": "Delving Bitcoin",
   "snippet": "Post-Quantum Payjoin Message Encryption for BIP 77 Existing Payjoin protocols are vulnerable to post-quantum harvest-now-decrypt-later attacks. Feeling motivated by recent news, the Payjoin Dev Kit team decided it was time to improve its defenses. Payjoin is specifically vulnerable to these attacks because the differen…",
   "text": "Post-Quantum Payjoin Message Encryption for BIP 77 Existing Payjoin protocols are vulnerable to post-quantum harvest-now-decrypt-later attacks. Feeling motivated by recent news, the Payjoin Dev Kit team decided it was time to improve its defenses. Payjoin is specifically vulnerable to these attacks because the difference between the Original and Payjoin proposal transactions reveals coin ownership that the final transaction alone intentionally does not. Inspired by the ongoing discussion about post-quantum in the p2p layer, we propose nesting ML-KEM-768 inside of the existing secp256k1 HPKE so that the contents remain confidential if either holds. The response from receiver to sender uses PSK exported from the first message’s ML-KEM exchange rather than ML-KEM for the second message. A PQ URI parameter is added, which signals that RK holds a taproot-style tweak commitment to the ML-KEM key which is transported over the existing mailroom infrastructure, which is already being updated to support post-quantum TLS in production. The proposed design was inspired by discussion at payjoin#680 on the topic. This design is shipped in payjoin 1.4.0 and the bindings built on it, and the BIP specification update is in progress. End-to-end authentication continues to rely on classical cryptography because payjoin sessions are short-lived. We opted NOT to wrap the oblivious HTTP layer in ML-KEM and encourage post-quantum TLS for each hop which keeps metadata defenses against the network at large but not a relay that uses modified software to keep logs. Find more details in the blog post. Curious what delving makes of this approach and how was my read on the p2p discussion converging on ML-KEM-768? Our design approach has been, until now, to follow core with regard to cryptographic primitives to keep bitcoin dependencies minimal.",

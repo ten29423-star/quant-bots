@@ -2859,7 +2859,14 @@
    "https://github.com/bitcoin/bips/commit/f66acc0a4c8114137fe95ec6fbe52ff9be659594",
    "https://github.com/bitcoin/bips/commit/f4561bccdb0c927e3990605ad9577c83477fe6b6",
    "https://github.com/bitcoin/bips/commit/8686c0a1ae2bba46b389c47a38d64c21e7b88994",
-   "https://github.com/bitcoin/bips/commit/6c8a92babb1d69fbf08d4ff1680783802f85bd63"
+   "https://github.com/bitcoin/bips/commit/6c8a92babb1d69fbf08d4ff1680783802f85bd63",
+   "https://github.com/bitcoin/bips/commit/920080903b15cca0ef30340a0308d4a4ed7a2265",
+   "https://github.com/bitcoin/bips/commit/0c43c3d9dd21879d30841503d44518d260689629",
+   "https://github.com/bitcoin/bips/commit/6fe2263be6b95fe1156aae5b9a82fc16341529fe",
+   "https://github.com/bitcoin/bips/commit/3b3851ae3117e9eb966b5f890e0a2a6ad2d53d5a",
+   "https://github.com/bitcoin/bips/commit/e8d8181824ed10f1ad7f606a24ab4805664140f6",
+   "https://github.com/bitcoin/bips/commit/09ad1277e0b249920182925cfd5d3cf91d4c381c",
+   "https://github.com/bitcoin/bips/commit/3410119719cea7e2f5703393719aa7e907b9da4c"
   ],
   "Delving Bitcoin": [
    "https://delvingbitcoin.org/t/satp521d1-a-transparently-generated-replacement-for-p-521-in-hashstone-and-waystone/3997",
@@ -3073,10 +3080,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 679,
+  "Thinking Machines": 680,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 679,
+  "Solana News": 680,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3180,8 +3187,8 @@
    "exact": true
   },
   "Bitcoin BIPs": {
-   "title": "Merge pull request #2377 from guggero/bip322-update-test-vectors",
-   "url": "https://github.com/bitcoin/bips/commit/79c931ea252c154f3afee2e2ca2c174f329e97cc",
+   "title": "Merge pull request #2430 from BitcoinHODLiday/bip360-p2mr-py-hardening",
+   "url": "https://github.com/bitcoin/bips/commit/3410119719cea7e2f5703393719aa7e907b9da4c",
    "exact": true
   },
   "Delving Bitcoin": {
@@ -3212,13 +3219,14 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 679,
-  "sent": 31,
+  "runs": 680,
+  "sent": 38,
   "by_source": {
    "Delving Bitcoin": 27,
    "Google DeepMind": 1,
    "a16z crypto": 1,
-   "Databricks": 2
+   "Databricks": 2,
+   "Bitcoin BIPs": 7
   }
  }
 }
