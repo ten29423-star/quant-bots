@@ -1,6 +1,50 @@
 [
  {
   "summary": "",
+  "source": "Cointelegraph.com News",
+  "snippet": "Written by Zoltan Vardai, staff writerEdited by Yohan Yun, staff editor Written by Zoltan Vardai, staff writer Edited by Yohan Yun, staff editor South Korea’s FTC backs plan to let crypto exchanges hire market makers Latest NewsPublishedDec 29, 2026 The FTC said the plan could narrow the liquidity gap between small and…",
+  "text": "Written by Zoltan Vardai, staff writerEdited by Yohan Yun, staff editor Written by Zoltan Vardai, staff writer Edited by Yohan Yun, staff editor South Korea’s FTC backs plan to let crypto exchanges hire market makers Latest NewsPublishedDec 29, 2026 The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading. South Korea’s Fair Trade Commission (FTC) backed a proposal to allow cryptocurrency exchanges and token issuers to hire licensed market makers. The FTC included the proposal in a package of 20 regulatory reforms announced Tuesday, citing concerns that existing restrictions could entrench the liquidity gap between smaller and larger exchanges, according to a press release. Market makers continuously quote buy and sell prices, making it easier for investors to find counterparties for their trades. Without them, wider gaps between buy and sell prices can increase trading costs, while even relatively small orders can cause sharp price swings. The FTC said the absence of explicit rules governing crypto market making has effectively restricted the activity. The regulator added that the new measures are expected to ease the concentration of investors on large exchanges and prevent excessive digital asset price fluctuations caused by insufficient trading activity. The proposed market-making system is part of South Korea’s Digital Asset Act, a broader regulatory framework introduced in the National Assembly on Nov. 26. A provision in the bill stipulates that licensed dealers must sign agreements with token issuers or exchanges and notify the trading platform before providing liquidity for thinly traded digital assets. Related: South Korea plans quantum-risk checks for crypto listings in H2 2027 Political turmoil complicates South Korea’s crypto legislation South Korea’s ruling Democratic Party targeted December for passage of the Digital Asset Act, but government and ruling party officials acknowledged on Dec. 1 that passage before the end of the year was unlikely. A proposed 20% cap on individual stakes in cryptocurrency exchanges, with exceptions of up to 34% subject to regulatory approval, divided participants at a Dec. 3 parliamentary hearing, prompting lawmakers to consider holding another hearing on the issue. South Korea’s deepening political crisis has further complicated legislative proceedings. On Dec. 10, the Democratic Party, which holds a majority in the National Ass…",
+  "id": "d2c1ba7b02011d44",
+  "kw": [],
+  "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+  "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "time": 1798549266987
+ },
+ {
+  "summary": "",
+  "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+  "snippet": "",
+  "text": "",
+  "id": "c1e0f071e935eb92",
+  "kw": [],
+  "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+  "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+  "time": 1798549266063
+ },
+ {
+  "summary": "",
+  "source": "The Verge",
+  "snippet": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rat…",
+  "text": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […] Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech billionaires exerting undue influence over policymaking. Those narratives shot Democrats into the majority in both chambers of Congress with fairly wide margins, giving them a real shot at passing legislation that makes it to President Donald Trump's desk - whether or not he signs it. \"I think voters gave Democrat … Read the full story at The Verge.",
+  "id": "f54889bb611b7ec9",
+  "kw": [],
+  "title": "A guide to Congress’ big plans for Big Tech",
+  "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+  "time": 1798549264635
+ },
+ {
+  "summary": "",
+  "source": "The Verge",
+  "snippet": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […] Prompt your way…",
+  "text": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […] Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the past week: Putting office tools right inside the chatbot charts a direct course to the inevitable slopification of the workplace. The AI office looks innocent enough. On Claude's library tab, you'll find a familiar set of tools: docs, sheets, and slides included. But Microsoft Office (Claude's Version) is a little more malleable than the enter … Read the full story at The Verge.",
+  "id": "df92a0a76a2d1e23",
+  "kw": [],
+  "title": "Claude’s office suite is a logical step toward workplace slopification",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+  "time": 1798549263767
+ },
+ {
+  "summary": "",
   "source": "Latest Lifestyle News | New York Post",
   "snippet": "New year, new roster: Some singles are keeping romantic backups warm in case their main squeeze fizzles. New year, new roster: Some singles are keeping romantic backups warm in case their main squeeze fizzles.",
   "text": "New year, new roster: Some singles are keeping romantic backups warm in case their main squeeze fizzles. New year, new roster: Some singles are keeping romantic backups warm in case their main squeeze fizzles.",
@@ -614,49 +658,5 @@
   "title": "Dear Abby: My mom shamelessly pressures me to come to events — despite no invite",
   "url": "https://nypost.com/2026/12/29/lifestyle/dear-abby-my-mom-shamelessly-tries-to-bring-me-to-events-despite-no-invite/",
   "time": 1798531284305
- },
- {
-  "summary": "",
-  "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-  "snippet": "",
-  "text": "",
-  "id": "ba056c86d7726cd2",
-  "kw": [],
-  "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
-  "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
-  "time": 1798528245918
- },
- {
-  "summary": "",
-  "source": "NPR Topics: News",
-  "snippet": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations. The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry…",
-  "text": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations. The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations. (Image credit: Abdel Kareem Hana)",
-  "id": "d93bb61a4a9cc720",
-  "kw": [],
-  "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
-  "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
-  "time": 1798527933175
- },
- {
-  "summary": "",
-  "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-  "snippet": "",
-  "text": "",
-  "id": "935002aef61dc91a",
-  "kw": [],
-  "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
-  "url": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
-  "time": 1798527662312
- },
- {
-  "summary": "",
-  "source": "NPR Topics: News",
-  "snippet": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader. Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the us…",
-  "text": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader. Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader. (Image credit: Mikhail Metzel)",
-  "id": "40e092e46617e4e2",
-  "kw": [],
-  "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
-  "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
-  "time": 1798526132263
  }
 ]

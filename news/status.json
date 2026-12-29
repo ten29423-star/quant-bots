@@ -4,7 +4,7 @@
   "ok": true
  },
  "https://www.theverge.com/rss/index.xml": {
-  "count": 13,
+  "count": 15,
   "ok": true
  },
  "https://feeds.arstechnica.com/arstechnica/index": {
@@ -28,11 +28,11 @@
   "ok": true
  },
  "https://www.coindesk.com/arc/outboundfeeds/rss/": {
-  "count": 15,
+  "count": 16,
   "ok": true
  },
  "https://cointelegraph.com/rss": {
-  "count": 30,
+  "count": 31,
   "ok": true
  },
  "https://www.sciencedaily.com/rss/plants_animals.xml": {
