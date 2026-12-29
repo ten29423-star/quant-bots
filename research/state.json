@@ -2570,7 +2570,8 @@
    "https://databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization",
    "https://databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
    "https://databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
-   "https://databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia"
+   "https://databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
+   "https://databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data"
   ],
   "BAIR (Berkeley)": [
    "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
@@ -3070,10 +3071,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 672,
+  "Thinking Machines": 673,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 672,
+  "Solana News": 673,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3147,8 +3148,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "Mind the gap between rocket ships and reality",
-   "url": "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
+   "title": "How a global trading firm runs real-time dashboards on 100x more data",
+   "url": "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -3209,12 +3210,13 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 672,
-  "sent": 28,
+  "runs": 673,
+  "sent": 29,
   "by_source": {
    "Delving Bitcoin": 26,
    "Google DeepMind": 1,
-   "a16z crypto": 1
+   "a16z crypto": 1,
+   "Databricks": 1
   }
  }
 }
