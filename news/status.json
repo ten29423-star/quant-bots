@@ -8,11 +8,11 @@
   "ok": true
  },
  "https://feeds.arstechnica.com/arstechnica/index": {
-  "count": 7,
+  "count": 8,
   "ok": true
  },
  "https://www.wired.com/feed/rss": {
-  "count": 24,
+  "count": 26,
   "ok": true
  },
  "https://www.technologyreview.com/feed/": {
@@ -40,7 +40,7 @@
   "ok": true
  },
  "https://earther.com/rss": {
-  "count": 40,
+  "count": 41,
   "ok": true
  },
  "https://news.mongabay.com/feed/": {
