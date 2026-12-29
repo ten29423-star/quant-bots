@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "Firedancer (releases)",
+  "snippet": "This is a mainnet ready release. Added a replay page to the GUI with detailed visualizations of shred processing and transaction execution Added firedancer add-shred-destination command to forward shreds to additional addresses without restarting the validator. Refer to the networking guide for details Snapshot server …",
+  "text": "This is a mainnet ready release. Added a replay page to the GUI with detailed visualizations of shred processing and transaction execution Added firedancer add-shred-destination command to forward shreds to additional addresses without restarting the validator. Refer to the networking guide for details Snapshot server now advertises available snapshots over gossip Faster and more reliable snapshot downloads Faster block replay and transaction execution Added VLAN and virtual function selection support for iavf kernel-bypass networking Support for all Solana 2.0 features, including alpenglow_fast_leader_handover (SIMD-0337), increase_tx_v1_account_lock_limit_96 (SIMD-0596), and raise_cpi_nesting_limit_to_8 (SIMD-0268) Enabling bundles now requires [tiles.pack] use_consumed_cus = true Renamed rotor metrics to repair. Please update monitoring accordingly. Added post-quantum support for the firedancer failover command Security fixes for error code handling in networking servers The following config keys are no longer supported: [consensus] wait_for_vote_to_start_leader and [tiles.repair] slot_max This is a mainnet ready release. Added a replay page to the GUI with detailed visualizations of shred processing and transaction execution Added firedancer add-shred-destination command to forward shreds to additional addresses without restarting the validator. Refer to the networking guide for details Snapshot server now advertises available snapshots over gossip Faster and more reliable snapshot downloads Faster block replay and transaction execution Added VLAN and virtual function selection support for iavf kernel-bypass networking Support for all Solana 2.0 features, including alpenglow_fast_leader_handover (SIMD-0337), increase_tx_v1_account_lock_limit_96 (SIMD-0596), and raise_cpi_nesting_limit_to_8 (SIMD-0268) Enabling bundles now requires [tiles.pack] use_consumed_cus = true Renamed rotor metrics to repair. Please update monitoring accordingly. Added post-quantum support for the firedancer failover command Security fixes for error code handling in networking servers The following config keys are no longer supported: [consensus] wait_for_vote_to_start_leader and [tiles.repair] slot_max",
+  "id": "44cec7ed565c5eeb",
+  "kw": [],
+  "title": "Firedancer Mainnet Release v26.12.2",
+  "url": "https://github.com/firedancer-io/firedancer/releases/tag/v26.12.2",
+  "time": 1798576277686
+ },
+ {
+  "summary": "",
   "source": "Bitcoin BIPs",
   "snippet": "Merge pull request #2430 from BitcoinHODLiday/bip360-p2mr-py-hardening bip360: harden p2mr.py structure checks and empty expectations Merge pull request #2430 from BitcoinHODLiday/bip360-p2mr-py-hardening bip360: harden p2mr.py structure checks and empty expectations",
   "text": "Merge pull request #2430 from BitcoinHODLiday/bip360-p2mr-py-hardening bip360: harden p2mr.py structure checks and empty expectations Merge pull request #2430 from BitcoinHODLiday/bip360-p2mr-py-hardening bip360: harden p2mr.py structure checks and empty expectations",

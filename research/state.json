@@ -2596,7 +2596,8 @@
    "https://github.com/firedancer-io/firedancer/releases/tag/v26.11.0",
    "https://github.com/firedancer-io/firedancer/releases/tag/v26.10.8",
    "https://github.com/firedancer-io/firedancer/releases/tag/v26.10.7",
-   "https://github.com/firedancer-io/firedancer/releases/tag/v26.10.6"
+   "https://github.com/firedancer-io/firedancer/releases/tag/v26.10.6",
+   "https://github.com/firedancer-io/firedancer/releases/tag/v26.12.2"
   ],
   "Solana SIMD": [
    "https://github.com/solana-foundation/solana-improvement-documents/commit/eeeeb966deb9169b19a81cb03368b981b8d1cb31",
@@ -3080,10 +3081,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 683,
+  "Thinking Machines": 684,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 683,
+  "Solana News": 684,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3167,8 +3168,8 @@
    "exact": true
   },
   "Firedancer (releases)": {
-   "title": "Firedancer Testnet Release v26.12.1",
-   "url": "https://github.com/firedancer-io/firedancer/releases/tag/v26.12.1",
+   "title": "Firedancer Mainnet Release v26.12.2",
+   "url": "https://github.com/firedancer-io/firedancer/releases/tag/v26.12.2",
    "exact": true
   },
   "Solana SIMD": {
@@ -3219,14 +3220,15 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 683,
-  "sent": 38,
+  "runs": 684,
+  "sent": 39,
   "by_source": {
    "Delving Bitcoin": 27,
    "Google DeepMind": 1,
    "a16z crypto": 1,
    "Databricks": 2,
-   "Bitcoin BIPs": 7
+   "Bitcoin BIPs": 7,
+   "Firedancer (releases)": 1
   }
  }
 }
