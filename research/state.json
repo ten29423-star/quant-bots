@@ -2868,7 +2868,8 @@
    "https://github.com/bitcoin/bips/commit/3b3851ae3117e9eb966b5f890e0a2a6ad2d53d5a",
    "https://github.com/bitcoin/bips/commit/e8d8181824ed10f1ad7f606a24ab4805664140f6",
    "https://github.com/bitcoin/bips/commit/09ad1277e0b249920182925cfd5d3cf91d4c381c",
-   "https://github.com/bitcoin/bips/commit/3410119719cea7e2f5703393719aa7e907b9da4c"
+   "https://github.com/bitcoin/bips/commit/3410119719cea7e2f5703393719aa7e907b9da4c",
+   "https://github.com/bitcoin/bips/commit/c050b5afcd11571f65e0d3b7cf6a6e5b735c6d79"
   ],
   "Delving Bitcoin": [
    "https://delvingbitcoin.org/t/satp521d1-a-transparently-generated-replacement-for-p-521-in-hashstone-and-waystone/3997",
@@ -2927,7 +2928,8 @@
    "https://delvingbitcoin.org/t/shrincs-sf-sl-key-review/3808",
    "https://delvingbitcoin.org/t/shrincs-subaccounts-for-stateful-signatures-after-a-seed-restore/3666?page=2",
    "https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615",
-   "https://delvingbitcoin.org/t/post-quantum-payjoin-message-encryption/4090"
+   "https://delvingbitcoin.org/t/post-quantum-payjoin-message-encryption/4090",
+   "https://delvingbitcoin.org/t/evaluating-shrincs-on-diy-hardware-wallets-part-1-signing-performance-optimizations-and-stateful-counter-constraints/4092"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3082,10 +3084,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 687,
+  "Thinking Machines": 688,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 687,
+  "Solana News": 688,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3189,13 +3191,13 @@
    "exact": true
   },
   "Bitcoin BIPs": {
-   "title": "Merge pull request #2430 from BitcoinHODLiday/bip360-p2mr-py-hardening",
-   "url": "https://github.com/bitcoin/bips/commit/3410119719cea7e2f5703393719aa7e907b9da4c",
+   "title": "Merge pull request #2400 from DanGould/dangould/bip77-errata",
+   "url": "https://github.com/bitcoin/bips/commit/c050b5afcd11571f65e0d3b7cf6a6e5b735c6d79",
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Post-Quantum Payjoin Message Encryption",
-   "url": "https://delvingbitcoin.org/t/post-quantum-payjoin-message-encryption/4090#post_1",
+   "title": "Evaluating SHRINCS on DIY Hardware Wallets (Part 1): Signing Performance, Optimizations, and Stateful Counter Constraints",
+   "url": "https://delvingbitcoin.org/t/evaluating-shrincs-on-diy-hardware-wallets-part-1-signing-performance-optimizations-and-stateful-counter-constraints/4092#post_1",
    "exact": true
   },
   "a16z crypto": {
@@ -3221,14 +3223,14 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 687,
-  "sent": 40,
+  "runs": 688,
+  "sent": 42,
   "by_source": {
-   "Delving Bitcoin": 27,
+   "Delving Bitcoin": 28,
    "Google DeepMind": 1,
    "a16z crypto": 1,
    "Databricks": 3,
-   "Bitcoin BIPs": 7,
+   "Bitcoin BIPs": 8,
    "Firedancer (releases)": 1
   }
  }
