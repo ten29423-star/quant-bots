@@ -2571,7 +2571,8 @@
    "https://databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
    "https://databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit",
    "https://databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia",
-   "https://databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data"
+   "https://databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
+   "https://databricks.com/blog/deconstructing-lakebase"
   ],
   "BAIR (Berkeley)": [
    "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
@@ -3071,10 +3072,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 673,
+  "Thinking Machines": 674,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 673,
+  "Solana News": 674,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3148,8 +3149,8 @@
    "exact": true
   },
   "Databricks": {
-   "title": "How a global trading firm runs real-time dashboards on 100x more data",
-   "url": "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
+   "title": "Deconstructing Lakebase",
+   "url": "https://www.databricks.com/blog/deconstructing-lakebase",
    "exact": true
   },
   "BAIR (Berkeley)": {
@@ -3210,13 +3211,13 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 673,
-  "sent": 29,
+  "runs": 674,
+  "sent": 30,
   "by_source": {
    "Delving Bitcoin": 26,
    "Google DeepMind": 1,
    "a16z crypto": 1,
-   "Databricks": 1
+   "Databricks": 2
   }
  }
 }
