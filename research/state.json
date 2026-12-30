@@ -2934,7 +2934,8 @@
    "https://delvingbitcoin.org/t/reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research/3454",
    "https://delvingbitcoin.org/t/should-p2mr-support-odd-valued-leaf-versions/4107",
    "https://delvingbitcoin.org/t/waystone-updates/4108",
-   "https://delvingbitcoin.org/t/predicated-shrincs/4111"
+   "https://delvingbitcoin.org/t/predicated-shrincs/4111",
+   "https://delvingbitcoin.org/t/introducing-shrincs-zk-post-quantum-bitcoin-upgrade-bip-draft-reference-implementation/4113"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3089,10 +3090,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 734,
+  "Thinking Machines": 735,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 734,
+  "Solana News": 735,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3201,8 +3202,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Predicated SHRINCS",
-   "url": "https://delvingbitcoin.org/t/predicated-shrincs/4111#post_1",
+   "title": "Introducing SHRINCS-ZK: Post-Quantum Bitcoin Upgrade (BIP Draft & Reference Implementation)",
+   "url": "https://delvingbitcoin.org/t/introducing-shrincs-zk-post-quantum-bitcoin-upgrade-bip-draft-reference-implementation/4113#post_1",
    "exact": true
   },
   "a16z crypto": {
@@ -3228,10 +3229,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 734,
-  "sent": 47,
+  "runs": 735,
+  "sent": 48,
   "by_source": {
-   "Delving Bitcoin": 33,
+   "Delving Bitcoin": 34,
    "Google DeepMind": 1,
    "a16z crypto": 1,
    "Databricks": 3,
