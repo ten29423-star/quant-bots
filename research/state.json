@@ -2930,7 +2930,9 @@
    "https://delvingbitcoin.org/t/evidence-graded-settlement-handling-quantum-vulnerable-coins-without-a-freeze-spec-prototype-second-implementation/3615",
    "https://delvingbitcoin.org/t/post-quantum-payjoin-message-encryption/4090",
    "https://delvingbitcoin.org/t/evaluating-shrincs-on-diy-hardware-wallets-part-1-signing-performance-optimizations-and-stateful-counter-constraints/4092",
-   "https://delvingbitcoin.org/t/a-census-for-home-mining/4106"
+   "https://delvingbitcoin.org/t/a-census-for-home-mining/4106",
+   "https://delvingbitcoin.org/t/reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research/3454",
+   "https://delvingbitcoin.org/t/should-p2mr-support-odd-valued-leaf-versions/4107"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3085,10 +3087,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 731,
+  "Thinking Machines": 732,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 731,
+  "Solana News": 732,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3197,8 +3199,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "A census for home mining",
-   "url": "https://delvingbitcoin.org/t/a-census-for-home-mining/4106#post_1",
+   "title": "Should P2MR support odd-valued leaf versions?",
+   "url": "https://delvingbitcoin.org/t/should-p2mr-support-odd-valued-leaf-versions/4107#post_1",
    "exact": true
   },
   "a16z crypto": {
@@ -3224,10 +3226,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 731,
-  "sent": 43,
+  "runs": 732,
+  "sent": 45,
   "by_source": {
-   "Delving Bitcoin": 29,
+   "Delving Bitcoin": 31,
    "Google DeepMind": 1,
    "a16z crypto": 1,
    "Databricks": 3,

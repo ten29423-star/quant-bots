@@ -2,6 +2,28 @@
  {
   "summary": "",
   "source": "Delving Bitcoin",
+  "snippet": "TLDR P2MR uses the same leaf mask as P2TR, reducing the maximum number of leaf versions by ~50%, despite P2MR having no need for a parity bit. Given recent discussions around using leaf versions to implement tripwires, it seems prudent to maximize the number of available upgrade paths. Should P2MR remove the leaf mask …",
+  "text": "TLDR P2MR uses the same leaf mask as P2TR, reducing the maximum number of leaf versions by ~50%, despite P2MR having no need for a parity bit. Given recent discussions around using leaf versions to implement tripwires, it seems prudent to maximize the number of available upgrade paths. Should P2MR remove the leaf mask and support odd-valued leaf versions? BIP justification Why set the last bit of c[0] to one? Consider a faulty implementation that deserializes the leaf version as c[0] rather than c[0] & 0xfe for both P2TR and P2MR. If they test against P2MR outputs and require that last bit is 1, this deserialization bug will cause an immediate error. I have a hard time supporting this rationale for cutting the available leaf versions by 50%. Consensus implementation is always difficult, but protocol decisions should really be centered around what is best for the protocol. Ultimately, it is the responsibility of the developer to implement the BIP correctly. Are there any other arguments for using the same leaf mask across P2TR and P2MR?",
+  "id": "051296c541c70c5a",
+  "kw": [],
+  "title": "Should P2MR support odd-valued leaf versions?",
+  "url": "https://delvingbitcoin.org/t/should-p2mr-support-odd-valued-leaf-versions/4107#post_1",
+  "time": 1798662658056
+ },
+ {
+  "summary": "",
+  "source": "Delving Bitcoin",
+  "snippet": "@MikKud, I read the ITSR study and the reprogramming note in your 23 December release. I compared them against the coverage pages I had pushed on the 19th, and corrected those pages on the 25th. They now cite the study and say where we overlap. Notably, your Section 3.4 and my statement 9 are the same fact in two games…",
+  "text": "@MikKud, I read the ITSR study and the reprogramming note in your 23 December release. I compared them against the coverage pages I had pushed on the 19th, and corrected those pages on the 25th. They now cite the study and say where we overlap. Notably, your Section 3.4 and my statement 9 are the same fact in two games, and your Theorem 2 is sharper than my statement 10 in the randomizer term. You ask whether the loss in |\\mathcal K| is inherent or an artifact of reprogramming. I claim it is an artifact, at every parameter set I have computed. For the game of your Definition 4 with quantum access, the proofs page has a draft proof of P\\le(2q+1)^2\\,\\bigl(1+2q/\\sqrt{|\\mathcal K|}\\bigr)^{2k}\\,\\frac{\\mathbb E[R^k]}{t^k}, its equation (6), with R binomial with r trials and parameter 2^{-h}, where the randomizer space enters as a factor and not as an added term. A recurrence over first matches, on the page beside it, then gives P\\le c\\,(2q+1)^2\\,\\Gamma_k(r)\\quad\\text{for every }q, with c\\le1.012 at h=45, k=10, t=2^{13}, r=2^{40}, and c\\le1.85, 1.09 and 1.00012 at SLH-DSA-128s, 128f and the four larger sets, with r=2^{64} and a randomizer of the hash length. The difference is largest at the standard’s small sets. At SLH-DSA-128s, Theorem 3 gives 2^{-41} at 2^{20} queries and is below 1 only up to 2^{61.9} queries, as you note. This gives 2^{-90.9} there and stays below 1 up to 2^{65.4}. If the two steps hold, the conjectured order (q+1)^2\\Gamma is reached within a factor of 8 at every set of the standard. It is a draft and is not machine-checked. I would like your insight on equation (6), in sections 5 and 6 of the first page, and the recurrence, equations (10) to (13) of the second. What it does not give yet is a constant independent of the forest, or a matching lower bound.",
+  "id": "5ebb81981d9a8ceb",
+  "kw": [],
+  "title": "Reducing the stateless SHRINCS signature size: constructions, trade-offs, and open research",
+  "url": "https://delvingbitcoin.org/t/reducing-the-stateless-shrincs-signature-size-constructions-trade-offs-and-open-research/3454#post_19",
+  "time": 1798662656380
+ },
+ {
+  "summary": "",
+  "source": "Delving Bitcoin",
   "snippet": "workin on a small protocol for collecting home mining metrics the goal for this is to give some insight into home bitcoin mining adoption, both in total hashrate and software/protocol adoption clients (which can be either individual pool installs, or a single tool scraping up to 3 pools) scrape the pool name, version, …",
   "text": "workin on a small protocol for collecting home mining metrics the goal for this is to give some insight into home bitcoin mining adoption, both in total hashrate and software/protocol adoption clients (which can be either individual pool installs, or a single tool scraping up to 3 pools) scrape the pool name, version, total hashrate, number of miners, and optionally found blocks and some other info they then submit their census(es) over Nostr with a static keypair (one per client), from once every 24 hours up to once an hour, with some PoW frontends listen for census submissions and aggregate them for display thats about it for them, they might need to be defined more strictly im lookin for input on its clarity, is it strict enough? and does it provide enough info to be useful to the ecosystem? draft: 0xf0xx0/home-mining-census - F0xf0rge: Build the world you wish to live in",
   "id": "e2d843eadaa8a083",
