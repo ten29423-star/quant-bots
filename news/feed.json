@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+  "snippet": "",
+  "text": "",
+  "id": "e691cb72a6016946",
+  "kw": [],
+  "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+  "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+  "time": 1798607134721
+ },
+ {
+  "summary": "",
   "source": "Gizmodo",
   "snippet": "Another day, another ruling that one of Donald Trump’s actions probably violates the core foundational principles of the country. A federal judge ruled on Tuesday that a feature on Trump’s social media site Truth Social that lets paying customers read his posts first is likely unconstitutional, according to Reuters. Th…",
   "text": "Another day, another ruling that one of Donald Trump’s actions probably violates the core foundational principles of the country. A federal judge ruled on Tuesday that a feature on Trump’s social media site Truth Social that lets paying customers read his posts first is likely unconstitutional, according to Reuters. That feature, which is euphemistically called Truth API, allows customers who pay up to $100,000 a month to see Trump’s Truth Social posts before the general public. There are only two plausible reasons to sign up for this feature. One is to profit off of proclamations that could move the market, which happens pretty much every time the president weighs in on something. The other is to funnel money to a company partly owned by the president: Truth Social is part of Trump Media & Technology Group (TMTG), which Trump is the biggest shareholder in. Trump held a 41%+ stake before this month’s merger with a fusion firm, TAE Technologies (more on this later). Either way, the feature is plainly and obviously unethical. The Intercept and the Freedom of the Press Foundation sued Trump and White House officials over the feature in August 2026. A federal district court judge in Manhattan found that it’s likely the feature violates the First and Fifth Amendments to the U.S. Constitution (freedom of speech and equal protection, respectively.) “Because Truth API effectuates unequal access to governmental ​information and furthers no legitimate government interest, the court concludes that plaintiffs are likely to succeed on the merits of their claim that Truth API violates their right of equal access to public information,” U.S. District Judge Paul Oetken wrote. Oetken wrote that plaintiffs “demonstrated a likelihood of success on the merits of each of their constitutional claims,” adding that Truth API is “without any cognizable government interest” and “imposes unconstitutional conditions on plaintiffs’ right to be free from compelled subsidization of speech,” according to Variety. Oetken did not issue a plaintiff-requested injunction on Tuesday, which would restrict Trump’s posting on Truth Social while the case plays out, because “the precise scope of the injunction requires additional briefing.” However, he indicated he’s likely to issue one soon. Trump invested very little of his own money into TMTG, but as previously mentioned, has a massive stake in the company. Investors have lost billions even as his shares remain worth hundreds of millions. TMTG s…",
@@ -647,16 +658,5 @@
   "title": "News of the Pope’s Chow Chow Puppy Prompts Papal Pup-Date",
   "url": "https://gizmodo.com/news-of-the-popes-chow-chow-puppy-prompts-papal-pup-date-2000857980",
   "time": 1798575645196
- },
- {
-  "summary": "",
-  "source": "Gizmodo",
-  "snippet": "Ultrahuman only recently regained the ability to sell its smart rings in the U.S. in May, following a patent dispute with Oura, and now the company is facing another issue: inaccurate readings from its blood oxygen (SpO2) tracking feature. As spotted by Android Authority, after a user posted on Reddit that the feature …",
-  "text": "Ultrahuman only recently regained the ability to sell its smart rings in the U.S. in May, following a patent dispute with Oura, and now the company is facing another issue: inaccurate readings from its blood oxygen (SpO2) tracking feature. As spotted by Android Authority, after a user posted on Reddit that the feature had disappeared on their smart ring, Ultrahuman responded that tracking is “currently disabled” while it works on an improved version. “We’d like to clarify that SpO2 tracking is currently disabled in the ring’s firmware as it doesn’t yet meet the accuracy standards we strive for when offering health metrics,” an Ultrahuman spokesperson wrote on Reddit. “As a result, the SpO2 card is currently unavailable in the app. Please rest assured that your ring is functioning as expected, and there’s no action required from your end or any settings that need to be changed. We’re working on an improved version and plan to bring this feature back through a future firmware update.” © Ultrahuman How widely available SpO2 tracking was on Ultrahuman’s smart rings is somewhat unclear. The Ultrahuman Ring Air launched in 2023 with the feature in beta based on reviews of the Ring Air from the time, but the Ring Pro arrived in 2026 without blood oxygen tracking, and it seemingly wasn’t enabled as recently as October 2026. Ultrahuman itself also seems to be a bit inconsistent in its messaging—despite SpO2 tracking now being back in development, there’s at least one page on the company’s website that still advertises its rings’ support for the feature. Gizmodo has asked Ultrahuman to confirm that it disabled blood oxygen tracking due to accuracy issues and share when the feature might be available again. We’ll update this article if we hear back. Considering people rely on the accuracy of their wearable’s health metrics, pulling the feature is the right call. Still, it’s a meaningful setback for a company that only recently became able to compete with Oura’s smart rings on equal footing in the U.S. Oura first sued Ultrahuman for infringing on its smart ring patents in March 2024 and was awarded a ban from the U.S. International Trade Commission (ITC) preventing Ultrahuman from selling its rings in the U.S. in October 2025. Ultrahuman successfully petitioned U.S. Customs and Border Protection to be allowed to restart sales in May 2026, and the company recently got the U.S. Patent and Trademark Office to reject Oura’s patent claims in early December. Ultrahuman is n…",
-  "id": "7e9800357558d1bb",
-  "kw": [],
-  "title": "An Oura Smart Ring Rival Just Killed Its Blood Oxygen Tracking",
-  "url": "https://gizmodo.com/superhuman-smart-ring-blood-oxygen-feature-2000858364",
-  "time": 1798575362460
  }
 ]
