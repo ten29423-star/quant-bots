@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "The Verge",
+  "snippet": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which sci…",
+  "text": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on […] The seal of the Environmental Protection Agency (EPA) outside the agencys headquarters in Washington, DC, US, on Tuesday, Feb. 18, 2025. | Photo: Getty Images After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on to track down the EPA's history of research and policies going back to the 1990s. As the Trump administration has worked to roll back environmental protections, it has also attempted to take down information from federal websites about climate change and public health disparities stemming from ind … Read the full story at The Verge.",
+  "id": "656f308c422d6bd0",
+  "kw": [],
+  "title": "The EPA won’t pull the plug on its online archive just yet",
+  "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+  "time": 1798671668376
+ },
+ {
+  "summary": "",
   "source": "Gizmodo",
   "snippet": "In early 2026, Elon Musk had plenty of insults to hurl at Anthropic—he said the company is “evil,“ “woke,“ and claimed it “hates Western civilization.” Yet his own company has heavily relied on Anthropic’s Claude in order to improve its own chatbot’s capabilities, according to a Wednesday report from the New York Times…",
   "text": "In early 2026, Elon Musk had plenty of insults to hurl at Anthropic—he said the company is “evil,“ “woke,“ and claimed it “hates Western civilization.” Yet his own company has heavily relied on Anthropic’s Claude in order to improve its own chatbot’s capabilities, according to a Wednesday report from the New York Times. Citing several anonymous current and former employees, the report claims that engineers at SpaceX covertly trained Grok using outputs from Claude using a controversial technique known as distillation. Despite its widespread use throughout the global AI industry, distillation has become a political flashpoint in the U.S.; AI labs like Anthropic and OpenAI have accused Chinese tech startups of engaging in large-scale, covert distillation efforts. The Trump administration chimed in with an April memo, vowing to crack down on what it described as “coordinated campaigns [that] systematically extract capabilities from American AI models, exploiting American expertise and innovation.” The Times’ report describes SpaceX’s apparent distillation campaigns as one episode within “a long-running cat-and-mouse game between SpaceX and Anthropic,” during which employees at Musk’s company were repeatedly blocked from using Claude, and repeatedly figured out workarounds to regain access. After a SpaceX executive told employees in January that the company’s access to Anthropic’s AI had been cut off, some started using personal Claude accounts instead. When those too were deactivated, the employees reportedly started using third-party services like Blackbox AI to continue using Claude without triggering Anthropic’s alarms. The SpaceX engineers later set out to collect one million outputs from Claude as it completed coding tasks, which would then be fed to Grok in order to improve its own coding abilities, according to the Times. Such an effort would reportedly require around half a trillion tokens and cost millions of dollars, but the employees ended up capping the project after collecting 100,000 samples of Claude-authored code. Anthropic’s terms of service prohibit “customers from using our services to train or develop AI models without our written permission.” The company uses a variety of tactics to flag covert distillation campaigns, like classifiers tucked into Claude’s API. As Anthropic lamented in an October report, “distillers are persistent and inventive.” One burgeoning tactic distillers have been using, Anthropic wrote, is to prompt Claude to descr…",
@@ -647,16 +658,5 @@
   "title": "NYE celebrants face $50 fines for vaping in NYC — and other bizarre bans across the US",
   "url": "https://nypost.com/2026/12/30/lifestyle/nycs-50-vape-fine-plus-other-weird-nye-bans-across-us/",
   "time": 1798657538566
- },
- {
-  "summary": "",
-  "source": "BBC News",
-  "snippet": "A Ukrainian's double life as a stage director and air defence volunteer A Ukrainian's double life as a stage director and air defence volunteerClose Less than a month after Kyiv's Opera House was almost hit by a Russian ballistic missile, the venue has seen the opening performances of Shchedryk, billed as an authentica…",
-  "text": "A Ukrainian's double life as a stage director and air defence volunteer A Ukrainian's double life as a stage director and air defence volunteerClose Less than a month after Kyiv's Opera House was almost hit by a Russian ballistic missile, the venue has seen the opening performances of Shchedryk, billed as an authentically Ukrainian Christmas ballet. The show went ahead despite damage to the building and the death of 80-year-old veteran double bass player Oleksandr Melnyk. Shchedryk tells the story of Mykola Leontovych, a Ukrainian composer killed by the Soviet secret police, the Cheka, in 1921. The ballet's stage director, Oleh Tokar - a veteran of Kyiv's theatre scene - performs a quite separate, vital role as a volunteer in one of Kyiv's air defence units. He often divides his days - and nights - between working backstage and hunting down Russian drones bound for the capital. The BBC's diplomatic correspondent, Paul Adams, spent time with Oleh as his company prepared to launch their show. Subsection Europe Published 5 hours ago Share close panel Share page Copy link About sharing Related topics Europe Follow Europe Ukraine Follow Ukraine Theatre Follow Theatre Opera Follow Opera Ballet Follow Ballet War in Ukraine Follow War in Ukraine Kyiv Follow Kyiv Read description",
-  "id": "bdf16422c84e0386",
-  "kw": [],
-  "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-  "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
-  "time": 1798657269818
  }
 ]
