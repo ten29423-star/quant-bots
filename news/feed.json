@@ -1,6 +1,28 @@
 [
  {
   "summary": "",
+  "source": "Cointelegraph.com News",
+  "snippet": "Written by Zoltan Vardai, staff writerEdited by Yohan Yun, staff editor Written by Zoltan Vardai, staff writer Edited by Yohan Yun, staff editor Zcash co-founder aims to make privacy proofs quantum-resistant within weeks Latest NewsPublishedDec 30, 2026 The proposed Hinoki upgrade would replace the cryptographic proofs…",
+  "text": "Written by Zoltan Vardai, staff writerEdited by Yohan Yun, staff editor Written by Zoltan Vardai, staff writer Edited by Yohan Yun, staff editor Zcash co-founder aims to make privacy proofs quantum-resistant within weeks Latest NewsPublishedDec 30, 2026 The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash’s Ironwood shielded pool with quantum-resistant alternatives. Zcash co-founder Sean Bowe aims to replace the cryptographic proofs that secure private transactions with quantum-resistant alternatives within weeks. “We are making all of Zcash’s zk-SNARKs post-quantum within the next few weeks,” Bowe said Tuesday on X. Zk-SNARKs are a type of zero-knowledge proof that allows Zcash to verify private transactions without revealing the sender, recipient or transaction amount. The proposal, dubbed Hinoki, would replace the elliptic-curve cryptography used in these proofs with hash-based cryptography designed to withstand attacks from future quantum computers. Bowe’s announcement comes nearly two weeks after Zcash introduced a new type of transparent address secured by quantum-resistant signatures as part of its NU8 upgrade on Dec. 17. Unlike shielded addresses, transparent addresses make transaction details publicly visible on the blockchain. About 28.8% of the Zcash (ZEC) supply, or 4.93 million tokens worth $4.7 billion, is currently in shielded pools, according to blockchain explorer AtlasZEC. More than 90% of that shielded supply, or 4.46 million ZEC worth $4.2 billion, is in Ironwood, Zcash’s newest shielded pool. Related: Zcash updates Zebra, clears key hurdle for quantum-resistant payments Start your day with crypto news and analysis for a professional audience. Subscribe Cointelegraph is committed to independent, transparent journalism. This news article is produced in accordance with Cointelegraph’s Editorial Policy and aims to provide accurate and timely information. Readers are encouraged to verify information independently. Privacy Quantum Computing Cryptography Upgrade Zcash Post-Quantum Cryptography Technology Security More on the subject Here’s what happened in crypto today 32 minutes ago Yohan Yun Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto 2 hours ago Helen Partz Bittensor stops producing blocks amid suspected crypto exploit 3 hours ago Zoltan Vardai Here’s what happened in crypto today 32 minutes ago Yohan Yun Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto 2 hours ago Helen Par…",
+  "id": "25787965bcdf25ad",
+  "kw": [],
+  "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+  "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "time": 1798638933957
+ },
+ {
+  "summary": "",
+  "source": "BBC News",
+  "snippet": "A Ukrainian's double life as a stage director and air defence volunteer A Ukrainian's double life as a stage director and air defence volunteerClose Less than a month after Kyiv's Opera House was almost hit by a Russian ballistic missile, the venue has seen the opening performances of Shchedryk, billed as an authentica…",
+  "text": "A Ukrainian's double life as a stage director and air defence volunteer A Ukrainian's double life as a stage director and air defence volunteerClose Less than a month after Kyiv's Opera House was almost hit by a Russian ballistic missile, the venue has seen the opening performances of Shchedryk, billed as an authentically Ukrainian Christmas ballet. The show went ahead despite damage to the building and the death of 80-year-old veteran double bass player Oleksandr Melnyk. Shchedryk tells the story of Mykola Leontovych, a Ukrainian composer killed by the Soviet secret police, the Cheka, in 1921. The ballet's stage director, Oleh Tokar - a veteran of Kyiv's theatre scene - performs a quite separate, vital role as a volunteer in one of Kyiv's air defence units. He often divides his days - and nights - between working backstage and hunting down Russian drones bound for the capital. The BBC's diplomatic correspondent, Paul Adams, spent time with Oleh as his company prepared to launch their show. Subsection Europe Published 52 minutes ago Share close panel Share page Copy link About sharing Related topics Europe Follow Europe Ukraine Follow Ukraine Theatre Follow Theatre Opera Follow Opera Ballet Follow Ballet War in Ukraine Follow War in Ukraine Kyiv Follow Kyiv Read description",
+  "id": "bdf16422c84e0386",
+  "kw": [],
+  "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+  "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
+  "time": 1798638932268
+ },
+ {
+  "summary": "",
   "source": "BBC News",
   "snippet": "Image source, Reuters ByFlorence Freeman Published 2 hours ago German police are investigating whether a resident caused an explosion that led to the collapse of a building in the western city of Leverkusen, killing eight people including a seven-year-old girl. A 56-year-old man is suspected of causing the blast and wa…",
   "text": "Image source, Reuters ByFlorence Freeman Published 2 hours ago German police are investigating whether a resident caused an explosion that led to the collapse of a building in the western city of Leverkusen, killing eight people including a seven-year-old girl. A 56-year-old man is suspected of causing the blast and was among four people rescued alive from the rubble. He remains in hospital with serious injuries. Police said the exact cause of the explosion and a possible motive remained unclear, but investigators were examining footage. \"In addition, investigators are currently reviewing video footage that reportedly shows the glow of a fire inside the building shortly before the collapse,\" a police statement said. The building collapsed at around 03:30 local time (02:30 GMT) on Monday, with emergency services recovering the bodies of a 46-year-old woman and a 44-year-old man who lived there later that day. Rescue teams continued searching the rubble throughout Tuesday and into Wednesday morning, recovering more bodies including three men aged 29, 54 and 67, a 56-year-old woman and a seven-year-old girl, according to German news agency dpa. The body of the last person reported missing was recovered on Wednesday morning, bringing the confirmed death toll to eight. As part of their investigation, police say they have also searched the suspect's car and are examining electronic devices recovered from the rubble, including mobile phones and a tablet believed to belong to him. Meanwhile operations are continuing at the site. \"We still have voids, so the work will continue,\" a fire department spokesperson said. Leverkusen's mayor, Stefan Hebbel, has ordered flags on official buildings to be flown at half-mast following the deaths. Related topics Germany",
@@ -636,27 +658,5 @@
   "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
   "url": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
   "time": 1798625785988
- },
- {
-  "summary": "",
-  "source": "NPR Topics: News",
-  "snippet": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that. Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that. …",
-  "text": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that. Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that. (Image credit: Allison Joyce/Getty Images)",
-  "id": "f5244d2fbc3c5482",
-  "kw": [],
-  "title": "How the social safety net has shrunk under Trump",
-  "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
-  "time": 1798625782580
- },
- {
-  "summary": "",
-  "source": "NPR Topics: News",
-  "snippet": "2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections. 2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections. (Image credit: Kevin D…",
-  "text": "2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections. 2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections. (Image credit: Kevin Dietsch)",
-  "id": "7201ea43fe9ab775",
-  "kw": [],
-  "title": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
-  "url": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
-  "time": 1798625781344
  }
 ]
