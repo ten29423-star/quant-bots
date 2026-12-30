@@ -20,11 +20,11 @@
   "ok": true
  },
  "https://feeds.bbci.co.uk/news/rss.xml": {
-  "count": 319,
+  "count": 320,
   "ok": true
  },
  "https://feeds.npr.org/1001/rss.xml": {
-  "count": 51,
+  "count": 52,
   "ok": true
  },
  "https://www.coindesk.com/arc/outboundfeeds/rss/": {
@@ -44,7 +44,7 @@
   "ok": true
  },
  "https://news.mongabay.com/feed/": {
-  "count": 32,
+  "count": 36,
   "ok": true
  },
  "https://nypost.com/lifestyle/feed/": {
