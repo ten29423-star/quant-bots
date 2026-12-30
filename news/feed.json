@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "TechCrunch",
+  "snippet": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+  "text": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+  "id": "9a63eab69f0c020a",
+  "kw": [],
+  "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+  "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+  "time": 1798642889751
+ },
+ {
+  "summary": "",
   "source": "BBC News",
   "snippet": "Onwards and Sideways - BBC iPlayer Close menu Home Onwards and Sideways Onwards and Sideways Onwards and Sideways Contains some strong language and some upsetting scenes. Information and support for some of the issues covered in our programmes can be found at bbc.co.uk/actionline An unexpected story of companionship, j…",
   "text": "Onwards and Sideways - BBC iPlayer Close menu Home Onwards and Sideways Onwards and Sideways Onwards and Sideways Contains some strong language and some upsetting scenes. Information and support for some of the issues covered in our programmes can be found at bbc.co.uk/actionline An unexpected story of companionship, joy and triumph unfolds when two strangers find out they have Parkinson’s disease on the same day. More Duration1h 50m First shown29 Dec 2026 Available for 11 months Watchlist Audio DescribedSign Language More Like This Episodes Call the Midwife: Sisters in Arms Poplar, 1939. No gas and air, no welfare state. Just courage, compassion and sisterhood The Secret Diary of Adrian Mole Aged 13 3/4 Growing up, 80s style. Adrian frets about first love, spots and the state of the nation A Tale of Two Cities Risk everything for freedom, redemption and love. A thrilling take on Dickens’ epic tale Strike He's wounded physically and emotionally, but Strike can crack the most complex of cases. The Other Bennet Sister Can bookish Mary ever shine as brightly as her sisters? Shetland Even the most beautiful places have a dark side. Detective Jimmy Perez returns home Honey Love is dangerous. Lies are deadly. Stylish thriller from the makers of Killing Eve Beyond Paradise New adventures for DI Humphrey Goodman. Back from Saint Marie to a new life in Devon Death in Paradise Don't be fooled by the beautiful island of Saint-Marie - even paradise can be murder. Return to Paradise Coming home can be tough, but sometimes it's murder. An Aussie twist on Death in Paradise Miss Potter Dreams, love and imagination in the magical biopic of beloved author Beatrix Potter 1h 27m The Sound of Music The hills are alive! My Favourite Things, Eidelweiss... the legendary movie musical 2h 45m",
@@ -647,16 +658,5 @@
   "title": "Here are the climate highs and lows of 2026",
   "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
   "time": 1798626333416
- },
- {
-  "summary": "",
-  "source": "MIT Technology Review",
-  "snippet": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to…",
-  "text": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no… One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no longer carry out so that algorithms could translate them into words on a computer display. By the afternoon, after some early bugs in the system had been addressed, Harrell’s words were appearing immediately as he tried to say them. “It was a big emotional moment for him and for us,” Card says. A postdoctoral scholar, Card is part of a team of 15 at the University of California, Davis, who work with BrainGate, an academic consortium that has been implanting these interfaces in human volunteers for more than two decades. For most of that time, the devices have decoded people’s attempted arm and hand movements; only recently did they move on to speech. Here’s what the job takes. A tolerance for a weekly loop Card meets with patients like Harrell for weekly sessions, gathering data to expand and improve the system. He writes and tests code beforehand, but the training sessions can improve accuracy and trial new functions like cursor control, which Harrell now uses to operate his computer. Sometimes the additions work as is, Card says, and sometimes the team has to iterate—often using Harrell’s feedback. Patience for lingering questions Not every session is about decoding speech. Participants like Harrell also work through cognitive tasks and games while researchers record neural data to take back to the lab. Card tells participants that this may not benefit them directly, but it will help us understand the brain—shedding light on things like how an ensemble of neurons gives rise to speech—and aid future people with ALS. Training algorithms on results from implants in multiple people will help scale the technology to make it easier to apply more broadly. An interest in putting yourself out of a job While there’s a future for neural implant trainers, Card admits i…",
-  "id": "bcb9c2b527db0e93",
-  "kw": [],
-  "title": "Job titles of the future: Neural implant trainer",
-  "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-  "time": 1798626332590
  }
 ]
