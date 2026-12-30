@@ -20,7 +20,7 @@
   "ok": true
  },
  "https://feeds.bbci.co.uk/news/rss.xml": {
-  "count": 374,
+  "count": 375,
   "ok": true
  },
  "https://feeds.npr.org/1001/rss.xml": {
@@ -28,7 +28,7 @@
   "ok": true
  },
  "https://www.coindesk.com/arc/outboundfeeds/rss/": {
-  "count": 25,
+  "count": 26,
   "ok": true
  },
  "https://cointelegraph.com/rss": {
