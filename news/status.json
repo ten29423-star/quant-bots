@@ -20,7 +20,7 @@
   "ok": true
  },
  "https://feeds.bbci.co.uk/news/rss.xml": {
-  "count": 396,
+  "count": 397,
   "ok": true
  },
  "https://feeds.npr.org/1001/rss.xml": {
@@ -32,7 +32,7 @@
   "ok": true
  },
  "https://cointelegraph.com/rss": {
-  "count": 54,
+  "count": 55,
   "ok": true
  },
  "https://www.sciencedaily.com/rss/plants_animals.xml": {
@@ -48,7 +48,7 @@
   "ok": true
  },
  "https://nypost.com/lifestyle/feed/": {
-  "count": 58,
+  "count": 59,
   "ok": true
  },
  "https://nypost.com/wildlife/feed/": {
