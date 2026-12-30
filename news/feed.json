@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "Gizmodo",
+  "snippet": "For at least some people, going on a GLP-1 medication may pose some risk for their muscles, research out this week suggests. Scientists at the Mayo Clinic studied the medical records of people taking a GLP-1. They found that a small number of GLP-1 users were newly diagnosed with muscle disease after starting the medic…",
+  "text": "For at least some people, going on a GLP-1 medication may pose some risk for their muscles, research out this week suggests. Scientists at the Mayo Clinic studied the medical records of people taking a GLP-1. They found that a small number of GLP-1 users were newly diagnosed with muscle disease after starting the medication. The researchers note that any possible added risk from GLP-1 use appears to be very small and may only affect people who are also taking the antidepressant sertraline, better known by its brand name Zoloft. “Although rare, this potential adverse effect merits attention as GLP-1 RA use continues to expand,” the researchers wrote in their paper, published Monday in the journal JAMA Neurology. A double whammy When people shed pounds, they tend to lose both body fat and lean mass, some of which might include muscle. Some people have worried that GLP-1 drugs used for losing weight can often cause enough muscle mass loss to be harmful. Studies so far, though, have failed to find evidence that GLP-1s are routinely sapping away people’s muscles. That said, there are some populations generally at greater risk for muscle mass loss when losing weight, such as older adults. And some case studies have suggested that GLP-1 use can rarely cause serious muscle-related complications like rhabdomyolysis (this happens when muscle tissue rapidly breaks down and releases harmful byproducts into the bloodstream). For this latest study, the researchers analyzed the records of around 200,000 Mayo Clinic patients prescribed a GLP-1. They were looking specifically for newly diagnosed cases of myopathy, a broad group of conditions where muscle fibers stop functioning properly. Overall, they identified 14 new cases of myopathy among GLP-1 users diagnosed between April 2005 and July 2026, or a rate of 6.7 cases per 100,000 people. Five of these cases were diagnosed as myopathy linked to the use of statins, which is a known rare side effect of the drug class. Another eight cases were diagnosed as fatty acid β-oxidation (FAO) disorders, six of which were linked to the use of sertraline; this condition is formally called sertraline-associated multiple acyl-CoA dehydrogenase deficiency (MADD)–like disorder. The researchers then compared the rates of diagnoses within their study sample to people not taking a GLP-1. Of the various conditions, only sertraline-MADD seemed to happen at a substantially higher rate among GLP-1 users than non-users, they found; this condition…",
+  "id": "64a244c890340ba1",
+  "kw": [],
+  "title": "Scientists Found a Rare Muscle Disease in Some GLP-1 Users. Zoloft May Be Part of the Reason",
+  "url": "https://gizmodo.com/scientists-found-a-rare-muscle-disease-in-some-glp-1-users-zoloft-may-be-part-of-the-reason-2000858863",
+  "time": 1798665643088
+ },
+ {
+  "summary": "",
   "source": "Ars Technica",
   "snippet": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\" We are staunch This is Spinal Tap fans here at Ars Technica, so naturally we are familiar with the band's infamous \"drummer curse.\" One of Spinal Tap's drummers perished in a \"bizarre gardening accident\"; another choked on vomit, and not…",
   "text": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\" We are staunch This is Spinal Tap fans here at Ars Technica, so naturally we are familiar with the band's infamous \"drummer curse.\" One of Spinal Tap's drummers perished in a \"bizarre gardening accident\"; another choked on vomit, and not necessarily his own; a third burst into flames mid-concert during a jazz and blues festival, leaving just \"a green globule\" behind; and a fourth blew up onstage in the film's final concert scene. But does the Grim Reaper really single out heavy metal drummers more than other band members? Inquiring minds need to know—like the inquiring minds of Keith Pennington (Metropolitan State University) and Leo Schmallenbach (University of Mannheim), authors of a new study published in the Christmas issue of the British Medical Journal. Christmas is traditionally a time for the journal to indulge in the holiday spirit by running several tongue-in-cheek satirical scientific \"papers.\" This year's crop covers such topics as statistical issues with Santa's classification of children into \"naughty\" and \"nice\"; possible concussions suffered by Home Alone's \"wet bandits,\" Harry and Marv; the efficacy of video game health potions; and why the Roman use of electrical eels to cure headaches would be unlikely to receive regulatory approval today. (Though given our secretary of Health and Human Services in 2026, my money would be on the eels getting fast-tracked the process.) Read full article Comments",
@@ -647,16 +658,5 @@
   "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
   "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "time": 1798646736397
- },
- {
-  "summary": "",
-  "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-  "snippet": "",
-  "text": "",
-  "id": "8c922d84d8a4b415",
-  "kw": [],
-  "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
-  "url": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
-  "time": 1798646735345
  }
 ]
