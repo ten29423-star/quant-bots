@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "Gizmodo",
+  "snippet": "Any serious LEGO fan knows that a LEGO set involves a good amount of math. So it’s unsurprising that the classic toy would attract the attention of mathematicians hoping for a serious challenge. One major LEGO math question has been to determine how many ways a given number of bricks can be assembled. And in a breakthr…",
+  "text": "Any serious LEGO fan knows that a LEGO set involves a good amount of math. So it’s unsurprising that the classic toy would attract the attention of mathematicians hoping for a serious challenge. One major LEGO math question has been to determine how many ways a given number of bricks can be assembled. And in a breakthrough, mathematician Søren Eilers has calculated the answer for eleven 2-by-4 bricks: 8.36 quintillion, or 8,364,925,094,730,088,313. The enormous number has been added to The On-Line Encyclopedia of Integer Sequences, and Eilers, of the University of Copenhagen in Denmark, published the mathematical context for his work in a preprint currently available on arXiv. Remarkably, shortly after Eilers’ work, mathematicians Nichlas Rasmussen and Marcus Teller, Eilers’ former students, independently computed the count for twelve 2-by-4 bricks: 863 quintillion, or 863,071,731,980,723,687,036. “I know it is not necessary in any practical sense to find the exact answer,” Eilers said in a statement. “But it is satisfying to have the number completely correct. That is the challenge for me.” Not that simple According to Eilers, combinations for LEGO bricks are “very different” from seemingly comparable enumeration puzzles. Every time you connect one brick to another, this changes the number of possibilities for the next brick. This is different from flipping a coin, where each toss is independent of the others. In other words, there is no formula that just requires you to plug in the relevant numbers. Photograph of all possible arrangements of two 2-by-4 LEGO bricks with identical colors. © Paul Henning via Wikimedia Commons (Public Domain) It’s fine if you just want to know the number for two 2-by-4 bricks, or 24 combinations. But the possibilities start getting out of hand very quickly—three blocks have 1,560 combinations, whereas four blocks have 119,580, according to a 2016 study by Eilers. It takes a lot of mathematical heavy lifting to find these numbers, so when Eilers and his colleague calculated the number of possible combinations for eight LEGO bricks—8.27 trillion (or 8,274,075,616,387)—it was considered an impressive achievement. Other teams later found the answers for nine and ten bricks in 2014 and 2018, respectively. “It is a bit like climbing mountains,” Eilers said. “Why do people do it? Usually there is no concrete reason. But it is about pushing the limits of what can be achieved and, in my case, what can be calculated.” New tools, new a…",
+  "id": "2b701f26cfe9a97b",
+  "kw": [],
+  "title": "How Many Ways Can You Combine 11 LEGO Bricks? The Answer Will Break Your Calculator",
+  "url": "https://gizmodo.com/how-many-ways-can-you-combine-11-lego-bricks-the-answer-will-break-your-calculator-2000858854",
+  "time": 1798651535303
+ },
+ {
+  "summary": "",
   "source": "NPR Topics: News",
   "snippet": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack (Image credit: Kin Cheung/AP Photo/Kin Cheung)",
   "text": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack (Image credit: Kin Cheung/AP Photo/Kin Cheung)",
@@ -647,16 +658,5 @@
   "title": "Family sentenced for keeping 84 dogs in squalor",
   "url": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss",
   "time": 1798633535524
- },
- {
-  "summary": "",
-  "source": "Latest Lifestyle News | New York Post",
-  "snippet": "The Post caught up with the health secretary on the red carpet of a glitzy launch of a new group aimed at taking MAHA global. The Post caught up with the health secretary on the red carpet of a glitzy launch of a new group aimed at taking MAHA global.",
-  "text": "The Post caught up with the health secretary on the red carpet of a glitzy launch of a new group aimed at taking MAHA global. The Post caught up with the health secretary on the red carpet of a glitzy launch of a new group aimed at taking MAHA global.",
-  "id": "8e017352c5485fc8",
-  "kw": [],
-  "title": "RFK Jr. reveals MAHA’s biggest achievement so far",
-  "url": "https://nypost.com/2026/12/30/health/rfk-jr-reveals-mahas-biggest-achievement-so-far/",
-  "time": 1798633244764
  }
 ]
