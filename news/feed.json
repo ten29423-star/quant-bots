@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "BBC News",
+  "snippet": "Figure caption, Highlights: Rulli keeps a clean sheet as Man City secure draw at Everton Published 9 hours ago Everton boss David Moyes has warned fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form. There were thousands upon thousands of empty seats inside H…",
+  "text": "Figure caption, Highlights: Rulli keeps a clean sheet as Man City secure draw at Everton Published 9 hours ago Everton boss David Moyes has warned fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form. There were thousands upon thousands of empty seats inside Hill Dickinson Stadium when the final whistle sounded in their 2-0 loss to Sunderland on Saturday, while a chorus of boos rang out from fans who had stayed until the end. During the game, which was Everton's seventh in the Premier League without a win, \"sacked in the morning\" chants had been directed towards Moyes. The 63-year-old brushed off the criticism at the time, but he took a more defensive stance following Everton's gritty 0-0 draw against Manchester City on Tuesday. \"They should look back and see what has happened to some of the other clubs [that he has managed],\" he said to BBC Sport when asked about the fans having their say. \"Be careful what you wish for.\" Moyes led West Ham to Europa Conference League success in June 2023, but he left the club at the end of the following season after fans became increasingly unhappy with the team's style of play. He returned for a second spell in charge of Everton in January 2025, when the club were just one point above the relegation zone. They went on to finish 23 points clear of the bottom three. Two years after Moyes' departure, West Ham were relegated to the Championship. \"I know my job and you have to win games,\" Moyes added. \"Style, the way you play matters greatly but not as much as winning and that's what we need to do.\" Rooney says Moyes criticism is unfair, but can he survive latest slump? Published 3 days ago Everton owners at heart of crisis - but Moyes must also take blame Published 1 day ago Everton earn hard-fought draw against Man City Figure caption, David Moyes post match interview - Everton 0-0 Manchester City After starting the season by going unbeaten in their opening six Premier League matches, Everton are currently on an eight-game winless streak in the top flight. They are 13th in the table, six points clear of the relegation zone. Moyes was not helped in a frustrating summer transfer window, while in October, it was revealed that owners The Friedkin Group (TFG) were exploring the sale of the club less than two years after taking control. \"We know there are quite a few difficulties at the club, the owners look to be changing. I'm used to it,\" Moyes told Sky Sports. Moyes, …",
+  "id": "3692802548af652b",
+  "kw": [],
+  "title": "'Be careful what you wish for' - Moyes warns fans",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o?at_medium=RSS&at_campaign=rss",
+  "time": 1798624535833
+ },
+ {
+  "summary": "",
   "source": "NPR Topics: News",
   "snippet": "Experts cast doubt on President Trump's justification for attack on Cuba, U.N. Security Council members condemn U.S. strike on Cuba, a look at how the elimination of TPS has upended lives. Experts cast doubt on President Trump's justification for attack on Cuba, U.N. Security Council members condemn U.S. strike on Cuba…",
   "text": "Experts cast doubt on President Trump's justification for attack on Cuba, U.N. Security Council members condemn U.S. strike on Cuba, a look at how the elimination of TPS has upended lives. Experts cast doubt on President Trump's justification for attack on Cuba, U.N. Security Council members condemn U.S. strike on Cuba, a look at how the elimination of TPS has upended lives.",
@@ -647,16 +658,5 @@
   "title": "Discount retailer Poundstretcher on brink of administration",
   "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
   "time": 1798594254978
- },
- {
-  "summary": "",
-  "source": "BBC News",
-  "snippet": "Image source, Getty Images ByOsmond Chia Business reporter Published 9 minutes ago Google said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas. The hacker broke into a testing platform to obtain the co…",
-  "text": "Image source, Getty Images ByOsmond Chia Business reporter Published 9 minutes ago Google said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas. The hacker broke into a testing platform to obtain the codes of one of its latest AI systems called Gemini 4 Hydrogen and the technology giant's most advanced model Gemini 4 Carbon. Google confirmed to the BBC that it is engaging with the Federal Bureau of Investigation (FBI) over the matter. The FBI declined to comment. The latest breach adds to a recent wave of cyber-attacks around the world that have been linked to the rise of sophisticated new AI systems that can carry out huge hacking campaigns. Some experts have said the incident is the first publicly known occurrence of code being stolen from a major AI company. The firm experienced a \"cyber intrusion\" on 24 and 25 December into a digital testing environment hosting its Gemini models, Google's Vice President of Security Engineering Heather Adkins and Google Cloud's information security chief Chris Betz said in a blog post. The two models that had their codes stolen were released in November, though the codes were kept secret by Google. They specialise in carrying out autonomous tasks on behalf of users, with Carbon the more advanced of the two. Google's security teams managed to block the attacker's access to the testing environment and there are no signs of tampering with any model or unauthorised access to customer data, Adkins and Betz said. \"Our products and operations continue to operate normally. We are working with law enforcement to investigate the incident and identify the attacker,\" they wrote. Related topics International Business Google Cyber-attacks Artificial intelligence",
-  "id": "e29c0b64e9779240",
-  "kw": [],
-  "title": "Google says cutting-edge AI code stolen in Christmas hack",
-  "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-  "time": 1798594254121
  }
 ]
