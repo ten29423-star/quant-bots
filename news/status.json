@@ -4,7 +4,7 @@
   "ok": true
  },
  "https://www.theverge.com/rss/index.xml": {
-  "count": 23,
+  "count": 24,
   "ok": true
  },
  "https://feeds.arstechnica.com/arstechnica/index": {
@@ -24,11 +24,11 @@
   "ok": true
  },
  "https://feeds.npr.org/1001/rss.xml": {
-  "count": 61,
+  "count": 62,
   "ok": true
  },
  "https://www.coindesk.com/arc/outboundfeeds/rss/": {
-  "count": 26,
+  "count": 27,
   "ok": true
  },
  "https://cointelegraph.com/rss": {
