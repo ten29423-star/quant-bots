@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "NPR Topics: News",
+  "snippet": "A roundup of ideas on how to stretch and grow this year. Maybe you want to improve your agility, be more optimistic or be a better neighbor. We've got clear and practical advice on how to get there. A roundup of ideas on how to stretch and grow this year. Maybe you want to improve your agility, be more optimistic or be…",
+  "text": "A roundup of ideas on how to stretch and grow this year. Maybe you want to improve your agility, be more optimistic or be a better neighbor. We've got clear and practical advice on how to get there. A roundup of ideas on how to stretch and grow this year. Maybe you want to improve your agility, be more optimistic or be a better neighbor. We've got clear and practical advice on how to get there.",
+  "id": "6428d8d1fdd49fa7",
+  "kw": [],
+  "title": "27 ways to change your life in 2027",
+  "url": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027",
+  "time": 1798644066433
+ },
+ {
+  "summary": "",
   "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
   "snippet": "",
   "text": "",
@@ -647,16 +658,5 @@
   "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
   "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "time": 1798626938758
- },
- {
-  "summary": "",
-  "source": "WIRED",
-  "snippet": "Save this story Save this story Remember Google Earth? It was the coolest thing to happen to computers back in 2005—a 3D globe you can zoom in on to see actual satellite images of anywhere on Earth. It's a little less novel now that we have multiple maps apps, but there's something so satisfying about zooming in on a g…",
-  "text": "Save this story Save this story Remember Google Earth? It was the coolest thing to happen to computers back in 2005—a 3D globe you can zoom in on to see actual satellite images of anywhere on Earth. It's a little less novel now that we have multiple maps apps, but there's something so satisfying about zooming in on a globe. You can still use Google Earth in the browser, if you want—just head to earth.google.com and click the Explore Earth button near the top-right corner. The desktop version, though, will no longer be available starting June 25, 2027. Existing users can keep using the application, if they've already installed it, but even that will break for Mac users when Apple stops supporting Intel applications in macOS 28. So I'm glad I found Kugelblitz, a free application with a 3D globe you can zoom around on—one built entirely with the Mac in mind. It runs on any Apple Silicon device, smoothly. You can zoom in to see high-quality satellite images. You can also switch to topographical maps or street maps. Buildings and terrain will appear in three dimensions. Courtesy of Kugelblitz To get started, just download and install the app. It opens quickly, showing you a globe you can click and drag to move. The actual positions of the stars and other planets move as you drag the Earth around, and you can zoom in anywhere to see real images. These images are from freely available sources, meaning they're generally free to use. This is a big advantage over Google Earth. Google licenses the satellite images shown in that app from commercial entities, meaning you need permission if you want to use them in a commercial context. Images in Kugelblitz, meanwhile, come from government agencies—you can see which ones by opening the Sources in view window. You can browse the moon as well. Courtesy of Kugelblitz Anything created by the US government is, by definition, public domain. Many countries around the world also offer their images freely. Click the information icon and you'll see information about the license for images currently on the screen. There's more here than free-to-use images. A sidebar on the left allows you to turn various layers on and off. You'll find overlays for roads, municipalities, and a lot more. You can even see where natural disasters are happening—apparently there were a lot of wildfires in Australia while I was testing. You can change the date if you want to view this information on other days, allowing you to see patterns for any of this…",
-  "id": "c26e36e3cdab3769",
-  "kw": [],
-  "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
-  "url": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
-  "time": 1798626936353
  }
 ]
