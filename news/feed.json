@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "Gizmodo",
+  "snippet": "Two pairs of Samsung’s flagship wireless earbuds, the Galaxy Buds 3 Pro and the Galaxy Buds 4 Pro, can now double as hearing aids. The hearing assistance features, first promised back in August, are now available to all U.S. users. (For those keeping score, they’re launching just over two full years after Apple brought…",
+  "text": "Two pairs of Samsung’s flagship wireless earbuds, the Galaxy Buds 3 Pro and the Galaxy Buds 4 Pro, can now double as hearing aids. The hearing assistance features, first promised back in August, are now available to all U.S. users. (For those keeping score, they’re launching just over two full years after Apple brought similar hearing aid features to AirPods Pro 2.) The new features are meant for those with mild to moderate hearing loss over the age of 18. They include Hearing Aid, Hearing Test, and Hearing Protection—and you can probably guess what each feature does based on its name. The five-minute Hearing Test uses pure-tone audiometry to evaluate the softest sound a user can hear across various frequencies and then categorizes the results into one of seven hearing levels. These results inform the personalized sound amplification used by the Hearing Aid feature. Users can also manually tweak these levels if the automatic levels aren’t to their liking. Hearing Protection, meanwhile, can be set to automatically kick in when your surroundings get super noisy—above 80 decibels, to be precise. It can lower perceived noise levels by up to 20 decibels. © Samsung Those looking to get started with the new features will need to download the Hearing Care app from Samsung’s Galaxy Store for setup. Once set up, users will be able to fine-tune the new features right in their Galaxy Buds settings (under Hearing Assistance in the Hearing Health menu). There are, of course, some minor caveats here—at a very base level, you need to own both a Samsung Galaxy smartphone (running Android 17 or above) and a pair of Galaxy Buds 3 Pro or Buds 4 Pro in order to make use of the new features. Plus, both of these sets of wireless earbuds are only rated for seven hours of battery life with active noise cancellation on, so you can’t exactly use them all day every day. And sure, we may be snarky about how Apple made its wireless earbuds into hearing aids long before Samsung, but this is still a huge win for accessibility. Not everyone who could benefit from hearing aids is willing to purchase and wear them. Now everyone who already owns Galaxy Buds 3 Pro or Buds 4 Pro has a pair of FDA-cleared hearing aids at home.",
+  "id": "e73c1ecf5d1defc2",
+  "kw": [],
+  "title": "Samsung’s Galaxy Buds Pro Can Now Moonlight as Hearing Aids",
+  "url": "https://gizmodo.com/samsung-galaxy-buds-pro-hearing-aids-2000858919",
+  "time": 1798667444369
+ },
+ {
+  "summary": "",
   "source": "Latest Lifestyle News | New York Post",
   "snippet": "A fired Saks Fifth Avenue sales associate has subpoenaed the retailer as well as a social media influencer who circulated an inflammatory social media video that accused her of being racist during a dust-up with a customer that turned violent. A fired Saks Fifth Avenue sales associate has subpoenaed the retailer as wel…",
   "text": "A fired Saks Fifth Avenue sales associate has subpoenaed the retailer as well as a social media influencer who circulated an inflammatory social media video that accused her of being racist during a dust-up with a customer that turned violent. A fired Saks Fifth Avenue sales associate has subpoenaed the retailer as well as a social media influencer who circulated an inflammatory social media video that accused her of being racist during a dust-up with a customer that turned violent.",
@@ -647,16 +658,5 @@
   "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
   "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
   "time": 1798648256882
- },
- {
-  "summary": "",
-  "source": "Plants & Animals News -- ScienceDaily",
-  "snippet": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
-  "text": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
-  "id": "a4d35105baf5c222",
-  "kw": [],
-  "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
-  "time": 1798647057394
  }
 ]
