@@ -1,6 +1,28 @@
 [
  {
   "summary": "",
+  "source": "Gizmodo",
+  "snippet": "Sure, you’ve seen Spider-Man: Brand New Day, but have you read it? Ahead of awards season, Sony has updated the official screenplay for the hit Marvel film, written by Chris McKenna and Erik Sommers, and you can check it out right now. Deadline has the exclusive upload of the script, which runs 158 pages. That’s pretty…",
+  "text": "Sure, you’ve seen Spider-Man: Brand New Day, but have you read it? Ahead of awards season, Sony has updated the official screenplay for the hit Marvel film, written by Chris McKenna and Erik Sommers, and you can check it out right now. Deadline has the exclusive upload of the script, which runs 158 pages. That’s pretty long for a screenplay, but considering the theatrical version of the film was about 145 minutes long, and the extended edition is 152 minutes long, that’s about right. (Usually, movies work out to roughly a minute per page.) The aim in releasing the script like this speaks to Sony Pictures Motion Picture Group chairman and CEO Tom Rothman’s recent remarks as he tried to get Brand New Day, which is now the highest-grossing film in U.S. history without adjusting for inflation, some Oscar nominations. “I think wise heads know that quality commercial filmmaking is extremely difficult, and to make a movie like this, never mind the fact that it’s the highest-grossing movie in the history of America, forget that. It’s in the 90s on Rotten Tomatoes for critics, it’s in the 90s on audiences on Rotten Tomatoes. Here’s the thing: the movie’s great. I’m a biased witness, but that’s not me, that’s objective,” Rothman said. “You don’t have the results that you have, where we had people seeing the movie two and three times. You don’t do close to a billion dollars in America. But are there 10 films that are better than this film, just in pure quality? I think when you see movies like F1 and Barbie and Wicked and Bohemian Rhapsody, whatever, getting nominated, well that is the very reason that the Academy changed to 10.” Will Academy voters check out the script and give it some nominations? Maybe the movie’s recent addition to Netflix will help too. Whatever the case, even if it doesn’t get any major awards, the film won the most important thing: lots and lots of fans You can see the extended version of Brand New Day on Netflix now and check out the script at this link. Want more io9 news? Check out the best movies and TV shows to stream this month and all the upcoming sci-fi, fantasy, and horror books that should be on your radar.",
+  "id": "3b97dddf8a304197",
+  "kw": [],
+  "title": "Get Tangled in the ‘Spider-Man: Brand New Day’ Script Right Now",
+  "url": "https://gizmodo.com/get-tangled-in-the-spider-man-brand-new-day-script-right-now-2000858496",
+  "time": 1798639537452
+ },
+ {
+  "summary": "",
+  "source": "The Verge",
+  "snippet": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I struck by how much some of the […] The Art…",
+  "text": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I struck by how much some of the […] The Art Frame 2 is at its best when displaying traditional paintings in bright, natural light. | Photo: Sheena Vasani / The Verge Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I struck by how much some of the artwork resembled actual prints, but I also had more fun than I expected experimenting with the display. I even enjoyed using some of SwitchBot's gimmicky AI tools to turn my own doodles into artwork, which I was happy to put on display. Despite its shortcomings, the Art Frame 2 is a surprisingly versatile way to bring more art into your … Read the full story at The Verge.",
+  "id": "d585ad2999f69f45",
+  "kw": [],
+  "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+  "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+  "time": 1798639535021
+ },
+ {
+  "summary": "",
   "source": "Cointelegraph.com News",
   "snippet": "Written by Zoltan Vardai, staff writerEdited by Yohan Yun, staff editor Written by Zoltan Vardai, staff writer Edited by Yohan Yun, staff editor Zcash co-founder aims to make privacy proofs quantum-resistant within weeks Latest NewsPublishedDec 30, 2026 The proposed Hinoki upgrade would replace the cryptographic proofs…",
   "text": "Written by Zoltan Vardai, staff writerEdited by Yohan Yun, staff editor Written by Zoltan Vardai, staff writer Edited by Yohan Yun, staff editor Zcash co-founder aims to make privacy proofs quantum-resistant within weeks Latest NewsPublishedDec 30, 2026 The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash’s Ironwood shielded pool with quantum-resistant alternatives. Zcash co-founder Sean Bowe aims to replace the cryptographic proofs that secure private transactions with quantum-resistant alternatives within weeks. “We are making all of Zcash’s zk-SNARKs post-quantum within the next few weeks,” Bowe said Tuesday on X. Zk-SNARKs are a type of zero-knowledge proof that allows Zcash to verify private transactions without revealing the sender, recipient or transaction amount. The proposal, dubbed Hinoki, would replace the elliptic-curve cryptography used in these proofs with hash-based cryptography designed to withstand attacks from future quantum computers. Bowe’s announcement comes nearly two weeks after Zcash introduced a new type of transparent address secured by quantum-resistant signatures as part of its NU8 upgrade on Dec. 17. Unlike shielded addresses, transparent addresses make transaction details publicly visible on the blockchain. About 28.8% of the Zcash (ZEC) supply, or 4.93 million tokens worth $4.7 billion, is currently in shielded pools, according to blockchain explorer AtlasZEC. More than 90% of that shielded supply, or 4.46 million ZEC worth $4.2 billion, is in Ironwood, Zcash’s newest shielded pool. Related: Zcash updates Zebra, clears key hurdle for quantum-resistant payments Start your day with crypto news and analysis for a professional audience. Subscribe Cointelegraph is committed to independent, transparent journalism. This news article is produced in accordance with Cointelegraph’s Editorial Policy and aims to provide accurate and timely information. Readers are encouraged to verify information independently. Privacy Quantum Computing Cryptography Upgrade Zcash Post-Quantum Cryptography Technology Security More on the subject Here’s what happened in crypto today 32 minutes ago Yohan Yun Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto 2 hours ago Helen Partz Bittensor stops producing blocks amid suspected crypto exploit 3 hours ago Zoltan Vardai Here’s what happened in crypto today 32 minutes ago Yohan Yun Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto 2 hours ago Helen Par…",
@@ -636,27 +658,5 @@
   "title": "Venice’s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks",
   "url": "https://www.coindesk.com/markets/2026/12/30/venice-s-ai-token-vvv-extends-december-gains-to-nearly-60-as-ai-sales-fund-buybacks",
   "time": 1798625791726
- },
- {
-  "summary": "",
-  "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-  "snippet": "",
-  "text": "",
-  "id": "c882cdaf9e39014e",
-  "kw": [],
-  "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
-  "url": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
-  "time": 1798625790637
- },
- {
-  "summary": "",
-  "source": "NPR Topics: News",
-  "snippet": "The National Capital Planning Commission plans to consider Trump's golf course and other projects on New Year's Eve, just days before the commission's makeup changes to include more Democrats. The National Capital Planning Commission plans to consider Trump's golf course and other projects on New Year's Eve, just days …",
-  "text": "The National Capital Planning Commission plans to consider Trump's golf course and other projects on New Year's Eve, just days before the commission's makeup changes to include more Democrats. The National Capital Planning Commission plans to consider Trump's golf course and other projects on New Year's Eve, just days before the commission's makeup changes to include more Democrats. (Image credit: Finn Gomez)",
-  "id": "5878380fa4f2f6b9",
-  "kw": [],
-  "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
-  "url": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
-  "time": 1798625785988
  }
 ]
