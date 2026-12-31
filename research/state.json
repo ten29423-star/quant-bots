@@ -2936,7 +2936,8 @@
    "https://delvingbitcoin.org/t/waystone-updates/4108",
    "https://delvingbitcoin.org/t/predicated-shrincs/4111",
    "https://delvingbitcoin.org/t/introducing-shrincs-zk-post-quantum-bitcoin-upgrade-bip-draft-reference-implementation/4113",
-   "https://delvingbitcoin.org/t/treadstone-maximal-optionality-with-supreme-security-via-decentralized-tripwires/4127"
+   "https://delvingbitcoin.org/t/treadstone-maximal-optionality-with-supreme-security-via-decentralized-tripwires/4127",
+   "https://delvingbitcoin.org/t/here-are-a-few-english-versions-from-simple-to-more-dramatic-meme-style-simple-direct-i-am-a-beggar-who-will-give-me-1-btc-slightly-polite-i-am-just-a-poor-beggar-is-there-anyone-kind-enough-to-give-me-one-bitcoin-meme-classic/4132"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3091,10 +3092,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 742,
+  "Thinking Machines": 743,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 742,
+  "Solana News": 743,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3203,8 +3204,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "TREADSTONE - Maximal optionality with supreme security via decentralized tripwires!",
-   "url": "https://delvingbitcoin.org/t/treadstone-maximal-optionality-with-supreme-security-via-decentralized-tripwires/4127#post_1",
+   "title": "Here are a few English versions, from simple to more dramatic/meme-style: **Simple & Direct** I am a beggar. Who will give me 1 BTC? **Slightly Polite** I am just a poor beggar. Is there anyone kind enough to give me one Bitcoin? **Meme / Classic",
+   "url": "https://delvingbitcoin.org/t/here-are-a-few-english-versions-from-simple-to-more-dramatic-meme-style-simple-direct-i-am-a-beggar-who-will-give-me-1-btc-slightly-polite-i-am-just-a-poor-beggar-is-there-anyone-kind-enough-to-give-me-one-bitcoin-meme-classic/4132#post_1",
    "exact": true
   },
   "a16z crypto": {
@@ -3230,10 +3231,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 742,
-  "sent": 49,
+  "runs": 743,
+  "sent": 50,
   "by_source": {
-   "Delving Bitcoin": 35,
+   "Delving Bitcoin": 36,
    "Google DeepMind": 1,
    "a16z crypto": 1,
    "Databricks": 3,
