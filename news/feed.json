@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "NPR Topics: News",
+  "snippet": "Cuba detains several dissidents after U.S. attacks, Russia and Ukraine set to begin temporary ceasefire, California to ring in the new year with massive storm. Cuba detains several dissidents after U.S. attacks, Russia and Ukraine set to begin temporary ceasefire, California to ring in the new year with massive storm.",
+  "text": "Cuba detains several dissidents after U.S. attacks, Russia and Ukraine set to begin temporary ceasefire, California to ring in the new year with massive storm. Cuba detains several dissidents after U.S. attacks, Russia and Ukraine set to begin temporary ceasefire, California to ring in the new year with massive storm.",
+  "id": "f9d7ad9963b62dd4",
+  "kw": [],
+  "title": "Morning news brief",
+  "url": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief",
+  "time": 1798710934562
+ },
+ {
+  "summary": "",
   "source": "Conservation news",
   "snippet": "LAMU, Kenya — Every November, the Lamu Cultural Festival celebrates Swahili culture and heritage on this island off Kenya’s northeastern coast. This time around, there’s one word that’s on everyone’s lips: “Dangote.” It refers to Aliko Dangote, Africa’s richest man. The Nigerian billionaire, who heads the Dangote Group…",
   "text": "LAMU, Kenya — Every November, the Lamu Cultural Festival celebrates Swahili culture and heritage on this island off Kenya’s northeastern coast. This time around, there’s one word that’s on everyone’s lips: “Dangote.” It refers to Aliko Dangote, Africa’s richest man. The Nigerian billionaire, who heads the Dangote Group — best known for its cement plants […] LAMU, Kenya — Every November, the Lamu Cultural Festival celebrates Swahili culture and heritage on this island off Kenya’s northeastern coast. This time around, there’s one word that’s on everyone’s lips: “Dangote.” It refers to Aliko Dangote, Africa’s richest man. The Nigerian billionaire, who heads the Dangote Group — best known for its cement plants but also with interests in agribusiness, food processing, and fertilizer production — has set his sights on the region. He plans to build an oil refinery on Lamu, the East Africa Petroleum Refinery and Petrochemicals Special Economic Zone (SEZ). However, the $16 billion project, launched in September, seems to have come out of nowhere, according to the local communities living on the land earmarked for its construction. Community members may be forced to leave their homes, but so far, the future looks uncertain. Seeking more information, they decided to file a formal complaint, aiming to be included in the project, consulted, and potentially compensated and relocated. “This is Africa coming together to build Africa,” Dangote said in a speech at the project’s groundbreaking ceremony held in September. “Today we are not simply breaking ground for a refinery. We are breaking ground for a new chapter in Africa’s industrial journey to a brighter future.” He went on to say that the refinery would be larger than the one he built in Lekki, Nigeria, currently the largest on the continent. On Dec. 1, the Dangote Petroleum Refinery and Petrochemicals FZE, which operates the Lekki refinery, completed Africa’s…This article was originally published on Mongabay",
@@ -647,16 +658,5 @@
   "title": "The EPA won’t pull the plug on its online archive just yet",
   "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
   "time": 1798671668376
- },
- {
-  "summary": "",
-  "source": "Gizmodo",
-  "snippet": "In early 2026, Elon Musk had plenty of insults to hurl at Anthropic—he said the company is “evil,“ “woke,“ and claimed it “hates Western civilization.” Yet his own company has heavily relied on Anthropic’s Claude in order to improve its own chatbot’s capabilities, according to a Wednesday report from the New York Times…",
-  "text": "In early 2026, Elon Musk had plenty of insults to hurl at Anthropic—he said the company is “evil,“ “woke,“ and claimed it “hates Western civilization.” Yet his own company has heavily relied on Anthropic’s Claude in order to improve its own chatbot’s capabilities, according to a Wednesday report from the New York Times. Citing several anonymous current and former employees, the report claims that engineers at SpaceX covertly trained Grok using outputs from Claude using a controversial technique known as distillation. Despite its widespread use throughout the global AI industry, distillation has become a political flashpoint in the U.S.; AI labs like Anthropic and OpenAI have accused Chinese tech startups of engaging in large-scale, covert distillation efforts. The Trump administration chimed in with an April memo, vowing to crack down on what it described as “coordinated campaigns [that] systematically extract capabilities from American AI models, exploiting American expertise and innovation.” The Times’ report describes SpaceX’s apparent distillation campaigns as one episode within “a long-running cat-and-mouse game between SpaceX and Anthropic,” during which employees at Musk’s company were repeatedly blocked from using Claude, and repeatedly figured out workarounds to regain access. After a SpaceX executive told employees in January that the company’s access to Anthropic’s AI had been cut off, some started using personal Claude accounts instead. When those too were deactivated, the employees reportedly started using third-party services like Blackbox AI to continue using Claude without triggering Anthropic’s alarms. The SpaceX engineers later set out to collect one million outputs from Claude as it completed coding tasks, which would then be fed to Grok in order to improve its own coding abilities, according to the Times. Such an effort would reportedly require around half a trillion tokens and cost millions of dollars, but the employees ended up capping the project after collecting 100,000 samples of Claude-authored code. Anthropic’s terms of service prohibit “customers from using our services to train or develop AI models without our written permission.” The company uses a variety of tactics to flag covert distillation campaigns, like classifiers tucked into Claude’s API. As Anthropic lamented in an October report, “distillers are persistent and inventive.” One burgeoning tactic distillers have been using, Anthropic wrote, is to prompt Claude to descr…",
-  "id": "52e873ee4c9ad3d5",
-  "kw": [],
-  "title": "Elon Musk’s SpaceX Secretly Used Claude to Train Grok: Report",
-  "url": "https://gizmodo.com/elon-musks-spacex-secretly-used-claude-to-train-grok-report-2000859014",
-  "time": 1798671046718
  }
 ]
