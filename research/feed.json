@@ -2,6 +2,17 @@
  {
   "summary": "",
   "source": "Delving Bitcoin",
+  "snippet": "It looks like that Waystone is finally reaching rough consensus after adding the option to use standalone secp256k1. As the name implies, though, Waystone is just a stop gap. We still need a path to full PQ migration. Taking into account the latest NIST recommendation, quantum computing roadmaps and accelerating AI pro…",
+  "text": "It looks like that Waystone is finally reaching rough consensus after adding the option to use standalone secp256k1. As the name implies, though, Waystone is just a stop gap. We still need a path to full PQ migration. Taking into account the latest NIST recommendation, quantum computing roadmaps and accelerating AI progress, we may want to ship a full PQ migration solution by the end of 2028. Recent discussions have made it clearer that SHRINCS stateful signature would be too difficult to handle (for now) but we want a cheap way to spend coins. Thus, we need a PQ scaling solution to make full PQ migration possible. PQ scaling options I am aware of right now are: ZK / STARK aggregation of PQ signatures Better stateful PQ signature handling through wallet maturity or safer state management designs Further optimization of SHRINCS Steeper witness discount for PQ signatures CIGAR (Cross-Input Grouped Authentication Reuse / Scoped Authorization Delegation) Layer-2 offloading Which of these (or what combination) do you see as the most plausible path forward? Or do we need completely different ideas? I’d be interested in hearing current opinions of community members, even recognizing that more data & implementation challenges will become visible as we move forward with Waystone migration.",
+  "id": "a3bcdc23e98c87b1",
+  "kw": [],
+  "title": "What is the shape of Bitcoin's full PQ migration?",
+  "url": "https://delvingbitcoin.org/t/what-is-the-shape-of-bitcoins-full-pq-migration/4135#post_1",
+  "time": 1798689669099
+ },
+ {
+  "summary": "",
+  "source": "Delving Bitcoin",
   "snippet": "Here are a few English versions, from simple to more dramatic/meme-style: Simple & Direct I am a beggar. Who will give me 1 BTC? Slightly Polite I am just a poor beggar. Is there anyone kind enough to give me one Bitcoin? Meme / Classic Crypto Beggar Style I am a humble beggar on the streets of the blockchain. Please s…",
   "text": "Here are a few English versions, from simple to more dramatic/meme-style: Simple & Direct I am a beggar. Who will give me 1 BTC? Slightly Polite I am just a poor beggar. Is there anyone kind enough to give me one Bitcoin? Meme / Classic Crypto Beggar Style I am a humble beggar on the streets of the blockchain. Please sir/madam… can you spare 1 BTC? Dramatic Version I am but a lowly beggar, with nothing but empty pockets and broken dreams. Who among you will show mercy and gift me one Bitcoin? Short & Viral Style Beggar here. Send 1 BTC. Thank you for your kindness.",
   "id": "11fe5a6c4bfa3e7b",
