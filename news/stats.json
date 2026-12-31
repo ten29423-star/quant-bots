@@ -40,7 +40,8 @@
     "Crypto": 16
   },
   "2026-12-31": {
-    "total": 1,
-    "Animal": 1
+    "total": 3,
+    "Animal": 1,
+    "Other": 2
   }
 }
