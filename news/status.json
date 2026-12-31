@@ -24,7 +24,7 @@
   "ok": true
  },
  "https://feeds.npr.org/1001/rss.xml": {
-  "count": 72,
+  "count": 73,
   "ok": true
  },
  "https://www.coindesk.com/arc/outboundfeeds/rss/": {
@@ -32,7 +32,7 @@
   "ok": true
  },
  "https://cointelegraph.com/rss": {
-  "count": 66,
+  "count": 67,
   "ok": true
  },
  "https://www.sciencedaily.com/rss/plants_animals.xml": {
@@ -44,7 +44,7 @@
   "ok": true
  },
  "https://news.mongabay.com/feed/": {
-  "count": 52,
+  "count": 53,
   "ok": true
  },
  "https://nypost.com/lifestyle/feed/": {
