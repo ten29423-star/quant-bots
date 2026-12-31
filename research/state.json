@@ -2943,7 +2943,8 @@
    "https://delvingbitcoin.org/t/what-is-the-shape-of-bitcoins-full-pq-migration/4135",
    "https://delvingbitcoin.org/t/hiding-pqc-delegation-in-ec-private-keys/3665",
    "https://delvingbitcoin.org/t/a-two-stage-spending-mechanism-for-quantum-vulnerable-bitcoin-utxos/4141",
-   "https://delvingbitcoin.org/t/waystone-updates/4108?page=2"
+   "https://delvingbitcoin.org/t/waystone-updates/4108?page=2",
+   "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=15"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3098,10 +3099,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 761,
+  "Thinking Machines": 762,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 761,
+  "Solana News": 762,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3210,8 +3211,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Waystone Updates",
-   "url": "https://delvingbitcoin.org/t/waystone-updates/4108?page=2#post_21",
+   "title": "Hashstone: Hashcover + P-521",
+   "url": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=15#post_283",
    "exact": true
   },
   "a16z crypto": {
@@ -3237,10 +3238,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 761,
-  "sent": 56,
+  "runs": 762,
+  "sent": 57,
   "by_source": {
-   "Delving Bitcoin": 40,
+   "Delving Bitcoin": 41,
    "Google DeepMind": 1,
    "a16z crypto": 1,
    "Databricks": 3,

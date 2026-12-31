@@ -2,6 +2,17 @@
  {
   "summary": "",
   "source": "Delving Bitcoin",
+  "snippet": "This is a little “off topic” for the thread, but International Maritime Law is an interesting potential analogy. Here’s a copy paste. I’m going to noodle on whether there is anything we could adapt (probably not, too complicated technically for Core). How Maritime Salvage Works When you recover a drifting boat, maritim…",
+  "text": "This is a little “off topic” for the thread, but International Maritime Law is an interesting potential analogy. Here’s a copy paste. I’m going to noodle on whether there is anything we could adapt (probably not, too complicated technically for Core). How Maritime Salvage Works When you recover a drifting boat, maritime law treats you as a “salvor” rather than a new owner. To legally claim a reward, three main conditions usually must be met: Marine Peril: The boat must be in actual danger (e.g., drifting unmanned into shipping lanes, heading toward rocks, or taking on water). Voluntary Action: You must not have a pre-existing legal duty to save it (for example, Coast Guard personnel or the boat’s own crew cannot claim salvage). Success: You must successfully bring the vessel to a safe port or harbor. What You Get Instead of the Boat Once you bring the boat to safety, you must report it to local maritime authorities (such as the Coast Guard or, in Sweden, the Coast Guard / Kustbevakningen and Police). Financial Reward: Instead of keeping the boat, you can file a salvage claim. A maritime court or arbitrator will determine a financial reward based on the boat’s value, the level of danger involved, and the effort and expenses you incurred during the rescue. Maritime Lien: While your claim is being processed, you have a legal claim (a lien) against the vessel, meaning the owner cannot simply take it back and sail away without settling the salvage fee. Unclaimed Vessels: If authorities cannot locate the owner after a statutory waiting period (which varies by country, often several months to a year), the boat may be auctioned off to pay your salvage award, or ownership may eventually be transferred to you. Important Exceptions Sovereign Immunity: Warships, government vessels, and military aircraft never lose their sovereign status, regardless of how long they have been drifting or abandoned. You cannot claim ownership over them. Inland vs. Open Waters: Rules can differ slightly depending on whether the boat is found in international waters or within a specific country’s territorial waters, where local “finders” or wreck laws apply. Interesting, eh?",
+  "id": "a67358035e6127a3",
+  "kw": [],
+  "title": "Hashstone: Hashcover + P-521",
+  "url": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=15#post_283",
+  "time": 1798716671094
+ },
+ {
+  "summary": "",
+  "source": "Delving Bitcoin",
   "snippet": "Thank you so much for the update and taking into account the input from the community. I think a BIP/BIPs containing wallet implementation recommendations would be good to have, based on the very useful suggestions that have been expressed in the previous weeks.",
   "text": "Thank you so much for the update and taking into account the input from the community. I think a BIP/BIPs containing wallet implementation recommendations would be good to have, based on the very useful suggestions that have been expressed in the previous weeks.",
   "id": "774e31afb38548ee",
