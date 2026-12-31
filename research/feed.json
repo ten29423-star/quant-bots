@@ -2,6 +2,17 @@
  {
   "summary": "",
   "source": "Delving Bitcoin",
+  "snippet": "yes I proposed this also, what makes it complicated is musig, frost or MPC; and composed musig. in that scenario you would degrade from multisig to single sig, and/or have to expand the verification to support arbitrary composition matching the behind the scenes signers.",
+  "text": "yes I proposed this also, what makes it complicated is musig, frost or MPC; and composed musig. in that scenario you would degrade from multisig to single sig, and/or have to expand the verification to support arbitrary composition matching the behind the scenes signers.",
+  "id": "be84ba56f8c7533a",
+  "kw": [],
+  "title": "Hiding PQC delegation in EC private keys",
+  "url": "https://delvingbitcoin.org/t/hiding-pqc-delegation-in-ec-private-keys/3665#post_2",
+  "time": 1798700470501
+ },
+ {
+  "summary": "",
+  "source": "Delving Bitcoin",
   "snippet": "It looks like that Waystone is finally reaching rough consensus after adding the option to use standalone secp256k1. As the name implies, though, Waystone is just a stop gap. We still need a path to full PQ migration. Taking into account the latest NIST recommendation, quantum computing roadmaps and accelerating AI pro…",
   "text": "It looks like that Waystone is finally reaching rough consensus after adding the option to use standalone secp256k1. As the name implies, though, Waystone is just a stop gap. We still need a path to full PQ migration. Taking into account the latest NIST recommendation, quantum computing roadmaps and accelerating AI progress, we may want to ship a full PQ migration solution by the end of 2028. Recent discussions have made it clearer that SHRINCS stateful signature would be too difficult to handle (for now) but we want a cheap way to spend coins. Thus, we need a PQ scaling solution to make full PQ migration possible. PQ scaling options I am aware of right now are: ZK / STARK aggregation of PQ signatures Better stateful PQ signature handling through wallet maturity or safer state management designs Further optimization of SHRINCS Steeper witness discount for PQ signatures CIGAR (Cross-Input Grouped Authentication Reuse / Scoped Authorization Delegation) Layer-2 offloading Which of these (or what combination) do you see as the most plausible path forward? Or do we need completely different ideas? I’d be interested in hearing current opinions of community members, even recognizing that more data & implementation challenges will become visible as we move forward with Waystone migration.",
   "id": "a3bcdc23e98c87b1",
