@@ -8,7 +8,7 @@
   "ok": true
  },
  "https://feeds.arstechnica.com/arstechnica/index": {
-  "count": 15,
+  "count": 16,
   "ok": true
  },
  "https://www.wired.com/feed/rss": {
@@ -20,7 +20,7 @@
   "ok": true
  },
  "https://feeds.bbci.co.uk/news/rss.xml": {
-  "count": 475,
+  "count": 476,
   "ok": true
  },
  "https://feeds.npr.org/1001/rss.xml": {
