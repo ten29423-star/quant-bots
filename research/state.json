@@ -2942,7 +2942,8 @@
    "https://delvingbitcoin.org/t/here-are-a-few-english-versions-from-simple-to-more-dramatic-meme-style-simple-direct-i-am-a-beggar-who-will-give-me-1-btc-slightly-polite-i-am-just-a-poor-beggar-is-there-anyone-kind-enough-to-give-me-one-bitcoin-meme-classic/4132",
    "https://delvingbitcoin.org/t/what-is-the-shape-of-bitcoins-full-pq-migration/4135",
    "https://delvingbitcoin.org/t/hiding-pqc-delegation-in-ec-private-keys/3665",
-   "https://delvingbitcoin.org/t/a-two-stage-spending-mechanism-for-quantum-vulnerable-bitcoin-utxos/4141"
+   "https://delvingbitcoin.org/t/a-two-stage-spending-mechanism-for-quantum-vulnerable-bitcoin-utxos/4141",
+   "https://delvingbitcoin.org/t/waystone-updates/4108?page=2"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3097,10 +3098,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 759,
+  "Thinking Machines": 760,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 759,
+  "Solana News": 760,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3209,8 +3210,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "A Two-Stage Spending Mechanism for Quantum-Vulnerable Bitcoin UTXOs",
-   "url": "https://delvingbitcoin.org/t/a-two-stage-spending-mechanism-for-quantum-vulnerable-bitcoin-utxos/4141#post_1",
+   "title": "Waystone Updates",
+   "url": "https://delvingbitcoin.org/t/waystone-updates/4108?page=2#post_21",
    "exact": true
   },
   "a16z crypto": {
@@ -3236,10 +3237,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 759,
-  "sent": 55,
+  "runs": 760,
+  "sent": 56,
   "by_source": {
-   "Delving Bitcoin": 39,
+   "Delving Bitcoin": 40,
    "Google DeepMind": 1,
    "a16z crypto": 1,
    "Databricks": 3,

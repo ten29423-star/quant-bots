@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "Delving Bitcoin",
+  "snippet": "Thank you so much for the update and taking into account the input from the community. I think a BIP/BIPs containing wallet implementation recommendations would be good to have, based on the very useful suggestions that have been expressed in the previous weeks.",
+  "text": "Thank you so much for the update and taking into account the input from the community. I think a BIP/BIPs containing wallet implementation recommendations would be good to have, based on the very useful suggestions that have been expressed in the previous weeks.",
+  "id": "774e31afb38548ee",
+  "kw": [],
+  "title": "Waystone Updates",
+  "url": "https://delvingbitcoin.org/t/waystone-updates/4108?page=2#post_21",
+  "time": 1798713061277
+ },
+ {
+  "summary": "",
   "source": "Bitcoin BIPs",
   "snippet": "File tree Expand file treeCollapse file tree Open diff view settings Filter options bip-0388 wallet_policies.py Expand file treeCollapse file tree Open diff view settings Collapse file ‎bip-0388/wallet_policies.py‎ Copy file name to clipboardExpand all lines: bip-0388/wallet_policies.py +1-1Lines changed: 1 addition & …",
   "text": "File tree Expand file treeCollapse file tree Open diff view settings Filter options bip-0388 wallet_policies.py Expand file treeCollapse file tree Open diff view settings Collapse file ‎bip-0388/wallet_policies.py‎ Copy file name to clipboardExpand all lines: bip-0388/wallet_policies.py +1-1Lines changed: 1 addition & 1 deletion Original file line numberDiff line numberDiff line change @@ -130,7 +130,7 @@ def parse_key_expressions(only_first=False, handle_musig=False): 130 130 break 131 131 132 132 # operators for which the KEY is the first argument 133 - operators_key_first = [\"pk\", \"pkh\", \"pk_h\", \"pk_k\", \"tr\"] 133 + operators_key_first = [\"pk\", \"pkh\", \"wpkh\", \"pk_h\", \"pk_k\", \"tr\"] 134 134 # operators for which the KEY is everything except the first argument 135 135 operators_key_all_but_first = [ 136 136 \"multi\", \"sortedmulti\", \"multi_a\", \"sortedmulti_a\"] 0 commit comments Comments 0 (0)",
