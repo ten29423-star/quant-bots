@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "Conservation news",
+  "snippet": "TAIPEI — Off Taiwan’s west coast, spotting a white dolphin has become something of a miracle. The reason is the number. First identified in 2002, the Taiwanese white dolphin (Sousa chinensis taiwanensis) is a subspecies of the Indo-Pacific humpback dolphin (Sousa chinensis). At the time, scientists estimated that at le…",
+  "text": "TAIPEI — Off Taiwan’s west coast, spotting a white dolphin has become something of a miracle. The reason is the number. First identified in 2002, the Taiwanese white dolphin (Sousa chinensis taiwanensis) is a subspecies of the Indo-Pacific humpback dolphin (Sousa chinensis). At the time, scientists estimated that at least 100 individuals lived in Taiwanese […] TAIPEI — Off Taiwan’s west coast, spotting a white dolphin has become something of a miracle. The reason is the number. First identified in 2002, the Taiwanese white dolphin (Sousa chinensis taiwanensis) is a subspecies of the Indo-Pacific humpback dolphin (Sousa chinensis). At the time, scientists estimated that at least 100 individuals lived in Taiwanese waters. According to the latest scientific estimates, only around 50 individuals remain. Classified as “critically endangered” on the International Union for Conservation of Nature (IUCN) Red List, the Taiwanese dolphin is on the brink of extinction. These marine mammals reproduce slowly. Females reach sexual maturity at around 10 years of age and generally give birth to a single calf every three to six years. The bonds between mothers and their calves can last for several years, limiting the ability of the small population to recover. The subspecies, endemic to Taiwan, inhabits the shallow coastal waters along the island’s western shoreline, mainly between Hsinchu and Tainan, in the Taiwan Strait. The population decline has been blamed on marine pollution, declining food resources, coastal habitat degradation, port development and accidental entanglement in fishing nets. “More than half of the dolphins observed have scars associated with fishing gear,” said Robin Winkler, founder of the Wild at Heart Legal Defense Association, Taiwan, a Taipei-based environmental law NGO. Taiwanese white dolphins swim near offshore wind farms in Miaoli county, Taiwan, on Aug. 24, 2023. Image courtesy of Taiwan’s Ocean Conservation Administration. Over the past decade, the development of offshore wind…This article was originally published on Mongabay",
+  "id": "fefa93d0bc414f71",
+  "kw": [],
+  "title": "Taiwan’s wind energy ambition collides with island’s endangered white dolphins",
+  "url": "https://news.mongabay.com/2026/12/taiwans-wind-energy-ambition-collides-with-islands-endangered-white-dolphins/",
+  "time": 1798686074400
+ },
+ {
+  "summary": "",
   "source": "Gizmodo",
   "snippet": "The National Security Agency (NSA) has finally decided to disclose what specific algorithms it was referring to when it sparked a minor panic in early December with a vague statement warning AI frontier lab “discoveries” are undermining the security of encryption. It has yet to detail those discoveries, beyond that the…",
   "text": "The National Security Agency (NSA) has finally decided to disclose what specific algorithms it was referring to when it sparked a minor panic in early December with a vague statement warning AI frontier lab “discoveries” are undermining the security of encryption. It has yet to detail those discoveries, beyond that they’re “mathematical.” In a press release on Wednesday, the NSA and four other agencies warned a number of specific algorithms should be “migrated to PQC [post-quantum cryptography] on an accelerated timeline,” meaning updated to use encryption methods resistant to theoretical future quantum computers. They include a series of algorithms based on elliptic curve cryptography, including one known as P-256, which provides around 128 bits of classical security and is used to encrypt secure internet traffic and verify identities. Observers had previously identified P-256 as a candidate. The agencies also warned that some older, deprecated algorithms, like DSA and certain Diffie-Hellman groups, as well as some non-standard ones, were under greater threat. In none of the cases did the NSA describe any specific method of breaking or weakening the algorithms, what general approach the AI labs had used, or which ones were involved (though OpenAI and Anthropic have disclosed they reported weaknesses to the government). The threat is not “immediate ⁠and widespread,” a senior administration official told Reuters. However, it takes time to transition algorithms, and the powerful computing capabilities offered by AI have disrupted long-planned timetables for transition that previously envisioned quantum computing as the main threat. The NSA already directed national security systems to deprecate P-256 in 2016, and many secure institutions use services relying on other methods. Yet one recent estimate had P-256 as behind up to a quarter of all unexpired TLS certificates that Google Chrome accepts. A total compromise of P-256 would potentially allow decrypting passwords or something nastier, like certificate forgery. Security for that quarter of the web relies on a few hundred P-256 “stamps” maintained under tight security by a relative handful of certificate authorities (CAs), like Google. Stamps are secret 256-bit strings that CAs use to sign websites’ certificates, and thus help prevent attackers from hijacking or impersonating them. The certificate system rules the web. Fortunately, Google already announced that Chrome will stop trusting P-256 CA keys in mi…",
@@ -647,16 +658,5 @@
   "title": "Ex-Saks employee subpoenas swanky retailer, influencer to learn who created leaked ‘racism’ video",
   "url": "https://nypost.com/2026/12/30/business/ex-saks-employee-subpoenas-swanky-retailer-influencer-to-learn-who-created-leaked-racism-video/",
   "time": 1798667141774
- },
- {
-  "summary": "",
-  "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-  "snippet": "",
-  "text": "",
-  "id": "aa616a0e5b942549",
-  "kw": [],
-  "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-  "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
-  "time": 1798667139688
  }
 ]
