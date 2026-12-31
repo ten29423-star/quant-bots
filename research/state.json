@@ -2945,7 +2945,8 @@
    "https://delvingbitcoin.org/t/a-two-stage-spending-mechanism-for-quantum-vulnerable-bitcoin-utxos/4141",
    "https://delvingbitcoin.org/t/waystone-updates/4108?page=2",
    "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=15",
-   "https://delvingbitcoin.org/t/single-target-weakpoints-and-patterns-to-avoid/4149"
+   "https://delvingbitcoin.org/t/single-target-weakpoints-and-patterns-to-avoid/4149",
+   "https://delvingbitcoin.org/t/should-btc-still-use-trust-sha-256-since-nsa-dont-like-it-11-years-ago/4153"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3100,10 +3101,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 768,
+  "Thinking Machines": 769,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 768,
+  "Solana News": 769,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3212,8 +3213,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Single-target weakpoints and patterns to avoid",
-   "url": "https://delvingbitcoin.org/t/single-target-weakpoints-and-patterns-to-avoid/4149#post_1",
+   "title": "Should BTC still use/trust SHA-256 since NSA don't LIKE it 11 years ago？",
+   "url": "https://delvingbitcoin.org/t/should-btc-still-use-trust-sha-256-since-nsa-dont-like-it-11-years-ago/4153#post_1",
    "exact": true
   },
   "a16z crypto": {
@@ -3239,10 +3240,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 768,
-  "sent": 58,
+  "runs": 769,
+  "sent": 59,
   "by_source": {
-   "Delving Bitcoin": 42,
+   "Delving Bitcoin": 43,
    "Google DeepMind": 1,
    "a16z crypto": 1,
    "Databricks": 3,
