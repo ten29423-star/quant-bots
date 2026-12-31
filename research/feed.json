@@ -1,6 +1,28 @@
 [
  {
   "summary": "",
+  "source": "Bitcoin BIPs",
+  "snippet": "File tree Expand file treeCollapse file tree Open diff view settings Filter options bip-0388 wallet_policies.py Expand file treeCollapse file tree Open diff view settings Collapse file ‎bip-0388/wallet_policies.py‎ Copy file name to clipboardExpand all lines: bip-0388/wallet_policies.py +1-1Lines changed: 1 addition & …",
+  "text": "File tree Expand file treeCollapse file tree Open diff view settings Filter options bip-0388 wallet_policies.py Expand file treeCollapse file tree Open diff view settings Collapse file ‎bip-0388/wallet_policies.py‎ Copy file name to clipboardExpand all lines: bip-0388/wallet_policies.py +1-1Lines changed: 1 addition & 1 deletion Original file line numberDiff line numberDiff line change @@ -130,7 +130,7 @@ def parse_key_expressions(only_first=False, handle_musig=False): 130 130 break 131 131 132 132 # operators for which the KEY is the first argument 133 - operators_key_first = [\"pk\", \"pkh\", \"pk_h\", \"pk_k\", \"tr\"] 133 + operators_key_first = [\"pk\", \"pkh\", \"wpkh\", \"pk_h\", \"pk_k\", \"tr\"] 134 134 # operators for which the KEY is everything except the first argument 135 135 operators_key_all_but_first = [ 136 136 \"multi\", \"sortedmulti\", \"multi_a\", \"sortedmulti_a\"] 0 commit comments Comments 0 (0)",
+  "id": "061ea87599ddec7a",
+  "kw": [],
+  "title": "Merge pull request #2440 from carrychair/fix-bip388-wpkh",
+  "url": "https://github.com/bitcoin/bips/commit/242abfcffd4c15bba17513ef707931063954bebb",
+  "time": 1798711265686
+ },
+ {
+  "summary": "",
+  "source": "Bitcoin BIPs",
+  "snippet": "File tree Expand file treeCollapse file tree Open diff view settings Filter options bip-0388 wallet_policies.py Expand file treeCollapse file tree Open diff view settings Collapse file ‎bip-0388/wallet_policies.py‎ Copy file name to clipboardExpand all lines: bip-0388/wallet_policies.py +1-1Lines changed: 1 addition & …",
+  "text": "File tree Expand file treeCollapse file tree Open diff view settings Filter options bip-0388 wallet_policies.py Expand file treeCollapse file tree Open diff view settings Collapse file ‎bip-0388/wallet_policies.py‎ Copy file name to clipboardExpand all lines: bip-0388/wallet_policies.py +1-1Lines changed: 1 addition & 1 deletion Original file line numberDiff line numberDiff line change @@ -130,7 +130,7 @@ def parse_key_expressions(only_first=False, handle_musig=False): 130 130 break 131 131 132 132 # operators for which the KEY is the first argument 133 - operators_key_first = [\"pk\", \"pkh\", \"pk_h\", \"pk_k\", \"tr\"] 133 + operators_key_first = [\"pk\", \"pkh\", \"wpkh\", \"pk_h\", \"pk_k\", \"tr\"] 134 134 # operators for which the KEY is everything except the first argument 135 135 operators_key_all_but_first = [ 136 136 \"multi\", \"sortedmulti\", \"multi_a\", \"sortedmulti_a\"] 0 commit comments Comments 0 (0)",
+  "id": "923d12082b011e2d",
+  "kw": [],
+  "title": "BIP388: extract keys from native and wrapped wpkh descriptors",
+  "url": "https://github.com/bitcoin/bips/commit/10ab0c632278ba622fbd6f207d130294d88ec57f",
+  "time": 1798711264011
+ },
+ {
+  "summary": "",
   "source": "Delving Bitcoin",
   "snippet": "It’s great to see Waystone and Hashstone finally converged! Perhaps it’s the right time to discuss how to potentially address the issue of exposed coins. Instead of completely freeze or non-freeze, I want to propose a two-stage, rate-limited mechanism for quantum-vulnerable UTXOs: First spend: Completely unrestricted. …",
   "text": "It’s great to see Waystone and Hashstone finally converged! Perhaps it’s the right time to discuss how to potentially address the issue of exposed coins. Instead of completely freeze or non-freeze, I want to propose a two-stage, rate-limited mechanism for quantum-vulnerable UTXOs: First spend: Completely unrestricted. Original holders can migrate their coins without any additional rate limit. Second spend: The resulting UTXOs carry a consensus-enforced restricted state and are subject to a rate limit when spent again. For example 1% coin per day. After the second spend: The resulting UTXOs return to normal status, with no further restrictions. The design aims to balance three goals: Preserve migration freedom The first spend is unrestricted, allowing legitimate holders to migrate their coins without additional barriers. Slow down potential attackers The second-spend rate limit slows down subsequent movement of potentially stolen BTC, reducing the risk of sudden, large-scale transfers. It also gives exchanges and market participants more time to respond, while discouraging the acceptance of restricted coins due to their reduced liquidity. Restore normal fungibility After the second spend, the resulting UTXOs return to normal status, with no further restrictions. It avoids permanent “freeze”. Just an initial idea, and many details remain to be worked out. I’d be interested to hear the community’s thoughts, particularly on its feasibility, potential weaknesses, and unintended consequences.",

@@ -2869,7 +2869,9 @@
    "https://github.com/bitcoin/bips/commit/e8d8181824ed10f1ad7f606a24ab4805664140f6",
    "https://github.com/bitcoin/bips/commit/09ad1277e0b249920182925cfd5d3cf91d4c381c",
    "https://github.com/bitcoin/bips/commit/3410119719cea7e2f5703393719aa7e907b9da4c",
-   "https://github.com/bitcoin/bips/commit/c050b5afcd11571f65e0d3b7cf6a6e5b735c6d79"
+   "https://github.com/bitcoin/bips/commit/c050b5afcd11571f65e0d3b7cf6a6e5b735c6d79",
+   "https://github.com/bitcoin/bips/commit/10ab0c632278ba622fbd6f207d130294d88ec57f",
+   "https://github.com/bitcoin/bips/commit/242abfcffd4c15bba17513ef707931063954bebb"
   ],
   "Delving Bitcoin": [
    "https://delvingbitcoin.org/t/satp521d1-a-transparently-generated-replacement-for-p-521-in-hashstone-and-waystone/3997",
@@ -3095,10 +3097,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 758,
+  "Thinking Machines": 759,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 758,
+  "Solana News": 759,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3202,8 +3204,8 @@
    "exact": true
   },
   "Bitcoin BIPs": {
-   "title": "Merge pull request #2400 from DanGould/dangould/bip77-errata",
-   "url": "https://github.com/bitcoin/bips/commit/c050b5afcd11571f65e0d3b7cf6a6e5b735c6d79",
+   "title": "Merge pull request #2440 from carrychair/fix-bip388-wpkh",
+   "url": "https://github.com/bitcoin/bips/commit/242abfcffd4c15bba17513ef707931063954bebb",
    "exact": true
   },
   "Delving Bitcoin": {
@@ -3234,14 +3236,14 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 758,
-  "sent": 53,
+  "runs": 759,
+  "sent": 55,
   "by_source": {
    "Delving Bitcoin": 39,
    "Google DeepMind": 1,
    "a16z crypto": 1,
    "Databricks": 3,
-   "Bitcoin BIPs": 8,
+   "Bitcoin BIPs": 10,
    "Firedancer (releases)": 1
   }
  }
