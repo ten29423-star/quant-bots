@@ -2,6 +2,17 @@
  {
   "summary": "",
   "source": "Latest Lifestyle News | New York Post",
+  "snippet": "Gavin Newsom signed more than 1,000 bills into law in his final year as governor, leaving Californians with a plethora of new rules to live by in 2027. Gavin Newsom signed more than 1,000 bills into law in his final year as governor, leaving Californians with a plethora of new rules to live by in 2027.",
+  "text": "Gavin Newsom signed more than 1,000 bills into law in his final year as governor, leaving Californians with a plethora of new rules to live by in 2027. Gavin Newsom signed more than 1,000 bills into law in his final year as governor, leaving Californians with a plethora of new rules to live by in 2027.",
+  "id": "765c74f12f65ba93",
+  "kw": [],
+  "title": "All the ways new California laws will impact your daily life in 2027",
+  "url": "https://nypost.com/2026/12/31/lifestyle/how-californias-new-laws-could-impact-everyday-life-in-2027/",
+  "time": 1798753239072
+ },
+ {
+  "summary": "",
+  "source": "Latest Lifestyle News | New York Post",
   "snippet": "Marquise Cowan, a Hollywood resident, sparked a debate on TikTok after sharing an anonymous note that was left on his car by a neighbor who was unhappy with his parking. Marquise Cowan, a Hollywood resident, sparked a debate on TikTok after sharing an anonymous note that was left on his car by a neighbor who was unhapp…",
   "text": "Marquise Cowan, a Hollywood resident, sparked a debate on TikTok after sharing an anonymous note that was left on his car by a neighbor who was unhappy with his parking. Marquise Cowan, a Hollywood resident, sparked a debate on TikTok after sharing an anonymous note that was left on his car by a neighbor who was unhappy with his parking.",
   "id": "994f92ff016e2082",
@@ -647,16 +658,5 @@
   "title": "Crowd cheers as off-duty officer detains suspect",
   "url": "https://www.bbc.co.uk/news/articles/cky99v47yz55o?at_medium=RSS&at_campaign=rss",
   "time": 1798729838715
- },
- {
-  "summary": "",
-  "source": "Gizmodo",
-  "snippet": "Move over, device-modding “DOOM”-players—there’s a new YouTuber in town, and he’s armed with a pregnancy test. In a recent video, a YouTuber who goes by “MORPH” (@MORPHH) bragged that he was able to hack a Clearblue pregnancy test to play in the open world of “Grand Theft Auto VI.” Streamed onto a tiny screen pasted on…",
-  "text": "Move over, device-modding “DOOM”-players—there’s a new YouTuber in town, and he’s armed with a pregnancy test. In a recent video, a YouTuber who goes by “MORPH” (@MORPHH) bragged that he was able to hack a Clearblue pregnancy test to play in the open world of “Grand Theft Auto VI.” Streamed onto a tiny screen pasted onto the pee stick, this new GTA VI video is a welcome addition to a long line of unique game-modding possibilities. It’s also, perhaps unwittingly, a meta nod to that masterwork’s focus on women in a world dominated by angry men. The purported logic behind the experiment was pretty simple: the test, which screens for pregnancy and the best times to get pregnant, didn’t have a “Steal a Car” option in its digital menu. To ameliorate that situation, he ordered an inexpensive ESP32-S3 microcontroller chip and a mini color display to replace the test’s tiny screen. In doing so, MORPH said he “successfully eliminated over 99% of the visual experience” boasted by Rockstar Games’ long-awaited AAA title. After an aside about how he had “always been jealous” of his dad’s electronics knowledge, the U.K.-based vlogger said neither son nor father anticipated he’d be playing with pregnancy tests in such a manner. Still, he might make the pater proud with the painstaking way he taught himself how to program the device. Clearblue sticks’ rudimentary displays obviously don’t “meet the minimum system requirements for GTA VI.” Clearly, this YouTuber had his work cut out for him. After apparently learning to program from scratch—itself refreshing in our AI vibe-coded hell world—MORPH made bespoke software to cast the game onto the test stick’s body. © Image via screenshot/MORPH. Recounting that it took “hours and hours and hours of coding,” MORPH quipped that initially, the game casting was so slow that it “appeared to be powered by guinea pig poo.” Undeterred, he reconfigured his software to make the game run faster, which “slowly but surely” helped the frame rate increase. “I spent two days developing technology that absolutely nobody had asked for,” MORPH boasted, “and it worked.” Following some minor bloodletting in MORPH’s souped-up pregnancy device footage, the vlogger affirmed that the whole venture was really dumb in the face of a decade-plus development arc for the gorgeous game. Per his self-imposed rules, the bespectacled vlogger was not allowed to look at any other screens, which sucked as he squinted to see the test display over his Xbox controller. …",
-  "id": "3b29fe59059a8dc3",
-  "kw": [],
-  "title": "YouTuber Plays GTA VI on Pregnancy Test",
-  "url": "https://gizmodo.com/youtuber-plays-gta-vi-on-pregnancy-test-2000857082",
-  "time": 1798729292485
  }
 ]
