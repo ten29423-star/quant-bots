@@ -29,7 +29,7 @@
  },
  "https://www.coindesk.com/arc/outboundfeeds/rss/": {
   "count": 37,
-  "ok": true
+  "ok": false
  },
  "https://cointelegraph.com/rss": {
   "count": 71,
@@ -48,7 +48,7 @@
   "ok": true
  },
  "https://nypost.com/lifestyle/feed/": {
-  "count": 90,
+  "count": 91,
   "ok": true
  },
  "https://nypost.com/wildlife/feed/": {
