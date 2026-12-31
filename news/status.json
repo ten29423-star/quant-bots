@@ -12,7 +12,7 @@
   "ok": true
  },
  "https://www.wired.com/feed/rss": {
-  "count": 42,
+  "count": 44,
   "ok": true
  },
  "https://www.technologyreview.com/feed/": {
@@ -40,11 +40,11 @@
   "ok": true
  },
  "https://earther.com/rss": {
-  "count": 92,
+  "count": 93,
   "ok": true
  },
  "https://news.mongabay.com/feed/": {
-  "count": 51,
+  "count": 52,
   "ok": true
  },
  "https://nypost.com/lifestyle/feed/": {
