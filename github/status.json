@@ -44,11 +44,11 @@
   "ok": true
  },
  "prompt-injection": {
-  "count": 1,
+  "count": 2,
   "ok": true
  },
  "jailbreak": {
-  "count": 6,
+  "count": 7,
   "ok": true
  },
  "nvidia": {
