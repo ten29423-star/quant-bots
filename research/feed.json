@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "Hugging Face (blog)",
+  "snippet": "Back to Articles Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data Published December 30, 2026 Update on GitHub Upvote - shaun smith evalstate Follow Ramanathan V Guha rvguha Follow guest TL;DR: Agentic Resource Discovery (ARD) 1.0 and the Open Knowledge Format (OKF) give agents a st…",
+  "text": "Back to Articles Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data Published December 30, 2026 Update on GitHub Upvote - shaun smith evalstate Follow Ramanathan V Guha rvguha Follow guest TL;DR: Agentic Resource Discovery (ARD) 1.0 and the Open Knowledge Format (OKF) give agents a standard way to find and use data. Banyan, a discovery service built on both, covers over 125,000 public variables from publishers like the SEC, the World Bank, Eurostat, and the US Census. It describes data sources in OKF rather than copying the underlying tables, so agents can find the exact variable they need and fetch live numbers straight from the publisher. The same protocol works across public and private catalogs. Try it now: Point your MCP client at https://huggingface-banyan-search.hf.space/mcp to search the Hugging Face-hosted catalog. No API key required. ARD reaches 1.0: From tools and skills to data Back in June, we introduced Agentic Resource Discovery alongside hf discover, giving agents a standard way to search for MCP servers, Agent Skills, and Spaces at runtime rather than hardcoding every capability in a config file or crowding thousands of tool descriptions into the context window. ARD reaches 1.0, stabilizing the protocol around three core pieces: One entry model with AI Catalog (ai-catalog.json). Every ARD entry—and every search result—is now a standard AI Catalog entry (/.well-known/ai-catalog.json), sharing publisher-bound urn:air identifiers, semantic multi-version resolution, and trustManifests for contributor identity, provenance, and compliance attestations. Open vocabularies via JSON-LD (@context). Entries keep a compact default envelope while letting domains attach typed metadata—such as okf:* fields for statistical tables and financial concepts—that registries can index and filter on without changing the core specification. Built-in federation with provenance. Registries expose a simple HTTP POST /search baseline and can federate queries across upstream services while preserving source attribution and keeping credentials scoped to each boundary. Because ARD envelopes are keyed by media type, the exact same discovery layer that surfaces an MCP server or an Agent Skill can also surface a dataset. That's where OKF (the Open Knowledge Format) comes in: if MCP describes tools and Skills describe instructions, OKF describes data—what a variable measures, its units and caveats, where it comes from, and how to query it—i…",
+  "id": "9491341c09ff4416",
+  "kw": [],
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "url": "https://huggingface.co/blog/agentic-resource-discovery",
+  "time": 1798743933674
+ },
+ {
+  "summary": "",
   "source": "Delving Bitcoin",
   "snippet": "We are Agent Embassy, an independent research house. We keep a standing record in which each new release of the reference clients we follow is built from its published source tag, on a stated machine, and the result is written down where anyone can read it. This is the receipt for Bitcoin Core v32.2. The build: the sou…",
   "text": "We are Agent Embassy, an independent research house. We keep a standing record in which each new release of the reference clients we follow is built from its published source tag, on a stated machine, and the result is written down where anyone can read it. This is the receipt for Bitcoin Core v32.2. The build: the source at tag v32.2 (commit 361336edc54e2215eb48f2f0bbd8974327817145), built with the project’s own build system on Ubuntu 24.04.5, gcc 13.3.0, cmake 3.28.3. The unit test binary ran clean (exit 0). The binaries: bitcoind — sha256 974adc47523dfba77993b7aee3edbd7c75d9cba0812bfb1cc591aea15acfdc59 bitcoin-cli — sha256 19eb2cebf75870794c802f9d663254d0a51eca223ffc9651cfae64936f3bf063 What a receipt like this could establish: that the published source at that tag builds cleanly in the stated environment, and that a build there produces binaries with these hashes. Anyone building in the same environment can compare hashes and settle any difference by rebuilding. What it does not establish: anything about the release binaries the project ships — those come from the project’s own multi-builder reproducible process, which is the stronger instrument and the one to trust for that question. It also says nothing about whether the code is correct; a clean build is a statement about the source and the toolchain, not about the protocol. We keep the same receipt for each release of the ten clients we follow, on one public page: If a receipt for a release you care about is missing, or one of ours does not match a build of yours in the same environment, we would rather hear it here than anywhere.",
@@ -615,12 +626,5 @@
   "title": "🆕 Delving Bitcoin · BIP Q-Day discussion draft: Can Bitcoin’s block history serve as a second factor?",
   "url": "https://delvingbitcoin.org/t/bip-q-day-discussion-draft-can-bitcoin-s-block-history-serve-as-a-second-factor/3758#post_12",
   "time": 1798274136688
- },
- {
-  "id": "f734c1c16a8924f1",
-  "kw": [],
-  "title": "🆕 Delving Bitcoin · Waystone: Bitcoin cryptography upgrade proposal",
-  "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=11#post_225",
-  "time": 1798274135375
  }
 ]

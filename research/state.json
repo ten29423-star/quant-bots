@@ -1890,7 +1890,8 @@
    "https://huggingface.co/blog/ibm-granite/granite-4-2",
    "https://huggingface.co/blog/MultiverseComputingCAI/quantization-aware-healing",
    "https://huggingface.co/blog/gradio-workflow-guide",
-   "https://huggingface.co/blog/pwc-search"
+   "https://huggingface.co/blog/pwc-search",
+   "https://huggingface.co/blog/agentic-resource-discovery"
   ],
   "Anthropic": [
    "https://anthropic.com/news/100k-context-windows",
@@ -3102,10 +3103,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 776,
+  "Thinking Machines": 777,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 776,
+  "Solana News": 777,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3159,8 +3160,8 @@
    "exact": true
   },
   "Hugging Face (blog)": {
-   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
    "exact": true
   },
   "Anthropic": {
@@ -3241,15 +3242,16 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 776,
-  "sent": 60,
+  "runs": 777,
+  "sent": 61,
   "by_source": {
    "Delving Bitcoin": 44,
    "Google DeepMind": 1,
    "a16z crypto": 1,
    "Databricks": 3,
    "Bitcoin BIPs": 10,
-   "Firedancer (releases)": 1
+   "Firedancer (releases)": 1,
+   "Hugging Face (blog)": 1
   }
  }
 }
