@@ -2,6 +2,17 @@
  {
   "summary": "",
   "source": "Delving Bitcoin",
+  "snippet": "Of course there is. A simple example is standard derivation paths. There’s no authority to force somebody to do something. There is advisory authority achieved by consensus around best practices. If you believe no advisory authority exists, then wallet developers ‘pointing at Bitcoin devs’ seems contradictory.",
+  "text": "Of course there is. A simple example is standard derivation paths. There’s no authority to force somebody to do something. There is advisory authority achieved by consensus around best practices. If you believe no advisory authority exists, then wallet developers ‘pointing at Bitcoin devs’ seems contradictory.",
+  "id": "f2f28ddc73d77ab2",
+  "kw": [],
+  "title": "Waystone Updates",
+  "url": "https://delvingbitcoin.org/t/waystone-updates/4108?page=3#post_44",
+  "time": 1798749333346
+ },
+ {
+  "summary": "",
+  "source": "Delving Bitcoin",
   "snippet": "Our team here at Strahn has been working lately on efficient CPU algorithms to compress chain blocks at producer level (via only AVX2, on old Zen 1/2 architecture) so that it may be possible to reduce network load on Zcash and other chains. We recently worked on an algorithm we believe would be beneficial to Bitcoin. W…",
   "text": "Our team here at Strahn has been working lately on efficient CPU algorithms to compress chain blocks at producer level (via only AVX2, on old Zen 1/2 architecture) so that it may be possible to reduce network load on Zcash and other chains. We recently worked on an algorithm we believe would be beneficial to Bitcoin. We have developed an algorithm called Lightspeed based on our Loki+Binary proof system (potentially a draft BIP) which does not depend on lattices to compress SLH-DSA (FIPS 205 128s) and SHRINCS fallback signature witnesses via SNARKs, and our numbers so far are (on a single Zen 2 Ryzen with no AVX-512, no GFNI hardware acceleration, no iGPU): Per-signature proving time (24 threads, 8 reserved for other tasks): 36ms (using chunk splitting), 41ms (one-go) (for larger proofs) A block producer on a AVX2 home CPU with no GPU and 96 GB of standard RAM can use our algorithm to compress a block live such as (all of these are measured numbers), for SHRINCS fallback signatures: Time Number of valid inputs seen since previous chunk Proving time spent Done at Chunk # T+0 761 Carried over from last block 0 T+28.2 1,024 32.1 seconds T+60.3 1 T+137.9 1,024 33.3 seconds T+171.2 2 T+247.6 1,024 35.0 seconds T+282.6 3 T+357.4 1,024 29.9 seconds T+387.3 4 T+467.1 1,024 33.1 seconds T+500.2 5 T+518.5 480 15.6 seconds T+534.1 6 Then the block closes and a single decider runs for ~66 seconds to finalise the 1.77MB streaming proof at T+534 seconds, it is done by T+600 seconds, and publishes it to the network. Total RAM never exceeds 72 GB, leaving ~24 GB for other operations, and total prover wall time never exceeds 300 seconds either. Thus, we prove that it is entirely feasible to run live SNARK-based block compression in a standard 10 minute epoch time WITHOUT specialised hardware, Threadrippers (notorious for being used in Succinct’s Flock benchmark), or GPUs. At the pace we describe, Lightspeed can sustain Bitcoin at almost 6,300 transactions per block, which translates to a TPS of 10.5! With a witness size of ~2 MB compressing all signatures, and the transactions themselves fitting in the other 2 MB, it also lets Bitcoin keep its 4 MB virtual block size limit. Our proof system, Loki+Binary, its proofs for the streamed version verify in under As for signature resolution, our developers have come up with a manifest system: proofs declare a manifest of their public inputs as (pubkey, sighash) pairs, which are stored for 30-144 blocks in memory. Scripts call OP_CH…",
   "id": "de311de9cf7fc920",
@@ -623,12 +634,5 @@
   "title": "🆕 Delving Bitcoin · SHRINCS Signing Performance on Hardware Wallets",
   "url": "https://delvingbitcoin.org/t/shrincs-signing-performance-on-hardware-wallets/3809#post_4",
   "time": 1798274139334
- },
- {
-  "id": "34d0b842f6e14fab",
-  "kw": [],
-  "title": "🆕 Delving Bitcoin · Waystone in the Fog of War",
-  "url": "https://delvingbitcoin.org/t/waystone-in-the-fog-of-war/3980?page=3#post_54",
-  "time": 1798274138019
  }
 ]
