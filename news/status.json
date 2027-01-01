@@ -12,15 +12,15 @@
   "ok": true
  },
  "https://www.wired.com/feed/rss": {
-  "count": 45,
+  "count": 46,
   "ok": true
  },
  "https://www.technologyreview.com/feed/": {
-  "count": 8,
+  "count": 9,
   "ok": true
  },
  "https://feeds.bbci.co.uk/news/rss.xml": {
-  "count": 557,
+  "count": 558,
   "ok": true
  },
  "https://feeds.npr.org/1001/rss.xml": {
@@ -40,7 +40,7 @@
   "ok": true
  },
  "https://earther.com/rss": {
-  "count": 104,
+  "count": 105,
   "ok": true
  },
  "https://news.mongabay.com/feed/": {
