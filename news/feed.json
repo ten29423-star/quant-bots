@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "BBC News",
+  "snippet": "Published 3 minutes ago Two men have been arrested after a man was killed in a triple stabbing in Slough, Berkshire, in the early hours of New Year's Day. Thames Valley Police say a man in his 40s died at the scene after officers were called to reports of a fight at an address in Cornwall Avenue at 00:15 GMT on Friday.…",
+  "text": "Published 3 minutes ago Two men have been arrested after a man was killed in a triple stabbing in Slough, Berkshire, in the early hours of New Year's Day. Thames Valley Police say a man in his 40s died at the scene after officers were called to reports of a fight at an address in Cornwall Avenue at 00:15 GMT on Friday. A second man, in his 30s, is in a serious condition in hospital after being stabbed in the back, while a woman in her 50s suffered injuries to an arm not believed to be life-threatening. Two men, aged 28 and 49, both from Slough, have been arrested on suspicion of murder and are in police custody. This breaking news story is being updated and more details will be published shortly. Please refresh the page for the fullest version. You can receive Breaking News on a smartphone or tablet via the BBC News App. You can also follow @BBCBreaking on X, external to get the latest alerts. Related topics Berkshire Slough",
+  "id": "acac171751747862",
+  "kw": [],
+  "title": "Two arrested after man dies in Slough triple stabbing",
+  "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
+  "time": 1798783836568
+ },
+ {
+  "summary": "",
   "source": "Conservation news",
   "snippet": "A growing rush to mine rare earths in southern Chile gained renewed momentum after a March 2026 deal between the United States and right-wing Chilean President José Antonio Kast. The joint declaration aims to identify “actions that promote the resilience and security of critical mineral supply chains.” But the mining p…",
   "text": "A growing rush to mine rare earths in southern Chile gained renewed momentum after a March 2026 deal between the United States and right-wing Chilean President José Antonio Kast. The joint declaration aims to identify “actions that promote the resilience and security of critical mineral supply chains.” But the mining push has put locals from […] A growing rush to mine rare earths in southern Chile gained renewed momentum after a March 2026 deal between the United States and right-wing Chilean President José Antonio Kast. The joint declaration aims to identify “actions that promote the resilience and security of critical mineral supply chains.” But the mining push has put locals from the coastal farming and fishing town of Cobquecura on edge, Cristián Ascencio reported for Mongabay. Roughly 5,500 people live in Cobquecura in southern Chile’s Ñuble region, where two companies aim to open a rare-earth mine by 2027 despite local protests. NeoRe SpA and its partner, U.S.-based Chilean Cobalt Corp., applied for a concession in July 2026 to mine 600 hectares (about 1,480 acres) in Cobquecura, though no environmental assessment has been conducted yet. Mining exploration requests now cover a third of the municipality’s land. “I don’t want mining here; I don’t want to leave that behind for my son,” Alexis Castro, a local mining technician, told Ascencio while helping his mother open the family business on Santa Rita beach. “I know the waste it leaves behind.” Most residents farm, fish or work in tourism for a living. Over three days, Mongabay interviewed roughly 30 local people; none of them supported rare-earth mining there. Some Cobquecura residents have even put up signs against the mining companies. Castro has spent much of his career in mines in Chile’s northern desert and fears that the south’s heavy rains could wash mining waste into rivers and groundwater. “In the…This article was originally published on Mongabay",
@@ -647,16 +658,5 @@
   "title": "Child killer Mary Bell has died, BBC understands",
   "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
   "time": 1798746933267
- },
- {
-  "summary": "",
-  "source": "Gizmodo",
-  "snippet": "These days hardly a week goes by without some big hacking event or data breach, many of which have been made possible by AI. However, a new attack reminds us that AI isn’t the only thing making governments and businesses around the world vulnerable. Sometimes it’s just a plain old mistake. On Wednesday, Basecamp owner …",
-  "text": "These days hardly a week goes by without some big hacking event or data breach, many of which have been made possible by AI. However, a new attack reminds us that AI isn’t the only thing making governments and businesses around the world vulnerable. Sometimes it’s just a plain old mistake. On Wednesday, Basecamp owner 37signals, which also owns HEY and Fizzy, reported a data breach affecting roughly 76,000 accounts across its platforms. In a public notice, 37Signals said the attacker used one of its internal keys on Dec. 30 to access the details of its accounts. The internal key had been published accidentally by the company in its public code by mistake. “This was our fault, and we’re really sorry,” 37signals said. “We shut the key off the same day. It had been public for over a year, though.” Data accessed in the 37signals breach According to 37signals, the attacker obtained access to the account holder’s names, email addresses, and the date the holders opened the accounts. In some cases, the attacker also got their hands on the account’s renewal date; the dates and the amounts of invoices; and the payment card’s brand, last four digits, and expiration date. 37signals said the card information obtained is not enough to charge users’ cards. It added that the attacker did not get passwords, full card numbers, or “anything customers keep in our products.” The company said it was emailing affected accounts to inform them of what had happened. No additional action is needed by those affected. Possibility of additional breaches While the breach occurred on Dec. 30, 37signals said it can’t rule out additional cases of unauthorized access since its logs only go back one month, which means it can’t check whether the key was used at other points in time. 37signals added that it replaced the internal key and “limited where keys to our billing system can be used from.”",
-  "id": "6956fbbfd9254454",
-  "kw": [],
-  "title": "Basecamp Owner Reports Breach of 76,000 Accounts, Says It Accidentally Left Key in Public for a Year",
-  "url": "https://gizmodo.com/basecamp-owner-reports-breach-of-76000-accounts-says-it-accidentally-left-key-in-public-for-a-year-2000859288",
-  "time": 1798746040254
  }
 ]
