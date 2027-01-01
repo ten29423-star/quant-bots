@@ -20,11 +20,11 @@
   "ok": true
  },
  "https://feeds.bbci.co.uk/news/rss.xml": {
-  "count": 568,
+  "count": 570,
   "ok": true
  },
  "https://feeds.npr.org/1001/rss.xml": {
-  "count": 87,
+  "count": 88,
   "ok": true
  },
  "https://www.coindesk.com/arc/outboundfeeds/rss/": {
@@ -32,7 +32,7 @@
   "ok": true
  },
  "https://cointelegraph.com/rss": {
-  "count": 72,
+  "count": 73,
   "ok": true
  },
  "https://www.sciencedaily.com/rss/plants_animals.xml": {
@@ -48,7 +48,7 @@
   "ok": true
  },
  "https://nypost.com/lifestyle/feed/": {
-  "count": 93,
+  "count": 94,
   "ok": true
  },
  "https://nypost.com/wildlife/feed/": {
