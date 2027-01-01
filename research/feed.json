@@ -2,6 +2,17 @@
  {
   "summary": "",
   "source": "Delving Bitcoin",
+  "snippet": "Been thinking about the quantum problem, specifically Satoshi’s coins. Upgrading to quantum-safe addresses works fine for people who are still here. We can move our coins. Satoshi can’t, or won’t. Same goes for all the other early coins that got lost along the way. Those are sitting in the oldest, most vulnerable addre…",
+  "text": "Been thinking about the quantum problem, specifically Satoshi’s coins. Upgrading to quantum-safe addresses works fine for people who are still here. We can move our coins. Satoshi can’t, or won’t. Same goes for all the other early coins that got lost along the way. Those are sitting in the oldest, most vulnerable addresses there are, and they’re exactly what a quantum computer would crack first. So what if we just draw a line? Any coin that hasn’t moved since before Jan 1, 2011 becomes unspendable after the quantum fork. Not moved. Not reassigned to anybody. Just frozen where it sits, forever. That’s one rule with one date. No list of addresses to blacklist. No voting on whose coins count. No arguing about which ones are really Satoshi’s. If it hasn’t moved since before 2011, it never moves again. I don’t think this touches anybody active. If you’ve been holding since 2010 and you still have your keys, you’ve almost certainly moved your coins at some point in 16 years. New wallet, consolidating, selling a little, something. And even if you haven’t, you’d have the whole run-up to the fork to move them once and prove you’re still here. Move it or lose it, with plenty of warning. I know the argument against it. Not your keys, not your coins. If we can freeze Satoshi’s coins by vote, then nobody’s coins are really safe. I get that, and it’s the part I keep going back and forth on. But look at the other side. If we do nothing, we’re leaving a million-plus BTC sitting in old addresses as a prize for whoever builds the first quantum computer strong enough to take them. That’s not protecting Satoshi. That’s just handing his coins to a thief and letting him dump them on everybody else. Freezing them doesn’t give the coins to anyone. It just takes them off the board. Supply gets a little smaller, the quantum target goes away, and nobody active loses anything. I’m not married to 2011. Could argue 2010, could argue 2012. 2011 just seems like a clean line for the Satoshi era, since his last coins were mined around mid-2010 and he was gone by the end of that year. What am I missing?",
+  "id": "7cfc31c0cac791dc",
+  "kw": [],
+  "title": "Freeze pre-2011 untouched coins before quantum does it for us",
+  "url": "https://delvingbitcoin.org/t/freeze-pre-2011-untouched-coins-before-quantum-does-it-for-us/4181#post_1",
+  "time": 1798810535989
+ },
+ {
+  "summary": "",
+  "source": "Delving Bitcoin",
   "snippet": "Bitcoin Optech will hold a workshop for wallet developers in Nashville on January 26-27 2027. The workshop is for developers working on wallets, hardware signing devices, custody solutions, and the libraries wallets build on. It will discuss a proposed pay-to-merkle-root (P2MR) output type with support for secp521r1 (a…",
   "text": "Bitcoin Optech will hold a workshop for wallet developers in Nashville on January 26-27 2027. The workshop is for developers working on wallets, hardware signing devices, custody solutions, and the libraries wallets build on. It will discuss a proposed pay-to-merkle-root (P2MR) output type with support for secp521r1 (a larger elliptic curve) and SHRINCS (hash-based) signatures. If you would like to attend, please see Workshops | Bitcoin Optech and fill out the signup form. Due to capacity, only a few engineers from each company or project can attend. Materials from the workshop will be made public afterwards for those who cannot attend. Location The workshop will take place at Bitcoin Park in Nashville, Tennessee.",
   "id": "7ecfed12682df213",
@@ -643,12 +654,5 @@
   "title": "🆕 Delving Bitcoin · Hashstone: Hashcover + P-521",
   "url": "https://delvingbitcoin.org/t/hashstone-hashcover-p-521/3835?page=13#post_250",
   "time": 1798300240429
- },
- {
-  "id": "e81fd4a4118a09c5",
-  "kw": [],
-  "title": "🆕 Delving Bitcoin · Subject: Question About the Technical Direction of Bitcoin’s Post-Quantum Upgrade",
-  "url": "https://delvingbitcoin.org/t/subject-question-about-the-technical-direction-of-bitcoin-s-post-quantum-upgrade/3654#post_8",
-  "time": 1798280146440
  }
 ]
