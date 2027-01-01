@@ -2955,7 +2955,8 @@
    "https://delvingbitcoin.org/t/silent-payments-v1-surviving-a-secp256k1-break/4171",
    "https://delvingbitcoin.org/t/disclosure-gossip-stall-vulnerability-fixed-in-lnd-v0-20-6-and-v0-21-0/4177",
    "https://delvingbitcoin.org/t/bitcoin-optech-workshop-wallet-support-for-a-cryptography-upgrade/4179",
-   "https://delvingbitcoin.org/t/freeze-pre-2011-untouched-coins-before-quantum-does-it-for-us/4181"
+   "https://delvingbitcoin.org/t/freeze-pre-2011-untouched-coins-before-quantum-does-it-for-us/4181",
+   "https://delvingbitcoin.org/t/how-can-bitcoin-add-new-signatures-without-splitting-the-chain-shrincs-and-p-521-verification-proved-in-c-and-in-rust/4187"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3110,10 +3111,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 821,
+  "Thinking Machines": 822,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 821,
+  "Solana News": 822,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3222,8 +3223,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Freeze pre-2011 untouched coins before quantum does it for us",
-   "url": "https://delvingbitcoin.org/t/freeze-pre-2011-untouched-coins-before-quantum-does-it-for-us/4181#post_1",
+   "title": "How can Bitcoin add new signatures without splitting the chain? SHRINCS and P-521 verification, proved in C and in Rust",
+   "url": "https://delvingbitcoin.org/t/how-can-bitcoin-add-new-signatures-without-splitting-the-chain-shrincs-and-p-521-verification-proved-in-c-and-in-rust/4187#post_1",
    "exact": true
   },
   "a16z crypto": {
@@ -3249,10 +3250,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 821,
-  "sent": 68,
+  "runs": 822,
+  "sent": 69,
   "by_source": {
-   "Delving Bitcoin": 50,
+   "Delving Bitcoin": 51,
    "Google DeepMind": 1,
    "a16z crypto": 1,
    "Databricks": 3,
