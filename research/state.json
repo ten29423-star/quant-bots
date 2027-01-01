@@ -2956,7 +2956,8 @@
    "https://delvingbitcoin.org/t/disclosure-gossip-stall-vulnerability-fixed-in-lnd-v0-20-6-and-v0-21-0/4177",
    "https://delvingbitcoin.org/t/bitcoin-optech-workshop-wallet-support-for-a-cryptography-upgrade/4179",
    "https://delvingbitcoin.org/t/freeze-pre-2011-untouched-coins-before-quantum-does-it-for-us/4181",
-   "https://delvingbitcoin.org/t/how-can-bitcoin-add-new-signatures-without-splitting-the-chain-shrincs-and-p-521-verification-proved-in-c-and-in-rust/4187"
+   "https://delvingbitcoin.org/t/how-can-bitcoin-add-new-signatures-without-splitting-the-chain-shrincs-and-p-521-verification-proved-in-c-and-in-rust/4187",
+   "https://delvingbitcoin.org/t/epoque-efficient-witness-encryption-for-np-from-generalized-affine-determinant-programs-towards-post-quantum-we/4207"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3111,10 +3112,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 832,
+  "Thinking Machines": 833,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 832,
+  "Solana News": 833,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3223,8 +3224,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "How can Bitcoin add new signatures without splitting the chain? SHRINCS and P-521 verification, proved in C and in Rust",
-   "url": "https://delvingbitcoin.org/t/how-can-bitcoin-add-new-signatures-without-splitting-the-chain-shrincs-and-p-521-verification-proved-in-c-and-in-rust/4187#post_1",
+   "title": "EPOQUE - Efficient Witness Encryption for NP from Generalized Affine Determinant Programs. Towards Post-Quantum WE",
+   "url": "https://delvingbitcoin.org/t/epoque-efficient-witness-encryption-for-np-from-generalized-affine-determinant-programs-towards-post-quantum-we/4207#post_1",
    "exact": true
   },
   "a16z crypto": {
@@ -3250,8 +3251,10 @@
  },
  "weekly": {
   "since": 1798841130.411422,
-  "runs": 1,
-  "sent": 0,
-  "by_source": {}
+  "runs": 2,
+  "sent": 1,
+  "by_source": {
+   "Delving Bitcoin": 1
+  }
  }
 }
