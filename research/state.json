@@ -3111,10 +3111,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 830,
+  "Thinking Machines": 831,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 830,
+  "Solana News": 831,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3249,18 +3249,9 @@
   }
  },
  "weekly": {
-  "since": 1798234700.569897,
-  "runs": 830,
-  "sent": 69,
-  "by_source": {
-   "Delving Bitcoin": 51,
-   "Google DeepMind": 1,
-   "a16z crypto": 1,
-   "Databricks": 3,
-   "Bitcoin BIPs": 10,
-   "Firedancer (releases)": 1,
-   "Hugging Face (blog)": 1,
-   "Bitcoin Optech": 1
-  }
+  "since": 1798841130.411422,
+  "runs": 0,
+  "sent": 0,
+  "by_source": {}
  }
 }
