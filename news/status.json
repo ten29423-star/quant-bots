@@ -4,11 +4,11 @@
   "ok": true
  },
  "https://www.theverge.com/rss/index.xml": {
-  "count": 33,
+  "count": 35,
   "ok": true
  },
  "https://feeds.arstechnica.com/arstechnica/index": {
-  "count": 18,
+  "count": 19,
   "ok": true
  },
  "https://www.wired.com/feed/rss": {
@@ -40,11 +40,11 @@
   "ok": true
  },
  "https://earther.com/rss": {
-  "count": 106,
+  "count": 107,
   "ok": true
  },
  "https://news.mongabay.com/feed/": {
-  "count": 64,
+  "count": 65,
   "ok": true
  },
  "https://nypost.com/lifestyle/feed/": {
