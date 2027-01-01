@@ -1,6 +1,28 @@
 [
  {
   "summary": "",
+  "source": "The Verge",
+  "snippet": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sif…",
+  "text": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […] Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it collects information about how users interact with a platform. The admission comes just days after Anthropic removed a \"Umber Finch\" module from the Claude desktop app that gathered information about users' devices in the background. As reported by Axios, Anthropic recently removed a tool called \"Glistening … Read the full story at The Verge.",
+  "id": "b5cb361e62a8bc17",
+  "kw": [],
+  "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+  "time": 1798822860886
+ },
+ {
+  "summary": "",
+  "source": "TechCrunch",
+  "snippet": "Robot cars, drones, satellites – you name it. In 2026, robotics companies trying to apply their autonomous tech to the real world confronted the capital constraints of their ambitions. Public stock markets seemed to provide an answer. Nearly a dozen robotics-related companies debuted on U.S. stock exchanges in 2026 thr…",
+  "text": "Robot cars, drones, satellites – you name it. In 2026, robotics companies trying to apply their autonomous tech to the real world confronted the capital constraints of their ambitions. Public stock markets seemed to provide an answer. Nearly a dozen robotics-related companies debuted on U.S. stock exchanges in 2026 through traditional IPOs, reverse mergers (in which a private company goes public by combining with one that is already listed), and mergers with a special purpose acquisition company, or SPAC, which is a shell company with no business of its own. SPACs might not be back to their heady days of 2021, but the number of hard tech companies that took this route illustrates that it is still a favored path for startups with capital-intensive ambitions that outstrip what venture capitalists are willing to fund. Six robotics-related startups in defense, space, and transportation went public by merging with SPACs in 2026, the highest number since 2021, when 18 did so, according to data from PitchBook. A handful more announced SPAC deals they expect to complete in 2027. Several others went public through IPOs, including Exyn Technologies, which develops self-navigating aerial and ground robots, and Swarmer, which makes software that lets drones operate autonomously. Agility, a startup that builds humanoid robots and debuted on the Nasdaq in November after merging with Churchill Capital Corp XI, a SPAC, is perhaps the most prominent example. But plenty of other companies developing self-driving vehicles, drones, and other forms of robotics also lined up to access public capital. Other companies that joined the SPAC merger ranks in 2026 include Quantum Space, a company building highly maneuverable spacecraft for the U.S. military; autonomous flight software startup Merlin Labs; autonomous freight company Einride; and autonomous cargo drone company Elroy Air. Numerous others have SPAC deals pending, including robotaxi developer May Mobility, robotics safety systems startup FORT Robotics, self-driving truck developer PlusAI, rocket propulsion maker Ursa Major, and Dronamics, which is building autonomous cargo aircraft. Companies building physical hardware need capital for supplies and machinery, and a SPAC transaction can offer smaller startups an easier path to raising capital for depreciating physical assets that VCs prefer not to fund themselves, particularly when companies don’t have a software growth angle baked into their roadmap. Agility CEO Peggy John…",
+  "id": "815904ac85b4bb15",
+  "kw": [],
+  "title": "SPACs are back, and robot makers are lining up to use them",
+  "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+  "time": 1798822859759
+ },
+ {
+  "summary": "",
   "source": "Gizmodo",
   "snippet": "Hope you didn’t want one of those relatively inexpensive electric vehicles produced by China because President Donald Trump has banned them from the United States for at least 15 years. The president signed the Connected Vehicle Security Act into law on Wednesday, which prohibits the import, manufacture and sale of veh…",
   "text": "Hope you didn’t want one of those relatively inexpensive electric vehicles produced by China because President Donald Trump has banned them from the United States for at least 15 years. The president signed the Connected Vehicle Security Act into law on Wednesday, which prohibits the import, manufacture and sale of vehicles linked to China, North Korea, Russia and Iran. It also restricts the use of some automotive hardware and software tied to those countries. Though Trump will certainly try to claim credit for this in his own way, this ban puts a period on a movement that started under the Biden administration targeting the import of vehicles and certain technologies linked to China and Russia over national security concerns. But is it a win for the U.S. consumer? Or capitalism even? As my colleague Ellyn Lapointe so smartly writes in her most recent energy column, the pace of consumer EV adoption across the globe has accelerated greatly recently due to one oil crisis or another. And most countries either import Chinese EVs because they lack a competitive manufacturing sector or integrate Chinese imports with their domestic manufacturing. Either way, China has dominated the EV game (they made three-quarters of the global supply in 2025). The only exception to this trend is here in the U.S., where we’ve passed a number of policies aimed at protecting U.S. manufacturers from cheap imports and limiting consumer choice for electrics. We’re moving toward hybrids, a technology made practical by Japanese manufacturers in the late ’90s, while the rest of the world wants EVs. This leaves U.S. automakers in a perilous place. They’re falling behind China in the rapidly growing EV market. Having grown up in the Midwest—and my own family having worked as part of the U.S. automotive supply chain—I know our domestic companies, though competitive, are not ones to turn on a dime. In recent years, EV production has scaled down, meaning the industry—with the exception of Tesla, Rivian and a few niche others—will have to rebuild its manufacturing and research muscle once domestic policy begins favoring electric again. But that would be a comeback effort that could take years. It’s possible some of that work is already being done at some of Detroit’s international subsidiaries, but that means U.S. autoworkers are missing out on that particular piece of the pie, and U.S. consumers are stuck with more expensive EV options until the political environment changes. Detroit gloriou…",
@@ -636,27 +658,5 @@
   "title": "Live Updates From CES 2027 in Las Vegas 🔴",
   "url": "https://gizmodo.com/live-updates-ces-2027-2000841018",
   "time": 1798801528278
- },
- {
-  "summary": "",
-  "source": "NPR Topics: News",
-  "snippet": "On this New Year's Day, StoryCorps presents two stories about beginnings. On this New Year's Day, StoryCorps presents two stories about beginnings.",
-  "text": "On this New Year's Day, StoryCorps presents two stories about beginnings. On this New Year's Day, StoryCorps presents two stories about beginnings.",
-  "id": "b4628aa20385ae47",
-  "kw": [],
-  "title": "New year, new chapter",
-  "url": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
-  "time": 1798800059091
- },
- {
-  "summary": "",
-  "source": "NPR Topics: News",
-  "snippet": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress. The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days befor…",
-  "text": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress. The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress.",
-  "id": "e011a79cc94353c3",
-  "kw": [],
-  "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
-  "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
-  "time": 1798800036958
  }
 ]
