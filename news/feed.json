@@ -2,6 +2,17 @@
  {
   "summary": "",
   "source": "NPR Topics: News",
+  "snippet": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president. The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on Califor…",
+  "text": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president. The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president. (Image credit: Jeff Chiu)",
+  "id": "5bd7ff17bd962ebc",
+  "kw": [],
+  "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+  "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+  "time": 1798781451028
+ },
+ {
+  "summary": "",
+  "source": "NPR Topics: News",
   "snippet": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world? 2026 began with a dramatic U.S. military operation in Venezuela, ending Nico…",
   "text": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world? 2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world? (Image credit: Kin Cheung)",
   "id": "28281ea821aa0ed0",
@@ -647,16 +658,5 @@
   "title": "What made California storms bad enough to postpone the Rose Parade",
   "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
   "time": 1798745450072
- },
- {
-  "summary": "",
-  "source": "TechCrunch",
-  "snippet": "AI might actually be coming up with new ideas now. As a new New York Times piece notes, OpenAI turned its AI agents loose this fall to go hunting for breakthroughs in math and computer science. Using a blend of the two that’s now being called “tensor geometry,” they cracked the Riemann hypothesis, often described as th…",
-  "text": "AI might actually be coming up with new ideas now. As a new New York Times piece notes, OpenAI turned its AI agents loose this fall to go hunting for breakthroughs in math and computer science. Using a blend of the two that’s now being called “tensor geometry,” they cracked the Riemann hypothesis, often described as the biggest unsolved problem in math. The method grew out of the AI’s work on a problem about the logic circuits inside computer chips. It then applied much the same technique to a major algebra problem and, finally, to Riemann hypothesis. (They weren’t first; an Anthropic researcher announced a proof three weeks earlier, taking a very different route with the company’s Claude software, and there’s been some verbal sparring over who can take credit for what. Adding to the drama, on the same day as that announcement, a proof by Stanford researcher Alessandro Masullo appeared that a professor there described as entirely AI-free.) What the Times leans into is the fact that even top mathematicians say they don’t yet fully understand the new approach. James Maynard, an Oxford number theorist and former skeptic, says these systems are starting to build real theories and that the math looks totally strange to him. It all underscores just how fast things are moving. As recently as January, the renowned UCLA mathematician Terence Tao, who two years ago suggested that AI might never beat its human teachers, likened the latest AI models to a clever student who’d memorized everything for a test without really understanding the concepts. Credit where it’s due, though: humans still came up with the big questions. And if it’s any consolation, physics and biology will be tougher for AI because new ideas there have to be tested in the real world. As for whether AI is really coming up with new ideas, writer Steven Johnson, who now works on Gemini Notebook, Google’s AI research tool (formerly called NotebookLM), points out to the Times that most ideas are remixes of older ones. As an example, he tells the outlet, “Gutenberg invented the printing press by borrowing the screw press from vineyards and winemaking, and adapting this technology from a completely unrelated field.” His point is that even remixed ideas can be new, and that if that remix is useful, “then you have to see it as a new idea.” Topics AI When you purchase through links in our articles, we may earn a small commission. This doesn’t affect our editorial independence. Connie Loizos Editor in Chief &…",
-  "id": "fd77b478babd6c50",
-  "kw": [],
-  "title": "AI is coming up with math that even experts find strange",
-  "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-  "time": 1798745449139
  }
 ]
