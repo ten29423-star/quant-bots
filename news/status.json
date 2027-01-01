@@ -1,6 +1,6 @@
 {
  "https://techcrunch.com/feed/": {
-  "count": 40,
+  "count": 41,
   "ok": true
  },
  "https://www.theverge.com/rss/index.xml": {
@@ -20,7 +20,7 @@
   "ok": true
  },
  "https://feeds.bbci.co.uk/news/rss.xml": {
-  "count": 520,
+  "count": 521,
   "ok": true
  },
  "https://feeds.npr.org/1001/rss.xml": {
