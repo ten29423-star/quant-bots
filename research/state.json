@@ -2840,7 +2840,8 @@
    "https://bitcoinops.org/en/podcast/2026/12/01",
    "https://bitcoinops.org/en/newsletters/2026/11/27",
    "https://bitcoinops.org/en/podcast/2026/11/24",
-   "https://bitcoinops.org/en/newsletters/2026/11/20"
+   "https://bitcoinops.org/en/newsletters/2026/11/20",
+   "https://bitcoinops.org/en/newsletters/2027/01/01"
   ],
   "Bitcoin BIPs": [
    "https://github.com/bitcoin/bips/commit/79c931ea252c154f3afee2e2ca2c174f329e97cc",
@@ -3107,10 +3108,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 811,
+  "Thinking Machines": 812,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 811,
+  "Solana News": 812,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3209,8 +3210,8 @@
    "exact": true
   },
   "Bitcoin Optech": {
-   "title": "Bitcoin Optech Newsletter #436 Recap Podcast",
-   "url": "https://bitcoinops.org/en/podcast/2026/12/22/",
+   "title": "Bitcoin Optech Newsletter #437",
+   "url": "https://bitcoinops.org/en/newsletters/2027/01/01/",
    "exact": true
   },
   "Bitcoin BIPs": {
@@ -3246,8 +3247,8 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 811,
-  "sent": 65,
+  "runs": 812,
+  "sent": 66,
   "by_source": {
    "Delving Bitcoin": 48,
    "Google DeepMind": 1,
@@ -3255,7 +3256,8 @@
    "Databricks": 3,
    "Bitcoin BIPs": 10,
    "Firedancer (releases)": 1,
-   "Hugging Face (blog)": 1
+   "Hugging Face (blog)": 1,
+   "Bitcoin Optech": 1
   }
  }
 }

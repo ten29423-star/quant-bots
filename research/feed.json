@@ -1,6 +1,17 @@
 [
  {
   "summary": "",
+  "source": "Bitcoin Optech",
+  "snippet": "This week’s newsletter announces an Optech workshop on wallet support for a cryptography upgrade, describes a draft BIP for FROST signing fields in PSBTs, summarizes an ecash design with a unilateral exit to Bitcoin, looks at a way to protect spends from quantum computers without a soft fork, and links to a draft BIP f…",
+  "text": "This week’s newsletter announces an Optech workshop on wallet support for a cryptography upgrade, describes a draft BIP for FROST signing fields in PSBTs, summarizes an ecash design with a unilateral exit to Bitcoin, looks at a way to protect spends from quantum computers without a soft fork, and links to a draft BIP for proving that a transaction and its witness are in a block. Also included are our regular sections summarizing proposals and discussion about changing Bitcoin’s consensus rules, announcing new releases and release candidates, and describing notable changes to popular Bitcoin infrastructure software. This week’s newsletter announces an Optech workshop on wallet support for a cryptography upgrade, describes a draft BIP for FROST signing fields in PSBTs, summarizes an ecash design with a unilateral exit to Bitcoin, looks at a way to protect spends from quantum computers without a soft fork, and links to a draft BIP for proving that a transaction and its witness are in a block. Also included are our regular sections summarizing proposals and discussion about changing Bitcoin’s consensus rules, announcing new releases and release candidates, and describing notable changes to popular Bitcoin infrastructure software. News ● Optech workshop on wallet support for a cryptography upgrade: Bitcoin Optech will hold an in-person workshop at Bitcoin Park in Nashville on January 26-27, 2027. It is for engineers working on wallets, hardware signing devices, custody systems, and the libraries wallets build on. It will discuss a proposed pay-to-merkle-root (P2MR) output type with support for secp521r1 (a larger elliptic curve) and SHRINCS (hash-based) signatures, and follows recent discussion of several proposals for a cryptography upgrade (see below). Possible topics include recommending a default script tree, key derivation and backups, signing on constrained devices, changes to PSBTs and descriptors, multisig, and migrating users’ coins. Due to capacity, only a few engineers from each company or project can attend, and materials will be made public afterwards for those who cannot. Engineers who would like to attend should fill out the signup form. ● Draft BIP for FROST signing fields in PSBTs: Jean Pablo posted to the Bitcoin-Dev mailing list and Delving Bitcoin a draft BIP that proposes three per-input PSBT fields for FROST threshold signing so that different implementations can sign the same PSBT. BIP445 specifies FROST signing (see Newsletter #435) but …",
+  "id": "857c0656febeea01",
+  "kw": [],
+  "title": "Bitcoin Optech Newsletter #437",
+  "url": "https://bitcoinops.org/en/newsletters/2027/01/01/",
+  "time": 1798806930532
+ },
+ {
+  "summary": "",
   "source": "Delving Bitcoin",
   "snippet": "A vulnerability in LND that lets an attacker stall gossip processing was fixed in LND v0.20.6 and v0.21.0. Users should upgrade to the latest release to protect their nodes. LNF-2026-0005: Malformed channel announcement gossip stall LND v0.19.0 through v0.20.5 leak a gossip validation slot for each malformed channel_an…",
   "text": "A vulnerability in LND that lets an attacker stall gossip processing was fixed in LND v0.20.6 and v0.21.0. Users should upgrade to the latest release to protect their nodes. LNF-2026-0005: Malformed channel announcement gossip stall LND v0.19.0 through v0.20.5 leak a gossip validation slot for each malformed channel_announcement with equal node IDs. If an attacker sends 1,000 of them, the node stops processing gossip until restarted, effectively cutting it off from the routing network, at no on-chain cost to the attacker and repeatably after every restart. If the announcements reference a future block, the stall triggers once the node reaches that block, and this delayed variant still affects v0.20.1 through v0.20.5, which fixed only the direct attack. smite found the underlying bug as a hang on shutdown, which Matt Morehouse fixed. I independently found the same bug with a gossip fuzz target and realized that it also stalls the gossiper. The same fuzz target later surfaced the delayed variant. More details in the lnfuzz advisory.",
@@ -635,12 +646,5 @@
   "title": "🆕 Delving Bitcoin · Unmigrated coins: getting the data on the table",
   "url": "https://delvingbitcoin.org/t/unmigrated-coins-getting-the-data-on-the-table/3834?page=2#post_33",
   "time": 1798274454359
- },
- {
-  "id": "0c3d025078a6352a",
-  "kw": [],
-  "title": "🆕 Delving Bitcoin · Waystone: Bitcoin cryptography upgrade proposal",
-  "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=13#post_250",
-  "time": 1798274142001
  }
 ]
