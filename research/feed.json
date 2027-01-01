@@ -2,6 +2,17 @@
  {
   "summary": "",
   "source": "Delving Bitcoin",
+  "snippet": "Silent payment addresses publish the receiver’s public keys. If secp256k1 ever breaks, anyone holding a v0 address can find every payment made to it and spend the coins. Moving to P2MR alone does not help, because the keys are in the address, not just on chain. I have drafted a version 1 that survives this. Coins and p…",
+  "text": "Silent payment addresses publish the receiver’s public keys. If secp256k1 ever breaks, anyone holding a v0 address can find every payment made to it and spend the coins. Moving to P2MR alone does not help, because the keys are in the address, not just on chain. I have drafted a version 1 that survives this. Coins and privacy both hold if secp256k1 falls, and there is a hash-based path for the day all elliptic curves fall. It builds on the Waystone drafts and adds no consensus rules of its own. Surviving a break of all curves also needs a later soft fork that disables elliptic-curve-only spending. Draft BIP: github.com/vazertuche105/bip-silent-payments-v1 Why now The threat is no longer only quantum. December’s preprints claim the first sub-exponential classical algorithms for elliptic curve discrete logs. By their authors’ own estimates they are impractical at 256 bits, but AI helped find one of them, and nobody knows how fast this will move. v0 is still early. Every wallet and published address that adopts v0 is one more thing to migrate. I would rather settle a stronger format before v0 is everywhere. The building blocks have arrived. Waystone brings P2MR, P-521 and SHRINCS. The Wayscript draft names BIP 352 as one reason to include P-521, but the drafts do not define a silent payment address. The design in brief The address carries five keys instead of two: scan and spend keys on secp256k1, scan and spend keys on P-521, and one SHRINCS key. Each payment goes to a P2MR output with two leaves: Leaf A, everyday spending: secp256k1 and P-521, both required. Leaf B, fallback: P-521 and SHRINCS, both required, plus a per-payment salt. The sender runs the BIP 352 key exchange on both curves and hashes the two results into one shared secret. Every tweak comes from that secret, so finding a payment means breaking both curves. Three choices may look odd at first: P-521 in both leaves. It can be tweaked per payment, so everyday spends stay unlinkable. In the fallback, it protects a signer that reuses SHRINCS state. The salt. The SHRINCS key is the same in every output. Without a salt, ordinary spends would reveal the same sibling hash and link to each other. A one-time P-521 key. A sender whose inputs have no P-521 key adds one in an OP_RETURN. Anyone can pay a v1 address, whatever coins they hold. What it gains If this happens v0 v1 secp256k1 breaks Coins and privacy lost Both hold All elliptic curves break Coins and privacy lost Coins safe through Leaf B, if a s…",
+  "id": "e39bb7e830982072",
+  "kw": [],
+  "title": "Silent Payments v1: surviving a secp256k1 break",
+  "url": "https://delvingbitcoin.org/t/silent-payments-v1-surviving-a-secp256k1-break/4171#post_1",
+  "time": 1798763735147
+ },
+ {
+  "summary": "",
+  "source": "Delving Bitcoin",
   "snippet": "Of course there is. A simple example is standard derivation paths. There’s no authority to force somebody to do something. There is advisory authority achieved by consensus around best practices. If you believe no advisory authority exists, then wallet developers ‘pointing at Bitcoin devs’ seems contradictory.",
   "text": "Of course there is. A simple example is standard derivation paths. There’s no authority to force somebody to do something. There is advisory authority achieved by consensus around best practices. If you believe no advisory authority exists, then wallet developers ‘pointing at Bitcoin devs’ seems contradictory.",
   "id": "f2f28ddc73d77ab2",
@@ -627,12 +638,5 @@
   "title": "🆕 Delving Bitcoin · Waystone: Bitcoin cryptography upgrade proposal",
   "url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789?page=12#post_245",
   "time": 1798274140652
- },
- {
-  "id": "02d391e588bb6f80",
-  "kw": [],
-  "title": "🆕 Delving Bitcoin · SHRINCS Signing Performance on Hardware Wallets",
-  "url": "https://delvingbitcoin.org/t/shrincs-signing-performance-on-hardware-wallets/3809#post_4",
-  "time": 1798274139334
  }
 ]

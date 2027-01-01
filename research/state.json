@@ -2950,7 +2950,8 @@
    "https://delvingbitcoin.org/t/should-btc-still-use-trust-sha-256-since-nsa-dont-like-it-11-years-ago/4153",
    "https://delvingbitcoin.org/t/building-bitcoin-core-v32-2-from-source-a-receipt-and-what-it-does-and-does-not-prove/4154",
    "https://delvingbitcoin.org/t/efficient-post-quantum-block-compression-algorithms/4161",
-   "https://delvingbitcoin.org/t/waystone-updates/4108?page=3"
+   "https://delvingbitcoin.org/t/waystone-updates/4108?page=3",
+   "https://delvingbitcoin.org/t/silent-payments-v1-surviving-a-secp256k1-break/4171"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3105,10 +3106,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 787,
+  "Thinking Machines": 788,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 787,
+  "Solana News": 788,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3217,8 +3218,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Waystone Updates",
-   "url": "https://delvingbitcoin.org/t/waystone-updates/4108?page=3#post_44",
+   "title": "Silent Payments v1: surviving a secp256k1 break",
+   "url": "https://delvingbitcoin.org/t/silent-payments-v1-surviving-a-secp256k1-break/4171#post_1",
    "exact": true
   },
   "a16z crypto": {
@@ -3244,10 +3245,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 787,
-  "sent": 63,
+  "runs": 788,
+  "sent": 64,
   "by_source": {
-   "Delving Bitcoin": 46,
+   "Delving Bitcoin": 47,
    "Google DeepMind": 1,
    "a16z crypto": 1,
    "Databricks": 3,
