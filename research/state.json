@@ -2953,7 +2953,8 @@
    "https://delvingbitcoin.org/t/efficient-post-quantum-block-compression-algorithms/4161",
    "https://delvingbitcoin.org/t/waystone-updates/4108?page=3",
    "https://delvingbitcoin.org/t/silent-payments-v1-surviving-a-secp256k1-break/4171",
-   "https://delvingbitcoin.org/t/disclosure-gossip-stall-vulnerability-fixed-in-lnd-v0-20-6-and-v0-21-0/4177"
+   "https://delvingbitcoin.org/t/disclosure-gossip-stall-vulnerability-fixed-in-lnd-v0-20-6-and-v0-21-0/4177",
+   "https://delvingbitcoin.org/t/bitcoin-optech-workshop-wallet-support-for-a-cryptography-upgrade/4179"
   ],
   "a16z crypto": [
    "https://a16zfrontier.com/posts/article/big-ideas-2027",
@@ -3108,10 +3109,10 @@
   "Anthropic": 0,
   "Mistral": 0,
   "Allen AI": 0,
-  "Thinking Machines": 812,
+  "Thinking Machines": 813,
   "Databricks": 0,
   "BAIR (Berkeley)": 0,
-  "Solana News": 812,
+  "Solana News": 813,
   "Firedancer (releases)": 0,
   "Solana SIMD": 0,
   "Helius": 0,
@@ -3220,8 +3221,8 @@
    "exact": true
   },
   "Delving Bitcoin": {
-   "title": "Disclosure: Gossip stall vulnerability fixed in LND v0.20.6 and v0.21.0",
-   "url": "https://delvingbitcoin.org/t/disclosure-gossip-stall-vulnerability-fixed-in-lnd-v0-20-6-and-v0-21-0/4177#post_1",
+   "title": "Bitcoin Optech Workshop: Wallet Support for a Cryptography Upgrade",
+   "url": "https://delvingbitcoin.org/t/bitcoin-optech-workshop-wallet-support-for-a-cryptography-upgrade/4179#post_1",
    "exact": true
   },
   "a16z crypto": {
@@ -3247,10 +3248,10 @@
  },
  "weekly": {
   "since": 1798234700.569897,
-  "runs": 812,
-  "sent": 66,
+  "runs": 813,
+  "sent": 67,
   "by_source": {
-   "Delving Bitcoin": 48,
+   "Delving Bitcoin": 49,
    "Google DeepMind": 1,
    "a16z crypto": 1,
    "Databricks": 3,
