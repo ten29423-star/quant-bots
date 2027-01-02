@@ -54,9 +54,10 @@
     "Crypto": 6
   },
   "2027-01-02": {
-    "total": 57,
+    "total": 58,
     "Other": 54,
     "AI": 2,
-    "Animal": 1
+    "Animal": 1,
+    "Crypto": 1
   }
 }
