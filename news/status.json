@@ -29,7 +29,7 @@
  },
  "https://www.coindesk.com/arc/outboundfeeds/rss/": {
   "count": 40,
-  "ok": true
+  "ok": false
  },
  "https://cointelegraph.com/rss": {
   "count": 77,
